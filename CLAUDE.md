@@ -27,6 +27,7 @@ Notebook outputs are committed, so re-running produces large `.ipynb` diffs, esp
 ## Data model details
 
 - Historical CSVs have two columns, `date,tickers`. `tickers` is a quoted comma-separated string of the full membership on that date. To find membership on date D, take the last row with `date <= D`.
-- Cleaning steps in `sp500_historical.ipynb` that apply only to the original file: strip the `-YYYYMM` delisting suffix (`TMC-200006` → `TMC`), add `LIN` to every row after 2018-10-31, and dedupe and sort each row.
+- Cleaning steps in `sp500_historical.ipynb` that apply only to the original file: strip the `-YYYYMM` delisting suffix (`TMC-200006` → `TMC`), apply `sp500_original_corrections.csv`, and dedupe and sort each row.
+- `sp500_original_corrections.csv` patches the original file without modifying it. Columns: `start,end,action,ticker,company,note,source`. Each row adds or removes `ticker` in every original row dated on or after `start` and, when `end` is set, before `end`. It does not create rows, so a correction can only touch dates that already exist in the original. The first entry is the LIN fix. Only add a correction when a dated source confirms it.
 - Tickers use dot notation for share classes (`BF.B`, `BRK.B`), matching Wikipedia. A symbol change shows up as a remove plus an add, with no link between the old and new symbols.
 - Membership is not always exactly 500 tickers (487 in the first row). This is documented in README.md, so don't "fix" it.
