@@ -8,7 +8,9 @@
 
 - `S&P 500 Historical Components & Changes (Updated).csv`: contains historical S&P 500 index membership from 1996 til MM-DD-YYYY.  Output from 'sp500_historical.ipynb' 
 - `S&P 500 Historical Components & Changes.csv`: original historical S&P 500 index membership csv file.  Input to 'sp500_historical.ipynb'
-- `sp500_changes_since_2019.csv`: S&P 500 composition changes since 2019.  Input to 'sp500_historical.ipynb'
+- `sp500_changes_since_2019.csv`: S&P 500 composition changes since 2019, one row per ticker added or removed, with the reason and a source.  Input to 'sp500_historical.ipynb'
+- `sp500_original_corrections.csv`: corrections to the original 1996-2019 list (currently the missing LIN), each with a note and a source.  Input to 'sp500_historical.ipynb'
+- `sp500_original_keep_suffix.csv`: delisted companies in the original list whose `-YYYYMM` suffix is kept so they aren't merged with a later company that took over their ticker.  Input to 'sp500_historical.ipynb'
 - `sp500.csv`: composition of S&P 500.  Output from 'sp500.ipynb'.  Input to 'sp500_historical.ipynb'
 
 - `sp500.ipynb`: retrieves current S&P 500 composition from Wikipedia and outputs 'sp500.csv'
@@ -22,20 +24,22 @@
 
 (2) The ticker names are correct on any day you pick from the csv file.  If they are missing later, you can assume they were removed from the index and you sell that position.  Even if the company was not removed but the symbol changed, you sell.  Your algorithm will pick up the new name if it meets your criteria.  So you don't actually need the company name or any other information linking the symbols.
 
+The 1996-2019 part of the list uses a different ticker convention.  The original file uses Norgate-style symbols, not the tickers that traded on each day: each company's history is filed under its later ticker (e.g. Hewlett-Packard appears as HPQ in 1996, when it traded as HWP), and delisted companies carry a `-YYYYMM` suffix.  The notebook strips that suffix, except for 14 delisted companies whose base ticker was later taken over by another index member, which are listed in `sp500_original_keep_suffix.csv`.  For example, BankAmerica stays `BAC-199809` so that it isn't merged with NationsBank (`BAC`).  From 2019 on, tickers are the ones that traded on each day, and a symbol change is recorded as a removal plus an addition.
+
 (3) Andreas is a professional, so I trust that his information is accurate.  In the book, he uses Norgate Data for his stock timeseries data.  Another cheaper alternative is eoddata.  You need this for the delisted and changed symbols in the S&P 500 history.  Yahoo Finance only keeps current stock history.  I'm grateful that they provide this for free.  But if you want to backtest stocks, you are going to need to purchase data.  
 
 (4) I feel confident that the Wikipedia has the correct current members. I make sure my final list matches the Wikipedia. I'm also very careful to make the changes file `sp500_changes_since_2019.csv` as accurate as possible.
 
-(5) It's generally not the case that there are exactly 500 stocks in the S&P 500. As of 05-05-2021, there are 505. Sometimes there may be a few less than 500 because of the timing of additions/removals to/from the index. There are 487 symbols in the first row. This is part of the original list I got from Andreas Clenow with only data cleaning and removal of duplicates (which I verified doesn't remove any unique symbols). I feel like there may be some missing symbols for those first 5 years, but I have no way to independently check it. The number of symbols seems to slowly increase moving forward in time. On 2001-01-16 there are 494 symbols and it never falls below that number again. If this is a concern (not close enough to 500), perhaps just don't use the first ~5 years of data. That still gives you over 20 years beginning in 2001.
+(5) It's generally not the case that there are exactly 500 stocks in the S&P 500. As of 05-05-2021, there are 505. Sometimes there may be a few less than 500 because of the timing of additions/removals to/from the index. There are 497 symbols in the first row.  The first row used to have 487 symbols.  The missing ones were companies lost when the `-YYYYMM` suffixes were stripped: two different companies with the same base ticker were merged into one (e.g. BankAmerica `BAC-199809` and NationsBank `BAC` both in 1996).  Keeping the suffix for those 14 companies (see note 2) brought the low counts in the early years close to 500.
 
-Here are the some statistics for all the rows as of 05-05-2021.  
+Here are some statistics for all the rows as of 12-04-2026.  
 ```
-count  2595    (number of rows)  
-mean   496.44  (number of symbols)  
-std    5.04  
-min    487  
-25%    494  
-50%    497  
-75%    499  
+count  2734    (number of rows)  
+mean   500.87  (number of symbols)  
+std    2.43  
+min    497  
+25%    500  
+50%    500  
+75%    501  
 max    507
 ```
