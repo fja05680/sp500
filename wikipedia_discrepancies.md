@@ -24,12 +24,13 @@ Rows confirmed by a dated source. The changes file uses the correct date.
 
 ## Dates that look like announcement dates
 
-For these changes, Wikipedia's date is the publication date of the newspaper article it cites, and the article announces a change still to come. The original list (Clenow) shows later dates. No S&P release has been found to confirm the exact dates, so the original's dates are kept.
+For these changes, Wikipedia's date appears to be the day the change was announced: for the 1998 and 2000 rows it is the publication date of the newspaper article Wikipedia cites, which announces a change still to come, and for Cooper Industries the news report shows S&P announcing the change on or after that date. The original list (Clenow) shows later dates. No S&P release has been found to confirm the exact dates, so the original's dates are kept.
 
 | Change | Wikipedia | Original list (first day as member / first day out) | Wikipedia's source |
 |---|---|---|---|
 | Carnival (CCL) replaces General Re (GRN) | 1998-12-11 | 1998-12-22 | [LA Times, 1998-12-11](https://www.latimes.com/archives/la-xpm-1998-dec-11-fi-52806-story.html) |
 | Firstar (FSR) replaces Amoco (AN); Compuware (CPWR) replaces SunAmerica (SAI) | 1998-12-11 | 1999-01-04 | same |
+| Cooper Industries (CBE) replaces Janus Capital (JNS) | 2011-11-18 | 2011-11-23 | AP via [EdisonReport, 2011-11-22](https://edisonreport.com/2011/11/22/cooper-added-to-sp-500/): Cooper's shares rose on Monday 11-21 after S&P said it *would* add the company |
 | Intuit, Symbol Technologies, Allegheny Energy and Ambac replace Bethlehem Steel, Owens-Illinois, W. R. Grace and Crown Cork & Seal | 2000-12-05 | 2000-12-11 | [New York Times, 2000-12-05](https://www.nytimes.com/2000/12/05/business/s-p-eliminates-4-old-line-stocks-from-its-500-index.html) |
 
 ## Wrong company removed
@@ -49,12 +50,14 @@ Wikipedia sometimes gives a ticker the company did not trade under on that date.
 |---|---|---|---|
 | Baker Hughes combines with GE Oil & Gas (2017) | adds **BKR** on 2017-07-07 | **BHGE**. The company traded as BHGE from 2017-07-05 and became BKR only on 2019-10-18. BHI last traded on 2017-07-03. No S&P release for the 2017 change has been found, so the changes file dates the switch by trading: BHI → BHGE on 2017-07-05 | [GE, 2017-07-03](https://www.ge.com/news/press-releases/ge-announces-completion-ge-oil-gas-and-baker-hughes-merger) |
 | News Corporation splits (2013) | adds **NWSA** on 2013-07-01, named "21st Century Fox", in place of Apollo Group | **NWSA** was the new News Corp, the spin-off. The old News Corporation, already in the index, renamed itself Twenty-First Century Fox and traded as **FOXA** from 2013-07-01; S&P kept it and added the new News Corp in place of Apollo | [S&P, 2013-06-20](https://www.spice-indices.com/idpfiles/spice-assets/resources/public/documents/12413_spinnewsrodt54.pdf), [21st Century Fox, 2013-07-01](https://announcements.asx.com.au/asxpdf/20130701/pdf/42gs20qmq2ywvt.pdf) |
+| AGL Resources replaces Nicor (2011) | adds **GAS** on 2011-12-12, saying AGL kept the GAS ticker | **AGL**. AGL Resources joined after the close on 2011-12-12 (first day 12-13) still trading as AGL; it took Nicor's GAS ticker only on 2011-12-16 | [AGL Resources, 2011-12-09](https://www.sec.gov/Archives/edgar/data/0001004155/000100415511000275/exhibit_99-1.htm) |
 | Fortune Brands moves to the S&P MidCap 400 (2022) | removes **FBHS** on 2022-12-19 | **FBIN**. The company was renamed Fortune Brands Innovations and traded as FBIN from 2022-12-15. S&P's release, dated before the rename, uses FBHS | [S&P, 2022-12-12](https://press.spglobal.com/2022-12-12-First-Solar-Set-to-Join-S-P-500-Fortune-Brands-Innovations-to-Join-S-P-MidCap-400-MasterBrand-to-Join-S-P-SmallCap-600) |
 
 ## Missing from the change log
 
-- **Ticker renames.** The change log leaves out most symbol changes of companies already in the index, for example PCLN → BKNG (2018), FB → META (2022) and EQR → VMRK (2026). `sp500_changes.csv` records each one as a remove plus an add on the first day the new ticker traded (`reason` = `rename`). The 2012–2018 rename rows each cite a source; most of the hand-entered renames from 2019 on don't have one yet.
+- **Ticker renames.** The change log leaves out most symbol changes of companies already in the index, for example PCLN → BKNG (2018), FB → META (2022) and EQR → VMRK (2026). `sp500_changes.csv` records each one as a remove plus an add on the first day the new ticker traded (`reason` = `rename`). The 2011–2018 rename rows each cite a source; most of the hand-entered renames from 2019 on don't have one yet.
 - **Four Corners Property Trust (2015).** Spun off from Darden Restaurants, FCPT was in the S&P 500 for one day on a zero-price basis: added after the close on 2015-11-09 and removed after the close on 2015-11-10 ([S&P, 2015-11-02](https://press.spglobal.com/2015-11-02-Four-Corners-Property-Trust-Set-to-Join-the-S-P-SmallCap-600)). The change log has no entry. The original list keeps it until 2015-11-17.
+- **Noble Corp. replaces QLogic (2011).** Noble (NE) replaced QLogic (QLGC) after the close on 2011-01-14 (first trading day as a member: 2011-01-18) ([S&P, 2011-01-11](https://prnewswire.com/news-releases/standard--poors-announces-changes-to-us-indices-113309334.html)). The change log has no entry.
 - **WPX Energy replaces Compuware (2012).** Williams spun off WPX Energy, which replaced Compuware after the close on 2011-12-30 (first trading day as a member: 2012-01-03) ([S&P, 2011-12-22](https://www.prnewswire.com/news-releases/sp-indices-announces-changes-to-us-indices-136108648.html)). The change log has no entry.
 - **Praxair → Linde (2018).** Praxair (PX) stopped trading at the close on 2018-10-30, and Linde plc (LIN) succeeded it. The change log has no entry. The changes file removes PX on 2018-10-31 and adds LIN on 2018-11-06, the date the original list shows. S&P's own effective date for Linde has not been confirmed.
 
