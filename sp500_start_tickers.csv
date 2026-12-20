@@ -14,7 +14,7 @@ ATGE,DV,DeVry,Left the S&P 500 as DV on 2012-10-01; ATGE is the ticker it took l
 AZA.A,AZA,Alza,"Left the S&P 500 as AZA on 2001-06-25, after Johnson & Johnson acquired it.",
 BEAM,FO,Fortune Brands,Traded as FO until 2011-10-03; Beam Inc. (BEAM) from 2011-10-04.,https://businesswire.com/news/home/20111003006853/en/Fortune-Brands-to-Complete-Spin-Off-of-Home-Security-Business-and-Become-Pure-Play-Spirits-Company-Named-Beam
 BHGE,BHI,Baker Hughes,Traded as BHI until 2017-07-03.,https://www.ge.com/news/press-releases/ge-announces-completion-ge-oil-gas-and-baker-hughes-merger
-BIG,BLI,Big Lots,Traded as BLI until 2006-08-17; BIG from 2006-08-18.,https://www.sec.gov/Archives/edgar/data/0000768835/000095015206007140/l21974aexv99w1.htm
+BIG,CNS,Consolidated Stores,"Traded as CNS until 2001-05-15, as BLI (Big Lots) from 2001-05-16 until 2006-08-17, and as BIG from 2006-08-18.",https://www.sec.gov/Archives/edgar/data/0000768835/000095015206007140/l21974aexv99w1.htm
 BKNG,PCLN,The Priceline Group,Renamed Booking Holdings; traded as PCLN until 2018-02-26.,https://www.sec.gov/Archives/edgar/data/0001075531/000107553118000008/a8-knamechange2018.htm
 BTUUQ,BTU,Peabody Energy,Traded as BTU while in the S&P 500 (left 2014-09-22); BTUUQ is the name it took after its 2016 bankruptcy filing.,https://www.spice-indices.com/idpfiles/spice-assets/resources/public/documents/110952_fall4cgnx6wabc5uhs4btu5uri4ghc.pdf
 CAR,CD,Cendant,Left the S&P 500 as CD on 2006-08-01; CAR is the ticker it took in September 2006 as Avis Budget Group.,
@@ -27,6 +27,7 @@ CE,CEFT,Concord EFS,Traded on Nasdaq as CEFT until 2002-11-06 and on the NYSE as
 CFC,CCR,Countrywide Credit Industries,Traded as CCR until 2002-11-12; renamed Countrywide Financial (CFC) on 2002-11-13.,https://www.sec.gov/Archives/edgar/data/0000025191/000002519102000102/form8knov12-02.htm
 CIT.A,CIT,CIT Group,"Left the S&P 500 as CIT on 2001-06-04, after Tyco acquired it.",
 CITGQ,CIT,CIT Group,Left the S&P 500 as CIT on 2009-07-27; CITGQ is the name it took after its November 2009 bankruptcy filing.,https://www.internetnews.com/blog/red-hat-joins-the-sp-500
+CMI,CUM,Cummins,Traded as CUM until 2003-12-10 and as CMI from 2003-12-11.,https://www.quantumonline.com/search.cfm?tickersymbol=CUM*&sopt=symbol
 CNP,REI,Reliant Energy,Traded as REI until 2002-09-30; renamed CenterPoint Energy (CNP) on 2002-10-01.,https://www.sec.gov/Archives/edgar/data/0001130310/000095012902004816/h00134e8vk.txt
 COC.B,COC.B,Conoco,"Conoco's Class B shares (COC.B) were the S&P 500 member; Conoco combined its two classes into one, trading as COC, on 2001-10-08, and left the S&P 500 on 2002-09-03.",https://www.sec.gov/Archives/edgar/data/0001066806/000095012901503146/h90874ex99-1.txt
 COP,P,Phillips Petroleum,"The original files Phillips Petroleum under ConocoPhillips (COP); Phillips traded as P until the merger with Conoco, and ConocoPhillips as COP from 2002-09-03.",https://www.sec.gov/Archives/edgar/data/0001163165/000089882202001082/pressrelease.txt
@@ -53,6 +54,7 @@ FTR,CZN,Citizens Communications,Traded as CZN until 2008-07-30; Frontier Communi
 GHC,WPO,The Washington Post Company,Traded as WPO until 2013-11-27; Graham Holdings (GHC) from 2013-11-29.,https://www.sec.gov/Archives/edgar/data/104889/000095015713000413/ex99-1.htm
 GOOGL,GOOG,Google (Class A),Class A traded as GOOG until 2014-04-02 and as GOOGL from 2014-04-03.,https://www.nasdaqtrader.com/TraderNews.aspx?id=ETA2014-24
 HES,AHC,Amerada Hess,Traded as AHC until 2006-05-08; Hess Corporation (HES) from 2006-05-09.,https://iseoptions.com/marketplace/files/adjustments/2006/2006-092-Amerada_Hess_Corp._(AHC)_Ticker_Symbol_Change-20060508.pdf
+HOG,HDI,Harley-Davidson,Traded as HDI until 2006-08-14 and as HOG from 2006-08-15.,https://powersportsbusiness.com/uncategorized/2006/08/15/h-d-turns-to-hog-on-nyse/
 HPQ,HWP,Hewlett-Packard,Traded as HWP until 2002-05-03 and as HPQ from 2002-05-06.,https://www.sec.gov/Archives/edgar/data/47217/000091205702018930/a2078894z8-k.txt
 HSH,SLE,Sara Lee,"Left the S&P 500 as SLE on 2012-06-29, the day the post-spin company began trading as HSH (Hillshire Brands).",https://www.sec.gov/Archives/edgar/data/0000023666/000119312512295170/d377100dex991.htm
 IAC,IACI,IAC/InterActiveCorp,Left the S&P 500 as IACI on 2008-08-21; it later changed its ticker to IAC.,
@@ -85,6 +87,7 @@ RDS.A,RD,Royal Dutch Petroleum,"Left the S&P 500 as RD on 2002-07-22; RDS.A is t
 RSHCQ,RSH,RadioShack,Left the S&P 500 as RSH on 2011-07-01; RSHCQ is the name it took after its later bankruptcy filing.,https://prnewswire.com/news-releases/standard--poors-announces-changes-to-us-indices-124453783.html
 S,FON,Sprint Corporation,Traded as FON until 2005-08-12; Sprint Nextel (S) from 2005-08-15.,https://sec.gov/Archives/edgar/data/101830/000119312505167078/dex991.htm
 S-200503,S,"Sears, Roebuck and Co.",Traded as S until it merged into Sears Holdings; left the S&P 500 on 2005-03-28.,
+SAF,SAFC,Safeco,Traded on Nasdaq as SAFC until 2006-11-29 and on the NYSE as SAF from 2006-11-30.,https://www.insurancejournal.com/news/west/2006/11/30/74657.htm
 SCHW,SCH,The Charles Schwab Corporation,Traded as SCH on the NYSE until 2005-12-19; SCHW on Nasdaq from 2005-12-20.,https://www.sec.gov/Archives/edgar/data/0000316709/000118143105066971/rrd100067.htm
 SPGI,MHP,McGraw-Hill,"Traded as MHP until 2013-05-13, as MHFI (McGraw Hill Financial) until 2016-04-27, then as SPGI.",https://press.spglobal.com/2013-05-14-McGraw-Hill-Financial-to-Begin-NYSE-Trading-Under-New-MHFI-Stock-Symbol-on-Tuesday-May-14-at-the-Opening-Bell
 SUNEQ,WFR,MEMC Electronic Materials,"Left the S&P 500 as WFR on 2011-12-19; SUNEQ is the name it took later as SunEdison, after its bankruptcy filing.",https://www.aol.com/2011-12-13-these-companies-will-make-big-moves-this-friday.html

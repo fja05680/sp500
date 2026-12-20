@@ -21,6 +21,8 @@ date,action,ticker,company,reason,related,note,source
 2001-04-03,remove,BGG,Briggs & Stratton,market cap,MIR,"Southern Company spun off Mirant (formerly Southern Energy, which began trading as MIR on 2001-01-22), distributing its shares on 2001-04-02. No S&P notice has been found; the date is the original list's.",https://www.sec.gov/Archives/edgar/data/0001010775/000101077501500005/sei8-kye.txt
 2001-05-14,add,PBG,Pepsi Bottling Group,replacement,ADPT,Market capitalization changes. No S&P notice has been found; the date is the original list's.,
 2001-05-14,remove,ADPT,Adaptec,market cap,PBG,Market capitalization changes. No S&P notice has been found; the date is the original list's.,
+2001-05-16,add,BLI,Big Lots,rename,CNS,"Consolidated Stores renamed itself Big Lots, and its NYSE ticker changed from CNS to BLI on 2001-05-16.",https://www.sec.gov/Archives/edgar/data/0000768835/000095015201506448/l91878ae10-q.htm
+2001-05-16,remove,CNS,Consolidated Stores,rename,BLI,"Consolidated Stores renamed itself Big Lots, and its NYSE ticker changed from CNS to BLI on 2001-05-16.",https://www.sec.gov/Archives/edgar/data/0000768835/000095015201506448/l91878ae10-q.htm
 2001-06-04,add,TMPW,TMP Worldwide,replacement,CIT,Tyco International completed its acquisition of CIT Group on 2001-06-01. No S&P notice has been found; the date is the original list's.,
 2001-06-04,remove,CIT,CIT Group,acquired,TMPW,Tyco International completed its acquisition of CIT Group on 2001-06-01. No S&P notice has been found; the date is the original list's.,
 2001-06-25,add,ZION,Zions Bancorporation,replacement,AZA,Johnson & Johnson acquired Alza. No S&P notice has been found; the date is the original list's.,
@@ -149,6 +151,8 @@ date,action,ticker,company,reason,related,note,source
 2003-10-16,remove,AOL,AOL Time Warner,rename,TWX,"AOL Time Warner renamed itself Time Warner on 2003-10-16, and its NYSE ticker changed from AOL to TWX that day.",https://www.sec.gov/Archives/edgar/data/0001105705/000110570503000096/timewarnerinc8k.txt
 2003-11-13,add,BIIB,Biogen Idec,replacement,BGEN,IDEC Pharmaceuticals acquired Biogen on 2003-11-12 and renamed itself Biogen Idec; the combined company began trading on Nasdaq as BIIB (formerly IDEC's IDPH) on 2003-11-13 and replaced Biogen in the index. No S&P notice has been found; the date is the original list's.,https://www.sec.gov/Archives/edgar/data/0000875045/000104746903037053/a2122254zex-99_1.htm
 2003-11-13,remove,BGEN,Biogen,acquired,BIIB,IDEC Pharmaceuticals acquired Biogen on 2003-11-12 and renamed itself Biogen Idec; the combined company began trading on Nasdaq as BIIB (formerly IDEC's IDPH) on 2003-11-13 and replaced Biogen in the index. No S&P notice has been found; the date is the original list's.,https://www.sec.gov/Archives/edgar/data/0000875045/000104746903037053/a2122254zex-99_1.htm
+2003-12-11,add,CMI,Cummins,rename,CUM,Cummins' NYSE ticker changed from CUM to CMI. QuantumOnline dates the change 2003-12-11; no company or NYSE notice has been found. Cummins' 10-K for 2001 still gives CUM.,https://www.quantumonline.com/search.cfm?tickersymbol=CUM*&sopt=symbol
+2003-12-11,remove,CUM,Cummins,rename,CMI,Cummins' NYSE ticker changed from CUM to CMI. QuantumOnline dates the change 2003-12-11; no company or NYSE notice has been found. Cummins' 10-K for 2001 still gives CUM.,https://www.quantumonline.com/search.cfm?tickersymbol=CUM*&sopt=symbol
 2004-02-27,add,MTB,M&T Bank,replacement,CE,First Data acquired Concord EFS. No S&P notice has been found; the date is the original list's.,
 2004-02-27,remove,CE,Concord EFS,acquired,MTB,First Data acquired Concord EFS. No S&P notice has been found; the date is the original list's.,
 2004-03-25,add,CMX,Caremark Rx,replacement,TUP,Market capitalization changes. No S&P notice has been found; the date is the original list's.,
@@ -281,6 +285,8 @@ date,action,ticker,company,reason,related,note,source
 2006-08-01,remove,GTW,Gateway,market cap,,Market capitalization changes. The date is the original list's. Which addition replaced which removal has not been confirmed.,
 2006-08-11,add,CME,Chicago Mercantile Exchange Holdings,replacement,KMG,Anadarko acquired Kerr-McGee. No S&P notice has been found; the date is the original list's.,
 2006-08-11,remove,KMG,Kerr-McGee,acquired,CME,Anadarko acquired Kerr-McGee. No S&P notice has been found; the date is the original list's.,
+2006-08-15,add,HOG,Harley-Davidson,rename,HDI,Harley-Davidson changed its NYSE ticker from HDI to HOG at the open on 2006-08-15.,https://powersportsbusiness.com/uncategorized/2006/08/15/h-d-turns-to-hog-on-nyse/
+2006-08-15,remove,HDI,Harley-Davidson,rename,HOG,Harley-Davidson changed its NYSE ticker from HDI to HOG at the open on 2006-08-15.,https://powersportsbusiness.com/uncategorized/2006/08/15/h-d-turns-to-hog-on-nyse/
 2006-08-18,add,BIG,Big Lots,rename,BLI,Big Lots changed its NYSE ticker from BLI to BIG effective with trading on 2006-08-18.,https://www.sec.gov/Archives/edgar/data/0000768835/000095015206007140/l21974aexv99w1.htm
 2006-08-18,remove,BLI,Big Lots,rename,BIG,Big Lots changed its NYSE ticker from BLI to BIG effective with trading on 2006-08-18.,https://www.sec.gov/Archives/edgar/data/0000768835/000095015206007140/l21974aexv99w1.htm
 2006-10-02,add,SII,Smith International,replacement,,Smith International joined the S&P 500. The date is the original list's. Which addition replaced which removal has not been confirmed.,
@@ -297,6 +303,8 @@ date,action,ticker,company,reason,related,note,source
 2006-11-17,remove,ACV,Alberto-Culver,market cap,CTSH,Alberto-Culver separated into Sally Beauty Holdings and a new Alberto-Culver; Cognizant replaced it. No S&P notice has been found; the date is the original list's. Cognizant's first day there is 2006-11-17.,
 2006-11-20,add,BTU,Peabody Energy,replacement,HCA,A private equity group led by Bain Capital and KKR acquired HCA. No S&P notice has been found; the date is the original list's. Peabody's first day there is 2006-11-20.,
 2006-11-20,remove,HCA,HCA Inc.,acquired,BTU,A private equity group led by Bain Capital and KKR acquired HCA. No S&P notice has been found; the date is the original list's. Peabody's first day there is 2006-11-20.,
+2006-11-30,add,SAF,Safeco,rename,SAFC,"Safeco moved from Nasdaq (SAFC) to the NYSE, where it began trading as SAF on 2006-11-30.",https://www.insurancejournal.com/news/west/2006/11/30/74657.htm
+2006-11-30,remove,SAFC,Safeco,rename,SAF,"Safeco moved from Nasdaq (SAFC) to the NYSE, where it began trading as SAF on 2006-11-30.",https://www.insurancejournal.com/news/west/2006/11/30/74657.htm
 2006-12-01,add,IACI,IAC/InterActiveCorp,replacement,,IAC/InterActiveCorp joined the S&P 500. The date is the original list's. Which addition replaced which removal has not been confirmed.,
 2006-12-01,add,STR,Questar,replacement,,Questar joined the S&P 500. The date is the original list's. Which addition replaced which removal has not been confirmed.,
 2006-12-01,remove,LU,Lucent Technologies,acquired,,Alcatel acquired Lucent (forming Alcatel-Lucent). The date is the original list's. Which addition replaced which removal has not been confirmed.,
