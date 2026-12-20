@@ -13,6 +13,7 @@ Rows confirmed by a dated source. The changes file uses the correct date.
 | Brighthouse Financial (BHF) added | 2017-08-08 | 2017-08-07 | [S&P, 2017-07-31](https://www.spice-indices.com/idpfiles/spice-assets/resources/public/documents/560953_spinmetnoganfcn546.pdf): BHF added before the open on August 7; AutoNation (AN) removed a day later, on August 8 |
 | WellCare (WCG) replaces XL Group (XL) | 2018-09-14 | 2018-09-17 | [S&P, 2018-09-11](https://press.spglobal.com/2018-09-11-WellCare-Health-Plans-Set-to-Join-S-P-500-HealthEquity-to-Join-S-P-MidCap-400-Laredo-Petroleum-to-Join-S-P-SmallCap-600): "effective prior to the open of trading on Monday, September 17" |
 | Okta (OKTA) replaces Kenvue (KVUE) | 2026-10-30 | 2026-11-04 | [S&P, 2026-10-30](https://press.spglobal.com/2026-10-30-Okta-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600): effective before the open on Wednesday, November 4. Wikipedia gives the announcement date |
+| Fortune Brands Home & Security (FBHS) replaces Cablevision (CVC) | 2016-06-22 | after the close on 2016-06-23 (first trading day as a member: 2016-06-24) | [S&P, 2016-06-21](https://www.spice-indices.com/idpfiles/spice-assets/resources/public/documents/364753_cablehorse45mi.pdf) |
 | Airgas (ARG) replaces Cooper Industries (CBE) | 2009-09-28 | after the close on 2009-09-08 (first trading day as a member: 2009-09-09) | [Airgas](https://airgasspecialtyproducts.com/airgas-added-to-sp-500-index/); the original list agrees |
 
 ## Dates that look like announcement dates
@@ -24,6 +25,15 @@ For these changes, Wikipedia's date is the publication date of the newspaper art
 | Carnival (CCL) replaces General Re (GRN) | 1998-12-11 | 1998-12-22 | [LA Times, 1998-12-11](https://www.latimes.com/archives/la-xpm-1998-dec-11-fi-52806-story.html) |
 | Firstar (FSR) replaces Amoco (AN); Compuware (CPWR) replaces SunAmerica (SAI) | 1998-12-11 | 1999-01-04 | same |
 | Intuit, Symbol Technologies, Allegheny Energy and Ambac replace Bethlehem Steel, Owens-Illinois, W. R. Grace and Crown Cork & Seal | 2000-12-05 | 2000-12-11 | [New York Times, 2000-12-05](https://www.nytimes.com/2000/12/05/business/s-p-eliminates-4-old-line-stocks-from-its-500-index.html) |
+
+## Wrong company removed
+
+Twice in 2016, an S&P 500 company acquired another member and then took the target's name and ticker. Wikipedia removes the acquirer, but S&P removed the target. The acquirer stayed in the index under the target's old ticker.
+
+| Change | Wikipedia | What happened | Source |
+|---|---|---|---|
+| Extra Space Storage (EXR) added, 2016-01-19 | removes ACE | S&P removed The Chubb Corporation (CB). ACE, which had acquired it, stayed and traded as CB from 2016-01-15 | [S&P, 2016-01-13](https://www.spice-indices.com/idpfiles/spice-assets/resources/public/documents/290355_chubbaceextraspacement5546epr.pdf), [Chubb, 2016-01-14](https://news.chubb.com/2016-01-14-ACE-Completes-Acquisition-of-Chubb-Adopts-Chubb-Name-and-Launches-New-Chubb-Brand) |
+| Mettler-Toledo (MTD) added, 2016-09-06 | removes TYC | S&P removed Johnson Controls Inc. (JCI). Tyco, which had acquired it, stayed and traded as JCI from 2016-09-06 | [S&P](https://www.spice-indices.com/idpfiles/spice-assets/resources/public/documents/393354_mtdmpwrwcicnls5466.pdf), [Tyco 8-K](https://www.sec.gov/Archives/edgar/data/0000833444/000110465916143068/a16-17941_18k.htm) |
 
 ## Wrong or anachronistic tickers
 
@@ -41,7 +51,7 @@ Wikipedia sometimes gives a ticker the company did not trade under on that date.
 
 ## Date convention, not errors
 
-Before about 2016, S&P announcements said a change took effect "after the close of trading on D". Wikipedia records D. This repo records the first trading day as a member, usually D plus one trading day. About 116 changes before 2016 therefore show one trading day earlier on Wikipedia than in this repo. A sample of 24 announcements all matched the repo's convention. From about 2016, S&P says "effective prior to the open on D", and the two agree.
+Until early 2017, S&P announcements said a change took effect "after the close of trading on D". Wikipedia records D. This repo records the first trading day as a member, usually D plus one trading day. About 116 changes before 2016 therefore show one trading day earlier on Wikipedia than in this repo. A sample of 24 announcements all matched the repo's convention. From about February 2017, S&P says "effective prior to the open on D", and the two agree.
 
 The constituents page ("List of S&P 500 companies") is updated by editors, sometimes a day before or after the effective date. For example, CBOE replacing PBI shows a day early. A revision dated near a change shouldn't be relied on for that day's membership.
 
