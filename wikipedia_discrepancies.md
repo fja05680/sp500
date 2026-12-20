@@ -15,6 +15,7 @@ Rows confirmed by a dated source. The changes file uses the correct date.
 | Okta (OKTA) replaces Kenvue (KVUE) | 2026-10-30 | 2026-11-04 | [S&P, 2026-10-30](https://press.spglobal.com/2026-10-30-Okta-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600): effective before the open on Wednesday, November 4. Wikipedia gives the announcement date |
 | Fortune Brands Home & Security (FBHS) replaces Cablevision (CVC) | 2016-06-22 | after the close on 2016-06-23 (first trading day as a member: 2016-06-24) | [S&P, 2016-06-21](https://www.spice-indices.com/idpfiles/spice-assets/resources/public/documents/364753_cablehorse45mi.pdf) |
 | CSRA (CSRA) added on its spin-off from Computer Sciences | 2015-12-01 | after the close on 2015-11-27 (first trading day as a member: 2015-11-30). Computer Sciences (CSC) left a day later, on 2015-12-01 | [S&P, 2015-11-23](https://www.spice-indices.com/idpfiles/spice-assets/resources/public/documents/265783_csracscspinzeropsem645.pdf) |
+| United Rentals (URI) and Universal Health Services (UHS) replace Peabody Energy (BTU) and Graham Holdings (GHC) | 2014-09-20 (a Saturday) | after the close on 2014-09-19 (first trading day as a member: 2014-09-22) | [S&P, 2014-09-12](https://www.spice-indices.com/idpfiles/spice-assets/resources/public/documents/110952_fall4cgnx6wabc5uhs4btu5uri4ghc.pdf) |
 | Airgas (ARG) replaces Cooper Industries (CBE) | 2009-09-28 | after the close on 2009-09-08 (first trading day as a member: 2009-09-09) | [Airgas](https://airgasspecialtyproducts.com/airgas-added-to-sp-500-index/); the original list agrees |
 
 ## Dates that look like announcement dates
@@ -47,7 +48,7 @@ Wikipedia sometimes gives a ticker the company did not trade under on that date.
 
 ## Missing from the change log
 
-- **Ticker renames.** The change log leaves out most symbol changes of companies already in the index, for example PCLN → BKNG (2018), FB → META (2022) and EQR → VMRK (2026). `sp500_changes.csv` records each one as a remove plus an add on the first day the new ticker traded (`reason` = `rename`). The 2017 and 2018 rename rows each cite a source; most of the earlier hand-entered renames from 2019 on don't have one yet.
+- **Ticker renames.** The change log leaves out most symbol changes of companies already in the index, for example PCLN → BKNG (2018), FB → META (2022) and EQR → VMRK (2026). `sp500_changes.csv` records each one as a remove plus an add on the first day the new ticker traded (`reason` = `rename`). The 2014–2018 rename rows each cite a source; most of the hand-entered renames from 2019 on don't have one yet.
 - **Four Corners Property Trust (2015).** Spun off from Darden Restaurants, FCPT was in the S&P 500 for one day on a zero-price basis: added after the close on 2015-11-09 and removed after the close on 2015-11-10 ([S&P, 2015-11-02](https://press.spglobal.com/2015-11-02-Four-Corners-Property-Trust-Set-to-Join-the-S-P-SmallCap-600)). The change log has no entry. The original list keeps it until 2015-11-17.
 - **Praxair → Linde (2018).** Praxair (PX) stopped trading at the close on 2018-10-30, and Linde plc (LIN) succeeded it. The change log has no entry. The changes file removes PX on 2018-10-31 and adds LIN on 2018-11-06, the date the original list shows. S&P's own effective date for Linde has not been confirmed.
 

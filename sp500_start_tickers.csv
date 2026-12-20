@@ -3,16 +3,19 @@ AABA,YHOO,Yahoo!,Left the S&P 500 as YHOO on 2017-06-19; AABA is the ticker it t
 AGN,ACT,Actavis,Traded as ACT until 2015-06-12; took the Allergan plc name and the AGN ticker.,https://www.sec.gov/Archives/edgar/data/0001578845/000119312515223399/d942720dex991.htm
 AGN-201503,AGN,Allergan Inc.,"The original Allergan, traded as AGN until Actavis acquired it in March 2015.",https://www.spice-indices.com/idpfiles/spice-assets/resources/public/documents/155946_americanair1agn5.pdf
 ANDV,TSO,Tesoro,Traded as TSO until 2017-07-31.,https://www.sec.gov/Archives/edgar/data/0000050104/000005010417000180/andvnamechange8-k.htm
+ANTM,WLP,WellPoint,Traded as WLP until 2014-12-02; renamed Anthem (ANTM) on 2014-12-03.,https://businesswire.com/news/home/20141203005152/en/WellPoint-Changes-Corporate-Name-to-Anthem-Inc.
 APTV,DLPH,Delphi Automotive,Traded as DLPH until 2017-12-04.,https://www.sec.gov/Archives/edgar/data/1521332/000119312517363912/d453817d8k.htm
 ARNC,AA,Alcoa Inc.,Traded as AA until 2016-10-31; renamed Arconic.,https://www.sec.gov/Archives/edgar/data/0000004281/000119312516755445/d273759dex991.htm
 BHGE,BHI,Baker Hughes,Traded as BHI until 2017-07-03.,https://www.ge.com/news/press-releases/ge-announces-completion-ge-oil-gas-and-baker-hughes-merger
 BKNG,PCLN,The Priceline Group,Renamed Booking Holdings; traded as PCLN until 2018-02-26.,https://www.sec.gov/Archives/edgar/data/0001075531/000107553118000008/a8-knamechange2018.htm
+BTUUQ,BTU,Peabody Energy,Traded as BTU while in the S&P 500 (left 2014-09-22); BTUUQ is the name it took after its 2016 bankruptcy filing.,https://www.spice-indices.com/idpfiles/spice-assets/resources/public/documents/110952_fall4cgnx6wabc5uhs4btu5uri4ghc.pdf
 CB,ACE,ACE Limited,Traded as ACE until 2016-01-14; took the Chubb name and the CB ticker.,https://news.chubb.com/2016-01-14-ACE-Completes-Acquisition-of-Chubb-Adopts-Chubb-Name-and-Launches-New-Chubb-Brand
 CB-201601,CB,The Chubb Corporation,"The old Chubb, traded as CB until it was acquired by ACE on 2016-01-14.",https://www.spice-indices.com/idpfiles/spice-assets/resources/public/documents/290355_chubbaceextraspacement5546epr.pdf
 CBRE,CBG,CBRE Group,Traded as CBG until 2018-03-18.,https://www.sec.gov/Archives/edgar/data/0001138118/000156459018004821/cbg-8k_20180308.htm
 CPRI,KORS,Michael Kors Holdings,"Traded as KORS until 2019-01-01. The original list also carries this company as KORS until 2018-09-18, so it was counted twice; mapping CPRI to KORS leaves one entry.",https://sec.gov/Archives/edgar/data/1530721/000119312518362322/d653406d8k.htm
 DXC,CSC,Computer Sciences,Left the S&P 500 as CSC on 2015-12-01; DXC is the ticker of the company it merged into in 2017.,https://www.spice-indices.com/idpfiles/spice-assets/resources/public/documents/265783_csracscspinzeropsem645.pdf
 ES,NU,Northeast Utilities,Traded as NU until 2015-02-18.,https://www.sec.gov/Archives/edgar/data/72741/000110465915032649/a15-10114_1424b3.htm
+GOOGL,GOOG,Google (Class A),Class A traded as GOOG until 2014-04-02 and as GOOGL from 2014-04-03.,https://www.nasdaqtrader.com/TraderNews.aspx?id=ETA2014-24
 JCI,TYC,Tyco International,Traded as TYC until 2016-09-02; renamed Johnson Controls International.,https://www.sec.gov/Archives/edgar/data/0000833444/000110465916143068/a16-17941_18k.htm
 JCI-201609,JCI,Johnson Controls Inc.,"The old Johnson Controls, traded as JCI until it was acquired by Tyco on 2016-09-02.",https://www.spice-indices.com/idpfiles/spice-assets/resources/public/documents/393354_mtdmpwrwcicnls5466.pdf
 JEF,LUK,Leucadia National,Renamed Jefferies Financial Group; traded as LUK until 2018-05-23.,https://www.sec.gov/Archives/edgar/data/0000096223/000119312518172047/d578190d8k.htm
@@ -21,6 +24,7 @@ SPGI,MHFI,McGraw Hill Financial,Traded as MHFI until 2016-04-27.,https://press.s
 TGNA,GCI,Gannett,Traded as GCI until 2015-06-26; renamed TEGNA.,https://sec.gov/Archives/edgar/data/39899/000110465915044099/a15-13707_1ex99d2.htm
 TPR,COH,Coach,Traded as COH until 2017-10-30.,https://www.sec.gov/Archives/edgar/data/1116132/000115752317002906/a51707847.htm
 UAA,UA,Under Armour (Class A),Class A traded as UA until 2016-12-06.,https://www.sec.gov/Archives/edgar/data/0001336917/000133691717000017/ua-20161231x10k.htm
+WBA,WAG,Walgreen Co.,Traded as WAG until 2014-12-30; Walgreens Boots Alliance (WBA) from 2014-12-31.,https://www.sec.gov/Archives/edgar/data/0001618921/000119312514457671/d843789d8k12b.htm
 WELL,HCN,Welltower,Traded as HCN until 2018-02-27.,https://prnewswire.com/news-releases/welltower-announces-stock-ticker-change-to-well-300605713.html
 WYND,WYN,Wyndham Worldwide,Left the S&P 500 as WYN on 2018-05-31; WYND is the ticker it took afterwards as Wyndham Destinations.,https://www.spice-indices.com/idpfiles/spice-assets/resources/public/documents/714752_spinwyndxccmicro54.pdf
 ZBH,ZMH,Zimmer Holdings,Traded as ZMH until 2015-06-26.,https://www.sec.gov/Archives/edgar/data/0001136869/000119312515237276/d948441dex991.htm
