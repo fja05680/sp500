@@ -1,138 +1,363 @@
-date,add,remove
-2019-01-18,"TFX","PCG"
-2019-02-15,"ATO","NFX"
-2019-02-27,"WAB","GT"
-2019-04-02,"DOW","BHF"
-2019-06-01,"LHX","HRS"
-2019-06-03,"CTVA,DD","FLR,DWDP"
-2019-06-07,"AMCR","MAT"
-2019-07-01,"MKTX","LLL"
-2019-07-15,"TMUS","RHT"
-2019-08-08,"GL","TMK"
-2019-08-09,"IEX,LDOS","FL,APC"
-2019-09-23,"CDW","TSS"
-2019-09-26,"NVR","JEF"
-2019-10-03,"LVS","NKTR"
-2019-10-18,"BKR","BHGE"
-2019-11-05,"PEAK,NLOK","HCP,SYMC"
-2019-11-21,"NOW","CELG"
-2019-12-05,"WRB,VIAC","VIAB,CBS"
-2019-12-09,"ODFL,TFC","STI,BBT"
-2019-12-10,"J","JEC"
-2019-12-23,"STE,ZBRA,LYV","MAC,TRIP,AMG"
-2020-01-28,"PAYC","WCG"
-2020-03-03,"TT","XEC"
-2020-04-03,"RTX,OTIS,CARR","UTX"
-2020-04-06,"HWM","ARNC,RTN,M"
-2020-05-12,"DXCM,DPZ","AGN,CPRI"
-2020-05-22,"WST","HP"
-2020-06-22,"TYL,TDY,BIO","JWN,HOG,ADS"
-2020-09-18,"LUMN","CTL"
-2020-09-21,"CTLT,TER,ETSY","COTY,KSS,HRB"
-2020-10-07,"POOL","ETFC"
-2020-10-12,"VNT","NBL"
-2020-11-17,"VTRS","MYL"
-2020-12-21,"TSLA","AIV"
-2021-01-07,"ENPH","TIF"
-2021-01-21,"TRMB","CXO"
-2021-02-12,"MPWR","FTI"
-2021-03-22,"CZR,GNRC,PENN,NXPI","VNT,XRX,SLG,FLS"
-2021-04-20,"PTC","VAR"
-2021-05-14,"CRL","FLIR"
-2021-06-04,"OGN","HFC"
-2021-07-21,"MRNA","ALXN"
-2021-08-03,"BBWI","LB"
-2021-08-30,"TECH","MXIM"
-2021-09-20,"BRO,CDAY,MTCH","NOV,UNM,PRGO"
-2021-10-04,"CTRA","COG"
-2021-12-14,"EPAM","KSU"
-2021-12-20,"SBNY,SEDG,FDS","LEG,HBI,WU"
-2022-01-10,"WTW","WLTW"
-2022-02-02,"CEG","GPS"
-2022-02-15,"NDSN","XLNX"
-2022-02-17,"PARA","VIAC"
-2022-03-02,"MOH","INFO"
-2022-04-04,"CPT","PBCT"
-2022-04-11,"WBD","DISCA,DISCK"
-2022-05-10,"BALL","BLL"
-2022-06-08,"VICI","CERN"
-2022-06-09,"META","FB"
-2022-06-21,"ON,KDP","IPGP,UA,UAA"
-2022-06-28,"ELV","ANTM"
-2022-09-19,"INVH,CSGP","PENN,PVH"
-2022-10-03,"EQT,PCG","DRE,CTXS"
-2022-10-12,"TRGP","NLSN"
-2022-11-01,"ACGL","TWTR"
-2022-11-08,"GEN","NLOK"
-2022-12-19,"FSLR","FBHS"
-2022-12-22,"STLD","ABMD"
-2023-01-04,"GEHC","VNO"
-2023-03-15,"PODD,BG","SIVB,SBNY"
-2023-03-20,"FICO","LUMN"
-2023-05-04,"AXON","FRC"
-2023-05-16,"RVTY","PKI"
-2023-06-07,"FI","FISV"
-2023-06-20,"PANW","DISH"
-2023-07-10,"EG","RE"
-2023-08-25,"KVUE","AAP"
-2023-08-30,"COR","ABC"
-2023-09-18,"ABNB,BX","NWL,LNC"
-2023-10-02,"VLTO","DXC"
-2023-10-18,"LULU,HUBB","ATVI,OGN"
-2023-12-18,"UBER,JBL,BLDR","SEE,ALK,SEDG"
-2024-02-01,"DAY","CDAY"
-2024-03-04,"DOC","PEAK"
-2024-03-18,"DECK,SMCI","ZION,WHR"
-2024-03-25,"CPAY","FLT"
-2024-04-01,"SOLV","VFC"
-2024-04-02,"GEV","XRAY"
-2024-05-08,"VST","PXD"
-2024-06-24,"GDDY,CRWD,KKR","ILMN,CMA,RHI"
-2024-07-08,"SW","WRK"
-2024-09-23,"ERIE,DELL,PLTR","BIO,ETSY,AAL"
-2024-09-30,"AMTM",""
-2024-10-01,"","BBWI"
-2024-11-26,"TPL","MRO"
-2024-12-23,"APO,WDAY,LII","QRVO,AMTM,CTLT"
-2025-03-24,"EXE,WSM,TKO,DASH","FMC,CE,TFX,BWA"
-2025-05-19,"COIN","DFS"
-2025-07-09,"DDOG","JNPR"
-2025-07-18,"TTD","ANSS"
-2025-07-23,"XYZ","HES"
-2025-08-08,"PSKY","PARA"
-2025-08-28,"IBKR","WBA"
-2025-09-22,"APP,HOOD,EME","MKTX,CZR,ENPH"
-2025-10-30,"SOLS",""
-2025-10-31,"","KMX"
-2025-11-03,"Q",""
-2025-11-04,"","EMN"
-2025-11-11,"FISV","FI"
-2025-11-28,"SNDK","IPG"
-2025-12-11,"ARES","K"
-2025-12-22,"FIX,CVNA,CRH","MHK,SOLS,LKQ"
-2026-01-14,"MRSH","MMC"
-2026-02-09,"CIEN","DAY"
-2026-03-23,"SATS,COHR,LITE,VRT","PAYC,LW,MOH,MTCH"
-2026-04-09,"CASY","HOLX"
-2026-05-07,"VEEV","CTRA"
-2026-05-21,"BNY","BK"
-2026-06-01,"FDXF",""
-2026-06-02,"","EPAM"
-2026-06-22,"FLEX,MRVL","CPB,POOL"
-2026-06-24,"ECHO","SATS"
-2026-06-29,"HONA",""
-2026-06-30,"","CAG"
-2026-08-05,"FERG","EA"
-2026-08-18,"RDDT,VMRK","AVB,EQR"
-2026-09-21,"BE,P,ILMN","TAP,TTD,BLDR"
-2026-10-01,"VYLR",""
-2026-10-06,"TWLO,SKYD","WBD,CTVA,PSKY"
-2026-11-04,"OKTA","KVUE"
-2026-12-02,"SN","AES"
-2026-12-04,"RKT","TECH"
-
-
-
-
-
-
+date,action,ticker,company,reason,related,note,source
+2019-01-18,add,TFX,Teleflex,replacement,PCG,Pacific Gas & Electric Company filed for bankruptcy.,https://www.spice-indices.com/idpfiles/spice-assets/resources/public/documents/856358_pcg456.pdf
+2019-01-18,remove,PCG,Pacific Gas & Electric Company,bankruptcy,TFX,Pacific Gas & Electric Company filed for bankruptcy.,https://www.spice-indices.com/idpfiles/spice-assets/resources/public/documents/856358_pcg456.pdf
+2019-02-15,add,ATO,Atmos Energy,replacement,NFX,Encana acquired Newfield Exploration.,https://www.spice-indices.com/idpfiles/spice-assets/resources/public/documents/870958_newfieldencana5.pdf
+2019-02-15,remove,NFX,Newfield Exploration,acquired,ATO,Encana acquired Newfield Exploration.,https://www.spice-indices.com/idpfiles/spice-assets/resources/public/documents/870958_newfieldencana5.pdf
+2019-02-27,add,WAB,Wabtec,replacement,GT,Wabtec acquired GE transportation business.,https://www.spice-indices.com/idpfiles/spice-assets/resources/public/documents/878161_ge5wabtec4goodyear.pdf
+2019-02-27,remove,GT,The Goodyear Tire & Rubber Company,acquired,WAB,Wabtec acquired GE transportation business.,https://www.spice-indices.com/idpfiles/spice-assets/resources/public/documents/878161_ge5wabtec4goodyear.pdf
+2019-04-02,add,DOW,Dow,spin-off,DWDP,DowDuPont completed the corporate spin-off of Dow Inc.,https://www.spice-indices.com/idpfiles/spice-assets/resources/public/documents/898958_1dowspin100trex400.pdf
+2019-04-02,remove,BHF,Brighthouse Financial,market cap,DOW,DowDuPont completed the corporate spin-off of Dow Inc.,https://www.spice-indices.com/idpfiles/spice-assets/resources/public/documents/898958_1dowspin100trex400.pdf
+2019-06-03,add,CTVA,Corteva,spin-off,DWDP,DowDuPont completed the corporate spin-off of Corteva.,https://www.spice-indices.com/idpfiles/spice-assets/resources/public/documents/936758_correcteddwdpspin5blmn6.pdf
+2019-06-03,add,DD,DuPont,rename,DWDP,DWDP changed to DD after spinning off Corteva.,https://www.spice-indices.com/idpfiles/spice-assets/resources/public/documents/936758_correcteddwdpspin5blmn6.pdf
+2019-06-03,remove,FLR,Fluor Corporation,market cap,CTVA,DowDuPont completed the corporate spin-off of Corteva.,https://www.spice-indices.com/idpfiles/spice-assets/resources/public/documents/936758_correcteddwdpspin5blmn6.pdf
+2019-06-03,remove,DWDP,DuPont,rename,DD,DWDP changed to DD after spinning off Corteva.,https://www.spice-indices.com/idpfiles/spice-assets/resources/public/documents/936758_correcteddwdpspin5blmn6.pdf
+2019-06-07,add,BMS,Bemis,replacement,MAT,Merger of Bemis and Amcor; Bemis was the surviving entity.,https://www.spindices.com/documents/indexnews/announcements/20190603-938358/938358_5bemis4mattel-newboiler.pdf
+2019-06-07,remove,MAT,Mattel,market cap,BMS,Merger of Bemis and Amcor; Bemis was the surviving entity.,https://www.spindices.com/documents/indexnews/announcements/20190603-938358/938358_5bemis4mattel-newboiler.pdf
+2019-06-11,add,AMCR,Amcor,rename,BMS,BMS changed to AMCR post merger with Amcor; subsequently renamed to Amcor.,https://www.nyse.com/trader-update/history#110000134831
+2019-06-11,remove,BMS,Bemis,rename,AMCR,BMS changed to AMCR post merger with Amcor; subsequently renamed to Amcor.,https://www.nyse.com/trader-update/history#110000134831
+2019-07-01,add,LHX,L3Harris Technologies,rename,HRS,Harris merged with L3 Technologies and was renamed L3Harris.,https://satnews.com/2019/07/01/no-small-matter-l3harris-technologies-successful-merger/
+2019-07-01,add,MKTX,MarketAxess,replacement,LLL,L3 was acquired by Harris Corporation.,https://www.spindices.com/documents/indexnews/announcements/20190624-948566/948566_mktxaaxnmlab546usna6xncr6.pdf
+2019-07-01,remove,HRS,Harris Corporation,rename,LHX,Harris merged with L3 Technologies and was renamed L3Harris.,https://satnews.com/2019/07/01/no-small-matter-l3harris-technologies-successful-merger/
+2019-07-01,remove,LLL,L3 Technologies,acquired,MKTX,L3 was acquired by Harris Corporation.,https://www.spindices.com/documents/indexnews/announcements/20190624-948566/948566_mktxaaxnmlab546usna6xncr6.pdf
+2019-07-15,add,TMUS,T-Mobile US,replacement,RHT,IBM acquired Red Hat.,https://www.spindices.com/documents/indexnews/announcements/20190709-957359/957359_hat5mobile.pdf
+2019-07-15,remove,RHT,Red Hat,acquired,TMUS,IBM acquired Red Hat.,https://www.spindices.com/documents/indexnews/announcements/20190709-957359/957359_hat5mobile.pdf
+2019-08-08,add,GL,Globe Life,rename,TMK,Torchmark renamed Globe Life.,
+2019-08-08,remove,TMK,Torchmark,rename,GL,Torchmark renamed Globe Life.,
+2019-08-09,add,IEX,IDEX Corporation,market cap,FL,Market capitalization changes.,https://www.spindices.com/documents/indexnews/announcements/20190801-969367/969367_1leidos546foot6fizz6.pdf
+2019-08-09,add,LDOS,Leidos,replacement,APC,Occidental Petroleum acquired Anadarko Petroleum.,https://www.spindices.com/documents/indexnews/announcements/20190801-969367/969367_1leidos546foot6fizz6.pdf
+2019-08-09,remove,FL,Foot Locker,market cap,IEX,Market capitalization changes.,https://www.spindices.com/documents/indexnews/announcements/20190801-969367/969367_1leidos546foot6fizz6.pdf
+2019-08-09,remove,APC,Anadarko Petroleum,acquired,LDOS,Occidental Petroleum acquired Anadarko Petroleum.,https://www.spindices.com/documents/indexnews/announcements/20190801-969367/969367_1leidos546foot6fizz6.pdf
+2019-09-23,add,CDW,CDW,replacement,TSS,Global Payments acquired TSS.,https://www.spindices.com/documents/indexnews/announcements//20190917-998359/998359_totalsystemstss5cdw.pdf
+2019-09-23,remove,TSS,TSYS,acquired,CDW,Global Payments acquired TSS.,https://www.spindices.com/documents/indexnews/announcements//20190917-998359/998359_totalsystemstss5cdw.pdf
+2019-09-26,add,NVR,NVR,replacement,JEF,SPB completed the corporate spin-off of Jefferies Financial Group.,https://www.spindices.com/documents/indexnews/announcements/20190920-1000559/1000559_4jefferies5vicallon6finisar4smart2nvr.pdf
+2019-09-26,remove,JEF,Jefferies Financial Group,market cap,NVR,SPB completed the corporate spin-off of Jefferies Financial Group.,https://www.spindices.com/documents/indexnews/announcements/20190920-1000559/1000559_4jefferies5vicallon6finisar4smart2nvr.pdf
+2019-10-03,add,LVS,Las Vegas Sands,market cap,NKTR,Market capitalization changes.,https://www.spindices.com/documents/indexnews/announcements/20190926-1004359/1004359_4sands6pennantnektar5.pdf
+2019-10-03,remove,NKTR,Nektar Therapeutics,market cap,LVS,Market capitalization changes.,https://www.spindices.com/documents/indexnews/announcements/20190926-1004359/1004359_4sands6pennantnektar5.pdf
+2019-10-18,add,BKR,Baker Hughes,rename,BHGE,"Baker Hughes, a GE company renamed Baker Hughes.",
+2019-10-18,remove,BHGE,"Baker Hughes, a GE company",rename,BKR,"Baker Hughes, a GE company renamed Baker Hughes.",
+2019-11-05,add,PEAK,Healthpeak Properties,rename,HCP,HCP renamed Healthpeak Properties.,
+2019-11-05,add,NLOK,NortonLifeLock,rename,SYMC,Symantec renamed NortonLifeLock after selling its enterprise business to Broadcom.,
+2019-11-05,remove,HCP,"HCP, Inc.",rename,PEAK,HCP renamed Healthpeak Properties.,
+2019-11-05,remove,SYMC,Symantec,rename,NLOK,Symantec renamed NortonLifeLock after selling its enterprise business to Broadcom.,
+2019-11-21,add,NOW,ServiceNow,replacement,CELG,Bristol-Myers Squibb acquired Celgene.,https://www.spindices.com/documents/indexnews/announcements/20191118-1035566/1035566_Thermo1Service5.pdf
+2019-11-21,remove,CELG,Celgene,acquired,NOW,Bristol-Myers Squibb acquired Celgene.,https://www.spindices.com/documents/indexnews/announcements/20191118-1035566/1035566_Thermo1Service5.pdf
+2019-12-05,add,WRB,W. R. Berkley Corporation,replacement,VIAB,CBS acquired Viacom to form ViacomCBS.,https://www.spindices.com/documents/indexnews/announcements/20191127-1041559/1041559_BerkleyRJoe546.pdf
+2019-12-05,add,VIAC,ViacomCBS,rename,CBS,CBS renamed ViacomCBS after acquiring Viacom.,
+2019-12-05,remove,VIAB,Viacom,acquired,WRB,CBS acquired Viacom to form ViacomCBS.,https://www.spindices.com/documents/indexnews/announcements/20191127-1041559/1041559_BerkleyRJoe546.pdf
+2019-12-05,remove,CBS,CBS Corporation,rename,VIAC,CBS renamed ViacomCBS after acquiring Viacom.,
+2019-12-09,add,ODFL,Old Dominion Freight Line,replacement,STI,BB&T acquired SunTrust to form Truist Financial.,https://www.spindices.com/documents/indexnews/announcements/20191202-1042569/1042569_14Dominion5Ready6Cabot4Logistics.pdf
+2019-12-09,add,TFC,Truist Financial,rename,BBT,BB&T renamed Truist Financial after acquiring SunTrust.,
+2019-12-09,remove,STI,SunTrust Banks,acquired,ODFL,BB&T acquired SunTrust to form Truist Financial.,https://www.spindices.com/documents/indexnews/announcements/20191202-1042569/1042569_14Dominion5Ready6Cabot4Logistics.pdf
+2019-12-09,remove,BBT,BB&T,rename,TFC,BB&T renamed Truist Financial after acquiring SunTrust.,
+2019-12-10,add,J,Jacobs Engineering Group,rename,JEC,Ticker change from JEC to J.,
+2019-12-10,remove,JEC,Jacobs Engineering Group,rename,J,Ticker change from JEC to J.,
+2019-12-23,add,STE,Steris,market cap,MAC,Market capitalization changes.,https://www.spindices.com/documents/indexnews/announcements/20191213-1051561/1051561_migradec34253624lopeleaUntFtr.pdf
+2019-12-23,add,ZBRA,Zebra Technologies,market cap,TRIP,Market capitalization changes.,https://www.spindices.com/documents/indexnews/announcements/20191213-1051561/1051561_migradec34253624lopeleaUntFtr.pdf
+2019-12-23,add,LYV,Live Nation Entertainment,market cap,AMG,Market capitalization changes.,https://www.spindices.com/documents/indexnews/announcements/20191213-1051561/1051561_migradec34253624lopeleaUntFtr.pdf
+2019-12-23,remove,MAC,Macerich,market cap,STE,Market capitalization changes.,https://www.spindices.com/documents/indexnews/announcements/20191213-1051561/1051561_migradec34253624lopeleaUntFtr.pdf
+2019-12-23,remove,TRIP,TripAdvisor,market cap,ZBRA,Market capitalization changes.,https://www.spindices.com/documents/indexnews/announcements/20191213-1051561/1051561_migradec34253624lopeleaUntFtr.pdf
+2019-12-23,remove,AMG,Affiliated Managers Group,market cap,LYV,Market capitalization changes.,https://www.spindices.com/documents/indexnews/announcements/20191213-1051561/1051561_migradec34253624lopeleaUntFtr.pdf
+2020-01-28,add,PAYC,Paycom,replacement,WCG,Centene acquired Wellcare.,https://www.spindices.com/documents/indexnews/announcements/20200122-1077359/1077359_5payc.pdf
+2020-01-28,remove,WCG,WellCare,acquired,PAYC,Centene acquired Wellcare.,https://www.spindices.com/documents/indexnews/announcements/20200122-1077359/1077359_5payc.pdf
+2020-03-03,add,TT,Trane Technologies,rename,IR,Ingersoll-Rand plc renamed Trane Technologies; Gardner Denver took the IR ticker as the new Ingersoll Rand and joined the index in place of Cimarex (XEC).,
+2020-03-03,remove,XEC,Cimarex Energy,acquired,IR,"Gardner Denver acquired Ingersoll Rand's industrial businesses then changed its name to the ""new"" Ingersoll Rand Inc.",https://www.spindices.com/documents/indexnews/announcements/20200227-1098962/1098962_Final5Ingersol4Cimar.pdf
+2020-04-01,add,HWM,Howmet Aerospace,rename,ARNC,Arconic Inc. renamed Howmet Aerospace after spinning off Arconic Corp.,https://www.marketscreener.com/quote/stock/HOWMET-AEROSPACE-INC-104922916/news/Arconic-Inc-will-Change-its-Ticker-to-HWM-from-ARNC-33925472/
+2020-04-01,remove,ARNC,Arconic Inc.,rename,HWM,Arconic Inc. renamed Howmet Aerospace after spinning off Arconic Corp.,https://www.marketscreener.com/quote/stock/HOWMET-AEROSPACE-INC-104922916/news/Arconic-Inc-will-Change-its-Ticker-to-HWM-from-ARNC-33925472/
+2020-04-03,add,RTX,Raytheon Technologies,rename,UTX,United Technologies renamed Raytheon Technologies after spinning off Otis and Carrier and acquiring Raytheon.,
+2020-04-03,add,OTIS,Otis Worldwide,spin-off,UTX,United Technologies corporate spin-off of Otis and Carrier and acquired Raytheon Company.,https://www.spindices.com/documents/indexnews/announcements/20200331-1119193/1119193_1utxspinrtn15otiscarrier.pdf
+2020-04-03,add,CARR,Carrier,spin-off,UTX,United Technologies completed the corporate spin-off of Otis and Carrier and acquired Raytheon Company.,https://www.spindices.com/documents/indexnews/announcements/20200331-1119193/1119193_1utxspinrtn15otiscarrier.pdf
+2020-04-03,remove,UTX,United Technologies,rename,RTX,United Technologies renamed Raytheon Technologies after spinning off Otis and Carrier and acquiring Raytheon.,
+2020-04-06,remove,RTN,Raytheon Company,acquired,RTX,United Technologies corporate spin-off of Otis and Carrier and acquired Raytheon Company.,https://www.spindices.com/documents/indexnews/announcements/20200331-1119193/1119193_1utxspinrtn15otiscarrier.pdf
+2020-04-06,remove,M,Macy's,market cap,,Market capitalization changes.,https://www.spindices.com/documents/indexnews/announcements/20200331-1119193/1119193_1utxspinrtn15otiscarrier.pdf
+2020-05-12,add,DXCM,Dexcom,replacement,AGN,Allergan was acquired by AbbVie.,https://www.spindices.com/documents/indexnews/announcements/20200506-1138565/1138565_dexdomino456capristor.pdf
+2020-05-12,add,DPZ,Domino's Pizza,market cap,CPRI,Market capitalization changes.,https://www.spindices.com/documents/indexnews/announcements/20200506-1138565/1138565_dexdomino456capristor.pdf
+2020-05-12,remove,AGN,Allergan,acquired,DXCM,Allergan was acquired by AbbVie.,https://www.spindices.com/documents/indexnews/announcements/20200506-1138565/1138565_dexdomino456capristor.pdf
+2020-05-12,remove,CPRI,Capri Holdings,market cap,DPZ,Market capitalization changes.,https://www.spindices.com/documents/indexnews/announcements/20200506-1138565/1138565_dexdomino456capristor.pdf
+2020-05-22,add,WST,West Pharmaceutical Services,market cap,HP,Market capitalization changes.,https://www.spindices.com/documents/indexnews/announcements/20200518-1145759/1145759_jcpenney6helmer.pdf
+2020-05-22,remove,HP,Helmerich & Payne,market cap,WST,Market capitalization changes.,https://www.spindices.com/documents/indexnews/announcements/20200518-1145759/1145759_jcpenney6helmer.pdf
+2020-06-22,add,TYL,Tyler Technologies,market cap,JWN,Market capitalization changes.,https://www.spindices.com/documents/indexnews/announcements/20200612-1164959/1164959_correctedjune2020migrshuf.pdf
+2020-06-22,add,TDY,Teledyne,market cap,HOG,Market capitalization changes.,https://www.spindices.com/documents/indexnews/announcements/20200612-1164959/1164959_correctedjune2020migrshuf.pdf
+2020-06-22,add,BIO,Bio-Rad Laboratories,market cap,ADS,Market capitalization changes.,https://www.spindices.com/documents/indexnews/announcements/20200612-1164959/1164959_correctedjune2020migrshuf.pdf
+2020-06-22,remove,JWN,Nordstrom,market cap,TYL,Market capitalization changes.,https://www.spindices.com/documents/indexnews/announcements/20200612-1164959/1164959_correctedjune2020migrshuf.pdf
+2020-06-22,remove,HOG,Harley-Davidson,market cap,TDY,Market capitalization changes.,https://www.spindices.com/documents/indexnews/announcements/20200612-1164959/1164959_correctedjune2020migrshuf.pdf
+2020-06-22,remove,ADS,Alliance Data Systems,market cap,BIO,Market capitalization changes.,https://www.spindices.com/documents/indexnews/announcements/20200612-1164959/1164959_correctedjune2020migrshuf.pdf
+2020-09-18,add,LUMN,Lumen Technologies,rename,CTL,CenturyLink renamed Lumen Technologies.,
+2020-09-18,remove,CTL,CenturyLink,rename,LUMN,CenturyLink renamed Lumen Technologies.,
+2020-09-21,add,CTLT,Catalent,market cap,KSS,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20200904-1214656/1214656_finalmigraseptetsyctltter30.pdf
+2020-09-21,add,TER,Teradyne,market cap,COTY,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20200904-1214656/1214656_finalmigraseptetsyctltter30.pdf
+2020-09-21,add,ETSY,Etsy,market cap,HRB,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20200904-1214656/1214656_finalmigraseptetsyctltter30.pdf
+2020-09-21,remove,COTY,Coty,market cap,TER,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20200904-1214656/1214656_finalmigraseptetsyctltter30.pdf
+2020-09-21,remove,KSS,Kohl's,market cap,CTLT,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20200904-1214656/1214656_finalmigraseptetsyctltter30.pdf
+2020-09-21,remove,HRB,H&R Block,market cap,ETSY,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20200904-1214656/1214656_finalmigraseptetsyctltter30.pdf
+2020-10-07,add,POOL,Pool Corporation,replacement,ETFC,Morgan Stanley acquired E*Trade.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20201001-1231161/1231161_dlph400etfc500.pdf
+2020-10-07,remove,ETFC,E-Trade,acquired,POOL,Morgan Stanley acquired E*Trade.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20201001-1231161/1231161_dlph400etfc500.pdf
+2020-10-09,add,VNT,Vontier,spin-off,FTV,Fortive completed the corporate spin-off of Vontier.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20201005-1233159/1233159_ftvspin5nbl.pdf
+2020-10-12,remove,NBL,Noble Energy,acquired,,Chevron acquired Noble Energy.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20201005-1233159/1233159_ftvspin5nbl.pdf
+2020-11-17,add,VTRS,Viatris,rename,MYL,Mylan combined with Pfizer's Upjohn and was renamed Viatris.,
+2020-11-17,remove,MYL,Mylan,rename,VTRS,Mylan combined with Pfizer's Upjohn and was renamed Viatris.,
+2020-12-21,add,TSLA,Tesla,replacement,AIV,Aimco completed the corporate spin-off of Apartment Income REIT.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20201211-1277389/1277389_tes15aircaivspindnkn4.pdf
+2020-12-21,remove,AIV,Aimco,spin-off,TSLA,Aimco completed the corporate spin-off of Apartment Income REIT.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20201211-1277389/1277389_tes15aircaivspindnkn4.pdf
+2021-01-07,add,ENPH,Enphase Energy,replacement,TIF,LVMH Moet Hennessy-Louis Vuitton SE acquired Tiffany & Co.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20201230-1289571/1289571_6enphase4brooks5elf5capri4.pdf
+2021-01-07,remove,TIF,Tiffany & Co,acquired,ENPH,LVMH Moet Hennessy-Louis Vuitton SE acquired Tiffany & Co.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20201230-1289571/1289571_6enphase4brooks5elf5capri4.pdf
+2021-01-21,add,TRMB,Trimble,replacement,CXO,ConocoPhillips acquired Concho Resources.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20210115-1298164/1298164_6hilltop45trimbleyeti66.pdf
+2021-01-21,remove,CXO,Concho Resources,acquired,TRMB,ConocoPhillips acquired Concho Resources.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20210115-1298164/1298164_6hilltop45trimbleyeti66.pdf
+2021-02-12,add,MPWR,Monolithic Power Systems,replacement,FTI,Corporate spin-off of Technip Energies.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20210208-1312961/1312961_technipfmc20210208.pdf
+2021-02-12,remove,FTI,TechnipFMC,spin-off,MPWR,Corporate spin-off of Technip Energies.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20210208-1312961/1312961_technipfmc20210208.pdf
+2021-03-22,add,CZR,Caesars Entertainment,market cap,VNT,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20210312-1336360/1336360_march2021-5146-shuf-pr.pdf
+2021-03-22,add,GNRC,Generac Holdings,market cap,XRX,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20210312-1336360/1336360_march2021-5146-shuf-pr.pdf
+2021-03-22,add,PENN,Penn National Gaming,market cap,SLG,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20210312-1336360/1336360_march2021-5146-shuf-pr.pdf
+2021-03-22,add,NXPI,NXP,market cap,FLS,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20210312-1336360/1336360_march2021-5146-shuf-pr.pdf
+2021-03-22,remove,VNT,Vontier,market cap,CZR,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20210312-1336360/1336360_march2021-5146-shuf-pr.pdf
+2021-03-22,remove,XRX,Xerox,market cap,GNRC,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20210312-1336360/1336360_march2021-5146-shuf-pr.pdf
+2021-03-22,remove,SLG,SL Green Realty,market cap,PENN,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20210312-1336360/1336360_march2021-5146-shuf-pr.pdf
+2021-03-22,remove,FLS,Flowserve,market cap,NXPI,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20210312-1336360/1336360_march2021-5146-shuf-pr.pdf
+2021-04-20,add,PTC,PTC,replacement,VAR,Siemens Healthineers acquired Varian Medical Systems.,https://www.spglobal.com/spdji/en//documents/indexnews/announcements/20210415-1358567/1358567_5var-6egov-pr.pdf
+2021-04-20,remove,VAR,Varian Medical Systems,acquired,PTC,Siemens Healthineers acquired Varian Medical Systems.,https://www.spglobal.com/spdji/en//documents/indexnews/announcements/20210415-1358567/1358567_5var-6egov-pr.pdf
+2021-05-14,add,CRL,Charles River Laboratories,replacement,FLIR,Teledyne Technologies acquired FLIR Systems.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20210510-1372967/1372967_5flir-6aegn.pdf
+2021-05-14,remove,FLIR,FLIR Systems,acquired,CRL,Teledyne Technologies acquired FLIR Systems.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20210510-1372967/1372967_5flir-6aegn.pdf
+2021-06-03,add,OGN,Organon & Co.,spin-off,MRK,Merck completed the corporate spin-off of Organon.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20210527-1385972/1385972_5-mrk.pdf
+2021-06-04,remove,HFC,HollyFrontier,market cap,,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20210527-1385972/1385972_5-mrk.pdf
+2021-07-21,add,MRNA,Moderna,replacement,ALXN,AstraZeneca acquired Alexion Pharmaceuticals.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20210715-1419561/1419561_5alxn.pdf
+2021-07-21,remove,ALXN,Alexion Pharmaceuticals,acquired,MRNA,AstraZeneca acquired Alexion Pharmaceuticals.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20210715-1419561/1419561_5alxn.pdf
+2021-08-03,add,BBWI,Bath & Body Works,rename,LB,L Brands renamed Bath & Body Works after spinning off Victoria's Secret.,
+2021-08-03,remove,LB,L Brands,rename,BBWI,L Brands renamed Bath & Body Works after spinning off Victoria's Secret.,
+2021-08-30,add,TECH,Bio-Techne,replacement,MXIM,Analog Devices acquired Maxim Integrated Products.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20210824-1442797/1442797_5mxim6uscr6syke.pdf
+2021-08-30,remove,MXIM,Maxim Integrated,acquired,TECH,Analog Devices acquired Maxim Integrated Products.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20210824-1442797/1442797_5mxim6uscr6syke.pdf
+2021-09-20,add,BRO,Brown & Brown,market cap,NOV,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20210903-1443045/1443045_sept2021-546-shuf-rebal.pdf
+2021-09-20,add,CDAY,Ceridian,market cap,UNM,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20210903-1443045/1443045_sept2021-546-shuf-rebal.pdf
+2021-09-20,add,MTCH,Match Group,market cap,PRGO,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20210903-1443045/1443045_sept2021-546-shuf-rebal.pdf
+2021-09-20,remove,NOV,Nov,market cap,BRO,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20210903-1443045/1443045_sept2021-546-shuf-rebal.pdf
+2021-09-20,remove,UNM,Unum,market cap,CDAY,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20210903-1443045/1443045_sept2021-546-shuf-rebal.pdf
+2021-09-20,remove,PRGO,Perrigo,market cap,MTCH,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20210903-1443045/1443045_sept2021-546-shuf-rebal.pdf
+2021-10-04,add,CTRA,Coterra Energy,rename,COG,Cabot Oil & Gas renamed Coterra Energy after acquiring Cimarex.,
+2021-10-04,remove,COG,Cabot Oil & Gas,rename,CTRA,Cabot Oil & Gas renamed Coterra Energy after acquiring Cimarex.,
+2021-12-14,add,EPAM,EPAM Systems,replacement,KSU,Canadian Pacific acquired Kansas City Southern.,https://www.spglobal.com/spdji/en/documents/index-news-and-announcements-lls/5ksu.pdf
+2021-12-14,remove,KSU,Kansas City Southern,acquired,EPAM,Canadian Pacific acquired Kansas City Southern.,https://www.spglobal.com/spdji/en/documents/index-news-and-announcements-lls/5ksu.pdf
+2021-12-20,add,SBNY,Signature Bank,market cap,LEG,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20211203-1445690/1445690_5shuffle64pr.pdf
+2021-12-20,add,SEDG,SolarEdge,market cap,HBI,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20211203-1445690/1445690_5shuffle64pr.pdf
+2021-12-20,add,FDS,FactSet,market cap,WU,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20211203-1445690/1445690_5shuffle64pr.pdf
+2021-12-20,remove,LEG,Leggett & Platt,market cap,SBNY,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20211203-1445690/1445690_5shuffle64pr.pdf
+2021-12-20,remove,HBI,Hanesbrands,market cap,SEDG,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20211203-1445690/1445690_5shuffle64pr.pdf
+2021-12-20,remove,WU,Western Union,market cap,FDS,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20211203-1445690/1445690_5shuffle64pr.pdf
+2022-01-10,add,WTW,Willis Towers Watson,replacement,WLTW,Willis Towers Watson changed its ticker symbol from WLTW to WTW.,https://www.sec.gov/Archives/edgar/data/1140536/000119312522004045/d267396d8k.htm
+2022-01-10,remove,WLTW,Willis Towers Watson,acquired,WTW,Willis Towers Watson changed its ticker symbol from WLTW to WTW.,https://www.sec.gov/Archives/edgar/data/1140536/000119312522004045/d267396d8k.htm
+2022-02-02,add,CEG,Constellation Energy,spin-off,EXC,Exelon completed the corporate spin-off of Constellation Energy.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20210527-1385972/1385972_5-mrk.pdf
+2022-02-03,remove,GPS,Gap,market cap,,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20210527-1385972/1385972_5-mrk.pdf
+2022-02-15,add,NDSN,Nordson Corporation,replacement,XLNX,Advanced Micro Devices acquired Xilinx.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20220210-1449702/1449702_xlnx5.pdf
+2022-02-15,remove,XLNX,Xilinx,acquired,NDSN,Advanced Micro Devices acquired Xilinx.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20220210-1449702/1449702_xlnx5.pdf
+2022-02-17,add,PARA,Paramount Global,rename,VIAC,ViacomCBS renamed Paramount Global.,
+2022-02-17,remove,VIAC,ViacomCBS,rename,PARA,ViacomCBS renamed Paramount Global.,
+2022-03-02,add,MOH,Molina Healthcare,replacement,INFO,S&P Global acquired IHS Markit.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20220225-1450148/1450148_info5.pdf
+2022-03-02,remove,INFO,IHS Markit,acquired,MOH,S&P Global acquired IHS Markit.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20220225-1450148/1450148_info5.pdf
+2022-04-04,add,CPT,Camden Property Trust,replacement,PBCT,M&T Bank acquired People's United Financial.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20220329-451101/1451101_pbct5.pdf
+2022-04-04,remove,PBCT,People's United Financial,acquired,CPT,M&T Bank acquired People's United Financial.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20220329-451101/1451101_pbct5.pdf
+2022-04-11,add,WBD,Warner Bros. Discovery,replacement,DISCA,WarnerMedia and Discovery merged to create Warner Bros. Discovery.,https://press.spglobal.com/2022-04-07-S-P-Dow-Jones-Indices-Announces-Treatment-of-AT-T-Transaction-with-Discovery
+2022-04-11,remove,DISCA,"Discovery, Inc.",acquired,WBD,WarnerMedia and Discovery merged to create Warner Bros. Discovery.,https://press.spglobal.com/2022-04-07-S-P-Dow-Jones-Indices-Announces-Treatment-of-AT-T-Transaction-with-Discovery
+2022-04-11,remove,DISCK,"Discovery, Inc.",acquired,WBD,WarnerMedia and Discovery merged to create Warner Bros. Discovery.,https://press.spglobal.com/2022-04-07-S-P-Dow-Jones-Indices-Announces-Treatment-of-AT-T-Transaction-with-Discovery
+2022-05-10,add,BALL,Ball Corporation,rename,BLL,Ticker change from BLL to BALL.,
+2022-05-10,remove,BLL,Ball Corporation,rename,BALL,Ticker change from BLL to BALL.,
+2022-06-08,add,VICI,Vici Properties,replacement,CERN,Oracle acquired Cerner.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20220603-1453030/1453030_shufcernjune2022-546.pdf
+2022-06-08,remove,CERN,Cerner,acquired,VICI,Oracle acquired Cerner.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20220603-1453030/1453030_shufcernjune2022-546.pdf
+2022-06-09,add,META,Meta Platforms,rename,FB,Ticker change from FB to META.,
+2022-06-09,remove,FB,Meta Platforms,rename,META,Ticker change from FB to META.,
+2022-06-21,add,ON,ON Semiconductor,market cap,IPGP,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20220603-1453030/1453030_shufcernjune2022-546.pdf
+2022-06-21,add,KDP,Keurig Dr Pepper,market cap,UAA,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20220603-1453030/1453030_shufcernjune2022-546.pdf
+2022-06-21,remove,IPGP,IPG Photonics,market cap,ON,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20220603-1453030/1453030_shufcernjune2022-546.pdf
+2022-06-21,remove,UA,Under Armour (Class C),market cap,,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20220603-1453030/1453030_shufcernjune2022-546.pdf
+2022-06-21,remove,UAA,Under Armour (Class A),market cap,KDP,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20220603-1453030/1453030_shufcernjune2022-546.pdf
+2022-06-28,add,ELV,Elevance Health,rename,ANTM,Anthem renamed Elevance Health.,
+2022-06-28,remove,ANTM,Anthem,rename,ELV,Anthem renamed Elevance Health.,
+2022-09-19,add,INVH,Invitation Homes,market cap,PENN,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20220902-1455498/1455498_100amdshuffsept2022-546.pdf
+2022-09-19,add,CSGP,CoStar Group,market cap,PVH,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20220902-1455498/1455498_100amdshuffsept2022-546.pdf
+2022-09-19,remove,PENN,Penn Entertainment,market cap,INVH,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20220902-1455498/1455498_100amdshuffsept2022-546.pdf
+2022-09-19,remove,PVH,PVH,market cap,CSGP,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20220902-1455498/1455498_100amdshuffsept2022-546.pdf
+2022-10-03,add,EQT,EQT Corporation,replacement,DRE,Prologis acquired Duke Realty.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20220923-1456105/1456105_6gcp6xper6abtx5ctxs5dre.pdf
+2022-10-03,add,PCG,PG&E,replacement,CTXS,Vista Equity Partners acquired Citrix Systems.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20220923-1456105/1456105_6gcp6xper6abtx5ctxs5dre.pdf
+2022-10-03,remove,DRE,Duke Realty,acquired,EQT,Prologis acquired Duke Realty.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20220923-1456105/1456105_6gcp6xper6abtx5ctxs5dre.pdf
+2022-10-03,remove,CTXS,Citrix Systems,acquired,PCG,Vista Equity Partners acquired Citrix Systems.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20220923-1456105/1456105_6gcp6xper6abtx5ctxs5dre.pdf
+2022-10-12,add,TRGP,Targa Resources,replacement,NLSN,Elliott Investment Management acquired Nielsen Holdings.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20221006-1456477/1456477_5nlsn.pdf
+2022-10-12,remove,NLSN,Nielsen Holdings,acquired,TRGP,Elliott Investment Management acquired Nielsen Holdings.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20221006-1456477/1456477_5nlsn.pdf
+2022-11-01,add,ACGL,Arch Capital Group,replacement,TWTR,Elon Musk acquired Twitter.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20221027-1457121/1457121_5twtr-4xpo.pdf
+2022-11-01,remove,TWTR,Twitter,acquired,ACGL,Elon Musk acquired Twitter.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20221027-1457121/1457121_5twtr-4xpo.pdf
+2022-11-08,add,GEN,Gen Digital,rename,NLOK,NortonLifeLock renamed Gen Digital.,
+2022-11-08,remove,NLOK,NortonLifeLock,rename,GEN,NortonLifeLock renamed Gen Digital.,
+2022-12-15,add,FBIN,Fortune Brands Innovations,rename,FBHS,Fortune Brands Home & Security renamed Fortune Brands Innovations after spinning off MasterBrand.,https://www.financialcontent.com/article/bizwire-2022-12-15-fortune-brands-completes-separation-of-masterbrand
+2022-12-15,add,MBC,MasterBrand,spin-off,FBIN,Fortune Brands Home & Security completed the corporate spin-off of MasterBrand.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20221212-1460145/1460145_5fbhs.pdf
+2022-12-15,remove,FBHS,Fortune Brands Home & Security,rename,FBIN,Fortune Brands Home & Security renamed Fortune Brands Innovations after spinning off MasterBrand.,https://www.financialcontent.com/article/bizwire-2022-12-15-fortune-brands-completes-separation-of-masterbrand
+2022-12-19,add,FSLR,First Solar,market cap,FBHS,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20221212-1460145/1460145_5fbhs.pdf
+2022-12-19,remove,FBIN,Fortune Brands Innovations,market cap,FSLR,Moved to the S&P MidCap 400; replaced by First Solar.,https://press.spglobal.com/2022-12-12-First-Solar-Set-to-Join-S-P-500-Fortune-Brands-Innovations-to-Join-S-P-MidCap-400-MasterBrand-to-Join-S-P-SmallCap-600
+2022-12-19,remove,MBC,MasterBrand,market cap,,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20221212-1460145/1460145_5fbhs.pdf
+2022-12-22,add,STLD,Steel Dynamics,replacement,ABMD,Johnson & Johnson acquired Abiomed.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20221219-1460299/1460299_5abmd.pdf
+2022-12-22,remove,ABMD,Abiomed,acquired,STLD,Johnson & Johnson acquired Abiomed.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20221219-1460299/1460299_5abmd.pdf
+2023-01-04,add,GEHC,GE HealthCare,spin-off,GE,General Electric completed the corporate spin-off of GE HealthCare.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20221228-1460542/1460542_ge5spingehc.pdf
+2023-01-05,remove,VNO,Vornado Realty Trust,market cap,,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20221228-1460542/1460542_ge5spingehc.pdf
+2023-03-15,add,PODD,Insulet,replacement,SIVB,"The FDIC placed SVB's main subsidiary, Silicon Valley Bank, into receivership.",https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20230310-1461992/1461992_sivb-5.pdf
+2023-03-15,add,BG,Bunge Global,replacement,SBNY,The FDIC placed Signature Bank into FDIC Receivership.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20230313-1463166/1463166_5-sbny.pdf
+2023-03-15,remove,SIVB,SVB Financial Group,bankruptcy,PODD,"The FDIC placed SVB's main subsidiary, Silicon Valley Bank, into receivership.",https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20230310-1461992/1461992_sivb-5.pdf
+2023-03-15,remove,SBNY,Signature Bank,bankruptcy,BG,The FDIC placed Signature Bank into FDIC Receivership.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20230313-1463166/1463166_5-sbny.pdf
+2023-03-20,add,FICO,Fair Isaac,market cap,LUMN,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20230303-1461866/1461866_shufflemarch2023.pdf
+2023-03-20,remove,LUMN,Lumen Technologies,market cap,FICO,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20230303-1461866/1461866_shufflemarch2023.pdf
+2023-05-04,add,AXON,Axon Enterprise,replacement,FRC,The Federal Deposit Insurance Corporation (FDIC) placed First Republic Bank into receivership.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20230501-1463787/1463787_frc5.pdf
+2023-05-04,remove,FRC,First Republic Bank,bankruptcy,AXON,The Federal Deposit Insurance Corporation (FDIC) placed First Republic Bank into receivership.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20230501-1463787/1463787_frc5.pdf
+2023-05-16,add,RVTY,Revvity,rename,PKI,PerkinElmer renamed Revvity.,
+2023-05-16,remove,PKI,PerkinElmer,rename,RVTY,PerkinElmer renamed Revvity.,
+2023-06-07,add,FI,Fiserv,rename,FISV,Ticker change from FISV to FI.,
+2023-06-07,remove,FISV,Fiserv,rename,FI,Ticker change from FISV to FI.,
+2023-06-20,add,PANW,Palo Alto Networks,market cap,DISH,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20230602-1464356/1464356_shufjun23.pdf
+2023-06-20,remove,DISH,Dish Network,market cap,PANW,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20230602-1464356/1464356_shufjun23.pdf
+2023-07-10,add,EG,Everest Group,rename,RE,Everest Re Group renamed Everest Group.,
+2023-07-10,remove,RE,Everest Re Group,rename,EG,Everest Re Group renamed Everest Group.,
+2023-08-25,add,KVUE,Kenvue,replacement,AAP,Johnson & Johnson offered to exchange the shares of Kenvue held for shares of Johnson & Johnson in a split-off exchange offer.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20230821-1465675/1465675_5jnj6.pdf
+2023-08-25,remove,AAP,Advance Auto Parts,acquired,KVUE,Johnson & Johnson offered to exchange the shares of Kenvue held for shares of Johnson & Johnson in a split-off exchange offer.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20230821-1465675/1465675_5jnj6.pdf
+2023-08-30,add,COR,Cencora,rename,ABC,AmerisourceBergen renamed Cencora.,
+2023-08-30,remove,ABC,AmerisourceBergen,rename,COR,AmerisourceBergen renamed Cencora.,
+2023-09-18,add,ABNB,Airbnb,market cap,NWL,Market capitalization changes.,"https://press.spglobal.com/2023-09-01-Blackstone-and-Airbnb-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400-and-S-P-SmallCap-600"
+2023-09-18,add,BX,Blackstone,market cap,LNC,Market capitalization changes.,"https://press.spglobal.com/2023-09-01-Blackstone-and-Airbnb-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400-and-S-P-SmallCap-600"
+2023-09-18,remove,NWL,Newell Brands,market cap,ABNB,Market capitalization changes.,"https://press.spglobal.com/2023-09-01-Blackstone-and-Airbnb-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400-and-S-P-SmallCap-600"
+2023-09-18,remove,LNC,Lincoln National Corporation,market cap,BX,Market capitalization changes.,"https://press.spglobal.com/2023-09-01-Blackstone-and-Airbnb-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400-and-S-P-SmallCap-600"
+2023-10-02,add,VLTO,Veralto,spin-off,DHR,Danaher Corporation completed the corporate spin-off of Veralto.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20230928-1466640/1466640_554-k-dhr-armk.pdf
+2023-10-03,remove,DXC,DXC Technology,market cap,,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20230928-1466640/1466640_554-k-dhr-armk.pdf
+2023-10-18,add,LULU,Lululemon Athletica,replacement,ATVI,Acquisition of Activision Blizzard by Microsoft.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20231013-1466909/1466909_5atvi.pdf
+2023-10-18,add,HUBB,Hubbell,market cap,OGN,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20231013-1466909/1466909_5atvi.pdf
+2023-10-18,remove,ATVI,Activision Blizzard,acquired,LULU,Acquisition of Activision Blizzard by Microsoft.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20231013-1466909/1466909_5atvi.pdf
+2023-10-18,remove,OGN,Organon & Co.,market cap,HUBB,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20231013-1466909/1466909_5atvi.pdf
+2023-12-18,add,UBER,Uber,market cap,SEE,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20231201-1467851/1467851_dec2023shuf.pdf
+2023-12-18,add,JBL,Jabil,market cap,ALK,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20231201-1467851/1467851_dec2023shuf.pdf
+2023-12-18,add,BLDR,Builders FirstSource,market cap,SEDG,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20231201-1467851/1467851_dec2023shuf.pdf
+2023-12-18,remove,SEE,Sealed Air,market cap,UBER,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20231201-1467851/1467851_dec2023shuf.pdf
+2023-12-18,remove,ALK,Alaska Air Group,market cap,JBL,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20231201-1467851/1467851_dec2023shuf.pdf
+2023-12-18,remove,SEDG,SolarEdge,market cap,BLDR,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20231201-1467851/1467851_dec2023shuf.pdf
+2024-02-01,add,DAY,Dayforce,rename,CDAY,Ceridian HCM renamed Dayforce.,
+2024-02-01,remove,CDAY,Ceridian HCM,rename,DAY,Ceridian HCM renamed Dayforce.,
+2024-03-04,add,DOC,Healthpeak Properties,rename,PEAK,Ticker change from PEAK to DOC after acquiring Physicians Realty Trust.,
+2024-03-04,remove,PEAK,Healthpeak Properties,rename,DOC,Ticker change from PEAK to DOC after acquiring Physicians Realty Trust.,
+2024-03-18,add,DECK,Deckers Brands,market cap,ZION,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20240301-1470916/1470916_mar2024shuf.pdf
+2024-03-18,add,SMCI,Supermicro,market cap,WHR,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20240301-1470916/1470916_mar2024shuf.pdf
+2024-03-18,remove,ZION,Zions Bancorporation,market cap,DECK,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20240301-1470916/1470916_mar2024shuf.pdf
+2024-03-18,remove,WHR,Whirlpool Corporation,market cap,SMCI,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20240301-1470916/1470916_mar2024shuf.pdf
+2024-03-25,add,CPAY,Corpay,rename,FLT,Fleetcor renamed Corpay.,
+2024-03-25,remove,FLT,Fleetcor,rename,CPAY,Fleetcor renamed Corpay.,
+2024-04-01,add,SOLV,Solventum,spin-off,MMM,3M completed the corporate spin-off of Solventum.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20240327-1471355/1471355_5gemmm.pdf
+2024-04-02,add,GEV,GE Vernova,spin-off,GE,General Electric completed the corporate spin-off of GE Vernova.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20240327-1471355/1471355_5gemmm.pdf
+2024-04-03,remove,VFC,VF Corporation,market cap,,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20240327-1471355/1471355_5gemmm.pdf
+2024-04-03,remove,XRAY,Dentsply Sirona,market cap,,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20240327-1471355/1471355_5gemmm.pdf
+2024-05-08,add,VST,Vistra,replacement,PXD,ExxonMobil acquired Pioneer Natural Resources.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20240503-1472096/1472096_5pxd.pdf
+2024-05-08,remove,PXD,Pioneer Natural Resources,acquired,VST,ExxonMobil acquired Pioneer Natural Resources.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20240503-1472096/1472096_5pxd.pdf
+2024-06-24,add,GDDY,GoDaddy,market cap,ILMN,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20240607-1472747/1472747_finaljuneshuffle546.pdf
+2024-06-24,add,CRWD,CrowdStrike,market cap,CMA,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20240607-1472747/1472747_finaljuneshuffle546.pdf
+2024-06-24,add,KKR,KKR,market cap,RHI,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20240607-1472747/1472747_finaljuneshuffle546.pdf
+2024-06-24,remove,ILMN,"Illumina, Inc.",market cap,GDDY,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20240607-1472747/1472747_finaljuneshuffle546.pdf
+2024-06-24,remove,CMA,Comerica,market cap,CRWD,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20240607-1472747/1472747_finaljuneshuffle546.pdf
+2024-06-24,remove,RHI,Robert Half,market cap,KKR,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20240607-1472747/1472747_finaljuneshuffle546.pdf
+2024-07-08,add,SW,Smurfit Westrock,rename,WRK,"Smurfit Kappa combined with WestRock to form Smurfit Westrock, which took WestRock's place.",
+2024-07-08,remove,WRK,WestRock,rename,SW,"Smurfit Kappa combined with WestRock to form Smurfit Westrock, which took WestRock's place.",
+2024-09-23,add,ERIE,Erie Indemnity,market cap,BIO,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20240906-1474143/1474143_septembershuffle546.pdf
+2024-09-23,add,DELL,Dell Technologies,market cap,ETSY,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20240906-1474143/1474143_septembershuffle546.pdf
+2024-09-23,add,PLTR,Palantir Technologies,market cap,AAL,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20240906-1474143/1474143_septembershuffle546.pdf
+2024-09-23,remove,BIO,Bio-Rad Laboratories,market cap,ERIE,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20240906-1474143/1474143_septembershuffle546.pdf
+2024-09-23,remove,ETSY,Etsy,market cap,DELL,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20240906-1474143/1474143_septembershuffle546.pdf
+2024-09-23,remove,AAL,American Airlines Group,market cap,PLTR,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20240906-1474143/1474143_septembershuffle546.pdf
+2024-09-30,add,AMTM,Amentum,spin-off,J,"Jacobs Solutions completed the corporate spin-off of its Critical Mission Solutions and Cyber Intelligence business, which merged with private Amentum to create newly publicly traded Amentum Holdings.",https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20240924-1474558/1474558_jacobs56.pdf
+2024-10-01,remove,BBWI,"Bath & Body Works, Inc.",market cap,,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20240924-1474558/1474558_jacobs56.pdf
+2024-11-26,add,TPL,Texas Pacific Land Corporation,replacement,MRO,ConocoPhillips acquired Marathon Oil.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20241121-1475569/1475569_5-mro.pdf
+2024-11-26,remove,MRO,Marathon Oil,acquired,TPL,ConocoPhillips acquired Marathon Oil.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20241121-1475569/1475569_5-mro.pdf
+2024-12-23,add,APO,Apollo Global Management,market cap,QRVO,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20241206-1475790/1475790_dec2024apowday.pdf
+2024-12-23,add,WDAY,"Workday, Inc.",market cap,AMTM,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20241206-1475790/1475790_dec2024apowday.pdf
+2024-12-23,add,LII,Lennox International,replacement,CTLT,Novo Holdings A/S acquired Catalent.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20241218-1475819/1475819_ctlt5.pdf
+2024-12-23,remove,QRVO,Qorvo,market cap,APO,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20241206-1475790/1475790_dec2024apowday.pdf
+2024-12-23,remove,AMTM,Amentum,market cap,WDAY,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20241206-1475790/1475790_dec2024apowday.pdf
+2024-12-23,remove,CTLT,Catalent,acquired,LII,Novo Holdings A/S acquired Catalent.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20241218-1475819/1475819_ctlt5.pdf
+2025-03-24,add,EXE,Expand Energy,market cap,FMC,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20250307-1477251/1477251_march2025rebalance1500.pdf
+2025-03-24,add,WSM,"Williams-Sonoma, Inc.",market cap,CE,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20250307-1477251/1477251_march2025rebalance1500.pdf
+2025-03-24,add,TKO,TKO Group Holdings,market cap,TFX,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20250307-1477251/1477251_march2025rebalance1500.pdf
+2025-03-24,add,DASH,DoorDash,market cap,BWA,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20250307-1477251/1477251_march2025rebalance1500.pdf
+2025-03-24,remove,FMC,FMC Corporation,market cap,EXE,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20250307-1477251/1477251_march2025rebalance1500.pdf
+2025-03-24,remove,CE,Celanese,market cap,WSM,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20250307-1477251/1477251_march2025rebalance1500.pdf
+2025-03-24,remove,TFX,Teleflex,market cap,TKO,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20250307-1477251/1477251_march2025rebalance1500.pdf
+2025-03-24,remove,BWA,BorgWarner,market cap,DASH,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20250307-1477251/1477251_march2025rebalance1500.pdf
+2025-05-19,add,COIN,Coinbase,replacement,DFS,Capital One acquired Discover Financial.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20250512-1478052/1478052_dfs5.pdf
+2025-05-19,remove,DFS,Discover Financial,acquired,COIN,Capital One acquired Discover Financial.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20250512-1478052/1478052_dfs5.pdf
+2025-07-09,add,DDOG,Datadog,replacement,JNPR,Hewlett Packard Enterprise acquired Juniper Networks.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20250702-1478699/1478699_jnpr5.pdf
+2025-07-09,remove,JNPR,Juniper Networks,acquired,DDOG,Hewlett Packard Enterprise acquired Juniper Networks.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20250702-1478699/1478699_jnpr5.pdf
+2025-07-18,add,TTD,The Trade Desk,replacement,ANSS,Synopsys acquired Ansys.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20250714-1478894/1478894_5-anss.pdf
+2025-07-18,remove,ANSS,Ansys,acquired,TTD,Synopsys acquired Ansys.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20250714-1478894/1478894_5-anss.pdf
+2025-07-23,add,XYZ,"Block, Inc.",replacement,HES,Chevron acquired Hess.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20250718-1478910/1478910_hes5.pdf
+2025-07-23,remove,HES,Hess Corporation,acquired,XYZ,Chevron acquired Hess.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20250718-1478910/1478910_hes5.pdf
+2025-08-08,add,PSKY,Paramount Skydance,rename,PARA,Paramount Global merged with Skydance Media and was renamed Paramount Skydance.,
+2025-08-08,remove,PARA,Paramount Global,rename,PSKY,Paramount Global merged with Skydance Media and was renamed Paramount Skydance.,
+2025-08-28,add,IBKR,Interactive Brokers,replacement,WBA,Sycamore Partners acquired Walgreen Boots Alliance.,"https://press.spglobal.com/2025-08-25-Interactive-Brokers-Group-Set-to-Join-S-P-500,-Talen-Energy-to-Join-S-P-MidCap-400-and-Kinetik-Holdings-to-Join-S-P-SmallCap-600"
+2025-08-28,remove,WBA,Walgreens Boots Alliance,acquired,IBKR,Sycamore Partners acquired Walgreen Boots Alliance.,"https://press.spglobal.com/2025-08-25-Interactive-Brokers-Group-Set-to-Join-S-P-500,-Talen-Energy-to-Join-S-P-MidCap-400-and-Kinetik-Holdings-to-Join-S-P-SmallCap-600"
+2025-09-22,add,APP,AppLovin,market cap,MKTX,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20250905-1479730/1479730_sept2025-1500rebalance.pdf
+2025-09-22,add,HOOD,Robinhood Markets,market cap,CZR,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20250905-1479730/1479730_sept2025-1500rebalance.pdf
+2025-09-22,add,EME,Emcor,market cap,ENPH,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20250905-1479730/1479730_sept2025-1500rebalance.pdf
+2025-09-22,remove,MKTX,MarketAxess,market cap,APP,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20250905-1479730/1479730_sept2025-1500rebalance.pdf
+2025-09-22,remove,CZR,Caesars Entertainment,market cap,HOOD,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20250905-1479730/1479730_sept2025-1500rebalance.pdf
+2025-09-22,remove,ENPH,Enphase Energy,market cap,EME,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20250905-1479730/1479730_sept2025-1500rebalance.pdf
+2025-10-30,add,SOLS,Solstice Advanced Materials,spin-off,HON,Honeywell International completed the corporate spin-off of Solstice Advanced Materials.,https://press.spglobal.com/2025-10-27-Solstice-Advance-Materials-and-Qnity-Electronics-Set-to-Join-S-P-500-Others-to-Join-S-P-SmallCap-600
+2025-10-31,remove,KMX,CarMax,market cap,,Market capitalization changes.,https://press.spglobal.com/2025-10-27-Solstice-Advance-Materials-and-Qnity-Electronics-Set-to-Join-S-P-500-Others-to-Join-S-P-SmallCap-600
+2025-11-03,add,Q,Qnity Electronics,spin-off,DD,Dupont completed the corporate spin-off of Qnity Electronics.,https://press.spglobal.com/2025-10-27-Solstice-Advance-Materials-and-Qnity-Electronics-Set-to-Join-S-P-500-Others-to-Join-S-P-SmallCap-600
+2025-11-04,remove,EMN,Eastman Chemical Co.,market cap,,Market capitalization changes.,https://press.spglobal.com/2025-10-27-Solstice-Advance-Materials-and-Qnity-Electronics-Set-to-Join-S-P-500-Others-to-Join-S-P-SmallCap-600
+2025-11-11,add,FISV,Fiserv,rename,FI,Ticker change from FI back to FISV.,
+2025-11-11,remove,FI,Fiserv,rename,FISV,Ticker change from FI back to FISV.,
+2025-11-28,add,SNDK,Sandisk,replacement,IPG,Omnicom Group acquired (The) Interpublic Group.,"https://press.spglobal.com/2025-11-24-Sandisk-Set-to-Join-S-P-500-Upwork,-First-Interstate-BancSystem,-PTC-Therapeutics-to-Join-S-P-SmallCap-600"
+2025-11-28,remove,IPG,Interpublic Group,acquired,SNDK,Omnicom Group acquired (The) Interpublic Group.,"https://press.spglobal.com/2025-11-24-Sandisk-Set-to-Join-S-P-500-Upwork,-First-Interstate-BancSystem,-PTC-Therapeutics-to-Join-S-P-SmallCap-600"
+2025-12-11,add,ARES,Ares Management,replacement,K,Mars Inc. acquired Kellanova.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20251208-1481001/1481001_56-k-hsii-vtle.pdf
+2025-12-11,remove,K,Kellanova,acquired,ARES,Mars Inc. acquired Kellanova.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20251208-1481001/1481001_56-k-hsii-vtle.pdf
+2025-12-22,add,FIX,Comfort Systems USA,market cap,MHK,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20251205-1480992/1480992_december2025rebalance.pdf
+2025-12-22,add,CVNA,Carvana,market cap,SOLS,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20251205-1480992/1480992_december2025rebalance.pdf
+2025-12-22,add,CRH,CRH,market cap,LKQ,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20251205-1480992/1480992_december2025rebalance.pdf
+2025-12-22,remove,MHK,Mohawk Industries,market cap,FIX,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20251205-1480992/1480992_december2025rebalance.pdf
+2025-12-22,remove,SOLS,Solstice Advanced Materials,market cap,CVNA,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20251205-1480992/1480992_december2025rebalance.pdf
+2025-12-22,remove,LKQ,LKQ Corporation,market cap,CRH,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20251205-1480992/1480992_december2025rebalance.pdf
+2026-01-14,add,MRSH,Marsh McLennan,rename,MMC,Ticker change from MMC to MRSH.,
+2026-01-14,remove,MMC,Marsh McLennan,rename,MRSH,Ticker change from MMC to MRSH.,
+2026-02-09,add,CIEN,Ciena,replacement,DAY,Thoma Bravo L.P. acquired Dayforce.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20260204-1482028/1482028_day5dvax6.pdf
+2026-02-09,remove,DAY,Dayforce,acquired,CIEN,Thoma Bravo L.P. acquired Dayforce.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20260204-1482028/1482028_day5dvax6.pdf
+2026-03-23,add,SATS,EchoStar,market cap,PAYC,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20260306-1482263/1482263_march2026rebalance1546.pdf
+2026-03-23,add,COHR,Coherent Corp.,market cap,LW,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20260306-1482263/1482263_march2026rebalance1546.pdf
+2026-03-23,add,LITE,Lumentum,market cap,MOH,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20260306-1482263/1482263_march2026rebalance1546.pdf
+2026-03-23,add,VRT,Vertiv,market cap,MTCH,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20260306-1482263/1482263_march2026rebalance1546.pdf
+2026-03-23,remove,PAYC,Paycom,market cap,SATS,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20260306-1482263/1482263_march2026rebalance1546.pdf
+2026-03-23,remove,LW,Lamb Weston,market cap,COHR,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20260306-1482263/1482263_march2026rebalance1546.pdf
+2026-03-23,remove,MOH,Molina Healthcare,market cap,LITE,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20260306-1482263/1482263_march2026rebalance1546.pdf
+2026-03-23,remove,MTCH,Match Group,market cap,VRT,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20260306-1482263/1482263_march2026rebalance1546.pdf
+2026-04-09,add,CASY,Casey's,replacement,HOLX,Blackstone Inc. and TPG Inc. acquired Hologic.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20260406-1482697/1482697_5holx.pdf
+2026-04-09,remove,HOLX,Hologic,acquired,CASY,Blackstone Inc. and TPG Inc. acquired Hologic.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20260406-1482697/1482697_5holx.pdf
+2026-05-07,add,VEEV,Veeva Systems,replacement,CTRA,Devon Energy acquired Coterra Energy.,https://press.spglobal.com/2026-04-30-Veeva-Systems-Set-to-Join-S-P-500
+2026-05-07,remove,CTRA,Coterra Energy,acquired,VEEV,Devon Energy acquired Coterra Energy.,https://press.spglobal.com/2026-04-30-Veeva-Systems-Set-to-Join-S-P-500
+2026-05-21,add,BNY,BNY,rename,BK,Ticker change from BK to BNY.,
+2026-05-21,remove,BK,BNY,rename,BNY,Ticker change from BK to BNY.,
+2026-06-01,add,FDXF,FedEx Freight,spin-off,FDX,FedEx Corp. completed the corporate spin-off of FedEx Freight Holding.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20260527-1483532/1483532_fdx-amwd-56.pdf
+2026-06-02,remove,EPAM,EPAM Systems,market cap,,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20260527-1483532/1483532_fdx-amwd-56.pdf
+2026-06-22,add,FLEX,Flex Ltd.,market cap,CPB,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20260605-1483743/1483743_shuffle546-june2026.pdf
+2026-06-22,add,MRVL,Marvell Technology,market cap,POOL,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20260605-1483743/1483743_shuffle546-june2026.pdf
+2026-06-22,remove,CPB,Campbell's,market cap,FLEX,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20260605-1483743/1483743_shuffle546-june2026.pdf
+2026-06-22,remove,POOL,Pool Corporation,market cap,MRVL,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20260605-1483743/1483743_shuffle546-june2026.pdf
+2026-06-24,add,ECHO,EchoStar,rename,SATS,Ticker change from SATS to ECHO.,
+2026-06-24,remove,SATS,EchoStar,rename,ECHO,Ticker change from SATS to ECHO.,
+2026-06-29,add,HONA,Honeywell Aerospace,spin-off,HON,Honeywell completed the corporate spin-off of Honeywell Aerospace.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20260623-1484127/1484127_hon-jhg-bld-ari-1546.pdf
+2026-06-30,remove,CAG,Conagra Brands,market cap,,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20260623-1484127/1484127_hon-jhg-bld-ari-1546.pdf
+2026-08-05,add,FERG,Ferguson Enterprises,replacement,EA,"An investor consortium comprising Saudi Arabia's Public Investment Fund (PIF), Silver Lake, and Affinity Partners acquired Electronic Arts.",https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20260731-1484374/1484374_ea5-rezi6.pdf
+2026-08-05,remove,EA,Electronic Arts,acquired,FERG,"An investor consortium comprising Saudi Arabia's Public Investment Fund (PIF), Silver Lake, and Affinity Partners acquired Electronic Arts.",https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20260731-1484374/1484374_ea5-rezi6.pdf
+2026-08-18,add,RDDT,Reddit,replacement,AVB,Equity Residential (now Vivmark Residential) acquired AvalonBay Communities.,https://press.spglobal.com/2026-08-13-Reddit-Set-to-Join-S-P-500-and-Sun-Communities-to-Join-S-P-MidCap-400
+2026-08-18,add,VMRK,Vivmark Residential,rename,EQR,Equity Residential renamed Vivmark Residential after acquiring AvalonBay.,
+2026-08-18,remove,AVB,AvalonBay Communities,acquired,RDDT,Equity Residential (now Vivmark Residential) acquired AvalonBay Communities.,https://press.spglobal.com/2026-08-13-Reddit-Set-to-Join-S-P-500-and-Sun-Communities-to-Join-S-P-MidCap-400
+2026-08-18,remove,EQR,Equity Residential,rename,VMRK,Equity Residential renamed Vivmark Residential after acquiring AvalonBay.,
+2026-09-21,add,BE,Bloom Energy,market cap,TAP,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20260904-1484999/1484999_shuffle5461-sept2026.pdf
+2026-09-21,add,P,Everpure,market cap,TTD,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20260904-1484999/1484999_shuffle5461-sept2026.pdf
+2026-09-21,add,ILMN,"Illumina, Inc.",market cap,BLDR,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20260904-1484999/1484999_shuffle5461-sept2026.pdf
+2026-09-21,remove,TAP,Molson Coors,market cap,BE,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20260904-1484999/1484999_shuffle5461-sept2026.pdf
+2026-09-21,remove,TTD,The Trade Desk,market cap,P,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20260904-1484999/1484999_shuffle5461-sept2026.pdf
+2026-09-21,remove,BLDR,Builders FirstSource,market cap,ILMN,Market capitalization changes.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20260904-1484999/1484999_shuffle5461-sept2026.pdf
+2026-10-01,add,VYLR,Vylor,spin-off,CTVA,Corteva completed the corporate spin-off of Vylor.,https://press.spglobal.com/2026-10-01-Vylor-Added-to-the-S-P-500-Twilio-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600
+2026-10-06,add,TWLO,Twilio,replacement,WBD,Paramount Skydance acquired Warner Bros. Discovery.,https://press.spglobal.com/2026-10-01-Vylor-Added-to-the-S-P-500-Twilio-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600
+2026-10-06,add,SKYD,Skydance,rename,PSKY,Paramount Skydance renamed Skydance after acquiring Warner Bros. Discovery.,https://www.miaxglobal.com/alert/2026/10/06/update-miax-exchange-group-options-markets-corporate-action-alert-paramount-2
+2026-10-06,remove,WBD,Warner Bros. Discovery,acquired,TWLO,Paramount Skydance acquired Warner Bros. Discovery.,https://press.spglobal.com/2026-10-01-Vylor-Added-to-the-S-P-500-Twilio-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600
+2026-10-06,remove,CTVA,Corteva,market cap,,Market capitalization changes.,https://press.spglobal.com/2026-10-01-Vylor-Added-to-the-S-P-500-Twilio-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600
+2026-10-06,remove,PSKY,Paramount Skydance,rename,SKYD,Paramount Skydance renamed Skydance after acquiring Warner Bros. Discovery.,https://www.miaxglobal.com/alert/2026/10/06/update-miax-exchange-group-options-markets-corporate-action-alert-paramount-2
+2026-11-04,add,OKTA,"Okta, Inc.",replacement,KVUE,S&P 500 constituent Kimberly-Clark acquired Kenvue. Announced 2026-10-30.,https://press.spglobal.com/2026-10-30-Okta-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600
+2026-11-04,remove,KVUE,Kenvue,acquired,OKTA,S&P 500 constituent Kimberly-Clark acquired Kenvue. Announced 2026-10-30.,https://press.spglobal.com/2026-10-30-Okta-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600
+2026-12-02,add,SN,SharkNinja,replacement,AES,"A consortium, including Global Infrastructure Partners and EQT Infrastructure, acquired AES Corp.",https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20261123-1485689/1485689_aes54val6hzo.pdf
+2026-12-02,remove,AES,AES Corporation,acquired,SN,"A consortium, including Global Infrastructure Partners and EQT Infrastructure, acquired AES Corp.",https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20261123-1485689/1485689_aes54val6hzo.pdf
+2026-12-04,add,RKT,Rocket Companies,replacement,TECH,Merck KGaA acquired Bio-Techne.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20261201-1485892/1485892_tech5.pdf
+2026-12-04,remove,TECH,Bio-Techne,acquired,RKT,Merck KGaA acquired Bio-Techne.,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20261201-1485892/1485892_tech5.pdf
