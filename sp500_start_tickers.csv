@@ -11,6 +11,7 @@ AON,AOC,Aon Corporation,Traded as AOC until 2009-11-30; AON from 2009-12-01.,htt
 APTV,DLPH,Delphi Automotive,Traded as DLPH until 2017-12-04.,https://www.sec.gov/Archives/edgar/data/1521332/000119312517363912/d453817d8k.htm
 ARNC,AA,Alcoa Inc.,Traded as AA until 2016-10-31; renamed Arconic.,https://www.sec.gov/Archives/edgar/data/0000004281/000119312516755445/d273759dex991.htm
 ATGE,DV,DeVry,Left the S&P 500 as DV on 2012-10-01; ATGE is the ticker it took later as Adtalem Global Education.,https://press.spglobal.com/2012-09-24-ADT-Pentair-Set-to-Join-the-S-P-500-Lexmark-DeVry-to-Join-the-S-P-MidCap-400-and-MarketAxess-to-Join-the-S-P-SmallCap-600
+AZA.A,AZA,Alza,"Left the S&P 500 as AZA on 2001-06-25, after Johnson & Johnson acquired it.",
 BEAM,FO,Fortune Brands,Traded as FO until 2011-10-03; Beam Inc. (BEAM) from 2011-10-04.,https://businesswire.com/news/home/20111003006853/en/Fortune-Brands-to-Complete-Spin-Off-of-Home-Security-Business-and-Become-Pure-Play-Spirits-Company-Named-Beam
 BHGE,BHI,Baker Hughes,Traded as BHI until 2017-07-03.,https://www.ge.com/news/press-releases/ge-announces-completion-ge-oil-gas-and-baker-hughes-merger
 BIG,BLI,Big Lots,Traded as BLI until 2006-08-17; BIG from 2006-08-18.,https://www.sec.gov/Archives/edgar/data/0000768835/000095015206007140/l21974aexv99w1.htm
@@ -24,12 +25,14 @@ CBS,VIA.B,Viacom (old),The old Viacom traded as VIA.B until 2005-12-30 and becam
 CCTYQ,CC,Circuit City,Left the S&P 500 as CC on 2008-03-31; CCTYQ is the name it took after its November 2008 bankruptcy filing.,https://cogtrader.blogspot.com/2008/03/stocks-to-keep-your-eye-on-03242008.html
 CE,CEFT,Concord EFS,Traded on Nasdaq as CEFT until 2002-11-06 and on the NYSE as CE from 2002-11-07.,https://www.atmmarketplace.com/news/concord-efs-moves-to-nyse/
 CFC,CCR,Countrywide Credit Industries,Traded as CCR until 2002-11-12; renamed Countrywide Financial (CFC) on 2002-11-13.,https://www.sec.gov/Archives/edgar/data/0000025191/000002519102000102/form8knov12-02.htm
+CIT.A,CIT,CIT Group,"Left the S&P 500 as CIT on 2001-06-04, after Tyco acquired it.",
 CITGQ,CIT,CIT Group,Left the S&P 500 as CIT on 2009-07-27; CITGQ is the name it took after its November 2009 bankruptcy filing.,https://www.internetnews.com/blog/red-hat-joins-the-sp-500
 CNP,REI,Reliant Energy,Traded as REI until 2002-09-30; renamed CenterPoint Energy (CNP) on 2002-10-01.,https://www.sec.gov/Archives/edgar/data/0001130310/000095012902004816/h00134e8vk.txt
-COC.B,COC,Conoco,"Conoco combined its Class A and Class B shares into one class, trading as COC, on 2001-10-08; it left the S&P 500 on 2002-09-03.",https://www.sec.gov/Archives/edgar/data/0001066806/000095012901503146/h90874ex99-1.txt
+COC.B,COC.B,Conoco,"Conoco's Class B shares (COC.B) were the S&P 500 member; Conoco combined its two classes into one, trading as COC, on 2001-10-08, and left the S&P 500 on 2002-09-03.",https://www.sec.gov/Archives/edgar/data/0001066806/000095012901503146/h90874ex99-1.txt
 COP,P,Phillips Petroleum,"The original files Phillips Petroleum under ConocoPhillips (COP); Phillips traded as P until the merger with Conoco, and ConocoPhillips as COP from 2002-09-03.",https://www.sec.gov/Archives/edgar/data/0001163165/000089882202001082/pressrelease.txt
 CPNLQ,CPN,Calpine,Left the S&P 500 as CPN on 2005-12-02; CPNLQ is the name it took after its bankruptcy filing.,
 CPRI,KORS,Michael Kors Holdings,"Traded as KORS until 2019-01-01. The original list also carries this company as KORS until 2018-09-18, so it was counted twice; mapping CPRI to KORS leaves one entry.",https://sec.gov/Archives/edgar/data/1530721/000119312518362322/d653406d8k.htm
+CVX,CHV,Chevron,Traded as CHV until 2001-10-09; ChevronTexaco (CVX) from 2001-10-10.,https://www.sec.gov/Archives/edgar/data/0000093410/000095014902000568/f80065e10-k405.htm
 DALRQ,DAL,Delta Air Lines,Left the S&P 500 as DAL on 2005-08-19; DALRQ is the name it took after its September 2005 bankruptcy filing.,
 DCNAQ,DCN,Dana Corporation,Left the S&P 500 as DCN on 2006-03-03; DCNAQ is the name it took after its bankruptcy filing.,
 DPHIQ,DPH,Delphi,Left the S&P 500 as DPH on 2005-10-11; DPHIQ is the name it took after its bankruptcy filing.,
@@ -37,8 +40,11 @@ DXC,CSC,Computer Sciences,Left the S&P 500 as CSC on 2015-12-01; DXC is the tick
 EA,ERTS,Electronic Arts,Traded as ERTS until 2011-12-19; EA from 2011-12-20.,https://ir.ea.com/press-releases/press-release-details/2011/Electronic-Arts-to-Change-Nasdaq-Ticker-Symbol-to-EA-Effective-December-20-2011/default.aspx
 EHC,HRC,HealthSouth,Left the S&P 500 as HRC on 2003-03-21; EHC is the ticker it took later as Encompass Health.,
 EKDKQ,EK,Eastman Kodak,Left the S&P 500 as EK on 2010-12-20; EKDKQ is the name it took after its 2012 bankruptcy filing.,https://www.prnewswire.com/news-releases/standard--poors-announces-changes-to-us-indices-111631204.html
+ENRNQ,ENE,Enron,Left the S&P 500 as ENE on 2001-11-30; ENRNQ is the name it took after its bankruptcy filing.,
+EP,EPG,El Paso Corporation,"Traded as EPG until about the end of 2001, then as EP.",https://www.quantumonline.com/search.cfm?tickersymbol=EPG&sopt=symbol
 ES,NU,Northeast Utilities,Traded as NU until 2015-02-18.,https://www.sec.gov/Archives/edgar/data/72741/000110465915032649/a15-10114_1424b3.htm
 ETFC,ET,E*TRADE Financial,Traded as ET on the NYSE until 2006-12-26; ETFC on Nasdaq from 2006-12-27.,https://mondovisione.com/news/etrade-financial-commences-trading-on-nasdaq-2011124
+ETS,CS,Cabletron Systems,"Left the S&P 500 as CS on 2001-08-06, the day it took the Enterasys Networks name and the ETS ticker.",https://www.sec.gov/Archives/edgar/data/0000846909/000092701601502246/d8k.txt
 FHN,FTN,First Tennessee National,Traded as FTN until 2004-04-20; First Horizon National (FHN) from 2004-04-21.,https://www.sec.gov/Archives/edgar/data/0000036966/000115752304003533/a4620416ex991.txt
 FMCC,FRE,Freddie Mac,Left the S&P 500 as FRE on 2008-09-11; it later traded over the counter as FMCC.,
 FNMA,FNM,Fannie Mae,Left the S&P 500 as FNM on 2008-09-11; it later traded over the counter as FNMA.,
@@ -56,6 +62,8 @@ JCI,TYC,Tyco International,Traded as TYC until 2016-09-02; renamed Johnson Contr
 JCI-201609,JCI,Johnson Controls Inc.,"The old Johnson Controls, traded as JCI until it was acquired by Tyco on 2016-09-02.",https://www.spice-indices.com/idpfiles/spice-assets/resources/public/documents/393354_mtdmpwrwcicnls5466.pdf
 JEF,LUK,Leucadia National,Renamed Jefferies Financial Group; traded as LUK until 2018-05-23.,https://www.sec.gov/Archives/edgar/data/0000096223/000119312518172047/d578190d8k.htm
 JNS,SV,Stilwell Financial,Traded as SV until 2002-12-31; Janus Capital Group (JNS) from 2003-01-02.,https://www.financial-planning.com/news/janus-capital-begins-trading-on-big-board
+JPM,CMB,Chase Manhattan,Traded as CMB until 2000-12-29; J.P. Morgan Chase & Co. (JPM) from 2001-01-02.,https://www.sec.gov/Archives/edgar/data/19617/000095012301000064/y44093ex99-1.txt
+JPM-200012,JPM,J.P. Morgan & Co.,The original J.P. Morgan & Co.; Chase Manhattan acquired it on 2000-12-31.,https://www.sec.gov/Archives/edgar/data/19617/000095012301000064/y44093ex99-1.txt
 KATE,LIZ,Liz Claiborne,Left the S&P 500 as LIZ on 2008-12-02; KATE is the ticker it took later as Kate Spade & Company.,
 KDP,DPS,Dr Pepper Snapple Group,Left the S&P 500 as DPS on 2018-07-02; KDP is the ticker it took afterwards as Keurig Dr Pepper.,https://www.spice-indices.com/idpfiles/spice-assets/resources/public/documents/731759_june25drpepperclarifications.pdf
 L,LTR,Loews Corporation,Traded as LTR until 2008-06-20; L from 2008-06-23.,https://ir.loews.com/news-releases/news-release-details/loews-corporation-change-ticker-symbol-l
@@ -80,6 +88,7 @@ S-200503,S,"Sears, Roebuck and Co.",Traded as S until it merged into Sears Holdi
 SCHW,SCH,The Charles Schwab Corporation,Traded as SCH on the NYSE until 2005-12-19; SCHW on Nasdaq from 2005-12-20.,https://www.sec.gov/Archives/edgar/data/0000316709/000118143105066971/rrd100067.htm
 SPGI,MHP,McGraw-Hill,"Traded as MHP until 2013-05-13, as MHFI (McGraw Hill Financial) until 2016-04-27, then as SPGI.",https://press.spglobal.com/2013-05-14-McGraw-Hill-Financial-to-Begin-NYSE-Trading-Under-New-MHFI-Stock-Symbol-on-Tuesday-May-14-at-the-Opening-Bell
 SUNEQ,WFR,MEMC Electronic Materials,"Left the S&P 500 as WFR on 2011-12-19; SUNEQ is the name it took later as SunEdison, after its bankruptcy filing.",https://www.aol.com/2011-12-13-these-companies-will-make-big-moves-this-friday.html
+SXCL,ADPT,Adaptec,Left the S&P 500 as ADPT on 2001-05-14; SXCL is the ticker it took later as Steel Excel.,
 T,SBC,SBC Communications,Traded as SBC until 2005-11-30; AT&T Inc. (T) from 2005-12-01.,https://www.webwire.com/ViewPressRel.asp?aId=6253
 T-200511,T,AT&T Corp.,"The old AT&T, traded as T until SBC acquired it; left the S&P 500 on 2005-11-21.",
 TAP,RKY,Adolph Coors Company,Traded as RKY until 2005-02-08; Molson Coors (TAP) from 2005-02-09.,https://www.sec.gov/Archives/edgar/data/0000024545/000127528705000489/mc2012ex994.txt
@@ -89,11 +98,16 @@ TPR,COH,Coach,Traded as COH until 2017-10-30.,https://www.sec.gov/Archives/edgar
 TRV,SPC,The St. Paul Companies,"Traded as SPC until 2004-04-01, as STA (St. Paul Travelers) from 2004-04-02 until 2007-02-26, and as TRV (The Travelers Companies) from 2007-02-27.",https://www.sec.gov/Archives/edgar/data/0000086312/000095010304000472/mar3104_8k.htm
 TT,ASD,American Standard Companies,Traded as ASD until 2007-11-27; Trane (TT) from 2007-11-28.,https://enmobile.prnasia.com/releases/global/American_Standard_Companies_Changes_Name_to_Trane-7137.shtml
 TWX,AOL,AOL Time Warner,The original files AOL Time Warner (TWX-201806) under its later ticker; it traded as AOL until 2003-10-15 and as TWX from 2003-10-16.,https://www.sec.gov/Archives/edgar/data/0001105705/000110570503000096/timewarnerinc8k.txt
+TWX-200101,TWX,Time Warner,The original Time Warner; AOL acquired it on 2001-01-11.,
 UAA,UA,Under Armour (Class A),Class A traded as UA until 2016-12-06.,https://www.sec.gov/Archives/edgar/data/0001336917/000133691717000017/ua-20161231x10k.htm
 UAWGQ,U,US Airways Group,Left the S&P 500 as U on 2002-05-15; UAWGQ is the name it took after its bankruptcy filing.,
+USB,FSR,Firstar,Traded as FSR until 2001-02-26; took the U.S. Bancorp name and USB ticker on 2001-02-27.,https://www.sec.gov/Archives/edgar/data/36104/000095012401001237/c60610e8-k.txt
+USB-200102,USB,U.S. Bancorp (old),The original U.S. Bancorp; merged with Firstar on 2001-02-27.,https://www.sec.gov/Archives/edgar/data/36104/000095012401001237/c60610e8-k.txt
 VIAV,JDSU,JDS Uniphase,Left the S&P 500 as JDSU on 2013-12-23; VIAV is the ticker it took later as Viavi Solutions.,https://www.spice-indices.com/idpfiles/spice-assets/resources/public/documents/67155_fbshuf252426100.pdf
 VSTNQ,VC,Visteon,Left the S&P 500 as VC on 2006-01-03; VSTNQ is the name it took after its 2009 bankruptcy filing.,
 WAMUQ,WM,Washington Mutual,Left the S&P 500 as WM on 2008-09-30; WAMUQ is the name it took after its bankruptcy filing.,
+WB,FTU,First Union,Traded as FTU until 2001-08-31; took the Wachovia name and WB ticker on 2001-09-04.,https://www.sec.gov/Archives/edgar/data/0000036995/000095010901503373/dex99a.txt
+WB-200108,WB,Wachovia (old),The original Wachovia; merged with First Union on 2001-09-01.,https://www.sec.gov/Archives/edgar/data/0000036995/000095010901503373/dex99a.txt
 WBA,WAG,Walgreen Co.,Traded as WAG until 2014-12-30; Walgreens Boots Alliance (WBA) from 2014-12-31.,https://www.sec.gov/Archives/edgar/data/0001618921/000119312514457671/d843789d8k12b.htm
 WCOEQ,WCOM,WorldCom,Left the S&P 500 as WCOM on 2002-05-15; WCOEQ is the name it took after its bankruptcy filing.,
 WELL,HCN,Welltower,Traded as HCN until 2018-02-27.,https://prnewswire.com/news-releases/welltower-announces-stock-ticker-change-to-well-300605713.html
