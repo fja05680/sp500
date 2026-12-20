@@ -1,6 +1,6 @@
 norgate,ticker,company,note,source
 AABA,YHOO,Yahoo!,Left the S&P 500 as YHOO on 2017-06-19; AABA is the ticker it took afterwards as Altaba.,https://www.spice-indices.com/idpfiles/spice-assets/resources/public/documents/538160_yhoohlt5anssalgnrydertera.pdf
-AGN,ACT,Actavis,Traded as ACT until 2015-06-12; took the Allergan plc name and the AGN ticker.,https://www.sec.gov/Archives/edgar/data/0001578845/000119312515223399/d942720dex991.htm
+AGN,WPI,Watson Pharmaceuticals,"Traded as WPI until 2013-01-23, as ACT (Actavis) from 2013-01-24 until 2015-06-12, then took the Allergan plc name and the AGN ticker.",https://www.sec.gov/Archives/edgar/data/0000884629/000119312513023018/d470006d8k.htm
 AGN-201503,AGN,Allergan Inc.,"The original Allergan, traded as AGN until Actavis acquired it in March 2015.",https://www.spice-indices.com/idpfiles/spice-assets/resources/public/documents/155946_americanair1agn5.pdf
 ANDV,TSO,Tesoro,Traded as TSO until 2017-07-31.,https://www.sec.gov/Archives/edgar/data/0000050104/000005010417000180/andvnamechange8-k.htm
 ANTM,WLP,WellPoint,Traded as WLP until 2014-12-02; renamed Anthem (ANTM) on 2014-12-03.,https://businesswire.com/news/home/20141203005152/en/WellPoint-Changes-Corporate-Name-to-Anthem-Inc.
@@ -15,15 +15,21 @@ CBRE,CBG,CBRE Group,Traded as CBG until 2018-03-18.,https://www.sec.gov/Archives
 CPRI,KORS,Michael Kors Holdings,"Traded as KORS until 2019-01-01. The original list also carries this company as KORS until 2018-09-18, so it was counted twice; mapping CPRI to KORS leaves one entry.",https://sec.gov/Archives/edgar/data/1530721/000119312518362322/d653406d8k.htm
 DXC,CSC,Computer Sciences,Left the S&P 500 as CSC on 2015-12-01; DXC is the ticker of the company it merged into in 2017.,https://www.spice-indices.com/idpfiles/spice-assets/resources/public/documents/265783_csracscspinzeropsem645.pdf
 ES,NU,Northeast Utilities,Traded as NU until 2015-02-18.,https://www.sec.gov/Archives/edgar/data/72741/000110465915032649/a15-10114_1424b3.htm
+FOXA,NWSA,News Corporation,"The old News Corporation traded as NWSA until 2013-06-28; renamed Twenty-First Century Fox, it traded as FOXA from 2013-07-01, when the spun-off new News Corp took NWSA.",https://announcements.asx.com.au/asxpdf/20130701/pdf/42gs20qmq2ywvt.pdf
+GHC,WPO,The Washington Post Company,Traded as WPO until 2013-11-27; Graham Holdings (GHC) from 2013-11-29.,https://www.sec.gov/Archives/edgar/data/104889/000095015713000413/ex99-1.htm
 GOOGL,GOOG,Google (Class A),Class A traded as GOOG until 2014-04-02 and as GOOGL from 2014-04-03.,https://www.nasdaqtrader.com/TraderNews.aspx?id=ETA2014-24
 JCI,TYC,Tyco International,Traded as TYC until 2016-09-02; renamed Johnson Controls International.,https://www.sec.gov/Archives/edgar/data/0000833444/000110465916143068/a16-17941_18k.htm
 JCI-201609,JCI,Johnson Controls Inc.,"The old Johnson Controls, traded as JCI until it was acquired by Tyco on 2016-09-02.",https://www.spice-indices.com/idpfiles/spice-assets/resources/public/documents/393354_mtdmpwrwcicnls5466.pdf
 JEF,LUK,Leucadia National,Renamed Jefferies Financial Group; traded as LUK until 2018-05-23.,https://www.sec.gov/Archives/edgar/data/0000096223/000119312518172047/d578190d8k.htm
 KDP,DPS,Dr Pepper Snapple Group,Left the S&P 500 as DPS on 2018-07-02; KDP is the ticker it took afterwards as Keurig Dr Pepper.,https://www.spice-indices.com/idpfiles/spice-assets/resources/public/documents/731759_june25drpepperclarifications.pdf
-SPGI,MHFI,McGraw Hill Financial,Traded as MHFI until 2016-04-27.,https://press.spglobal.com/2016-04-27-McGraw-Hill-Financial-Changes-Name-to-S-P-Global-Inc
+LB,LTD,Limited Brands,Traded as LTD until 2013-11-29; LB from 2013-12-02.,https://www.sec.gov/Archives/edgar/data/0000701985/000070198513000043/ltd-2013112_10q.htm
+LDOS,SAI,SAIC,Left the S&P 500 as SAI on 2013-09-23; LDOS is the ticker the parent took afterwards as Leidos.,https://www.spice-indices.com/idpfiles/spice-assets/resources/public/documents/46135_aashufspinsept2013vrtxamesaiamd.pdf
+SPGI,MHP,McGraw-Hill,"Traded as MHP until 2013-05-13, as MHFI (McGraw Hill Financial) until 2016-04-27, then as SPGI.",https://press.spglobal.com/2013-05-14-McGraw-Hill-Financial-to-Begin-NYSE-Trading-Under-New-MHFI-Stock-Symbol-on-Tuesday-May-14-at-the-Opening-Bell
 TGNA,GCI,Gannett,Traded as GCI until 2015-06-26; renamed TEGNA.,https://sec.gov/Archives/edgar/data/39899/000110465915044099/a15-13707_1ex99d2.htm
+TMUS,PCS,MetroPCS Communications,Left the S&P 500 as PCS on 2013-05-01; the combined T-Mobile US traded as TMUS from that day.,https://www.sec.gov/Archives/edgar/data/0001283699/000128369914000012/tmus12312013form10k.htm
 TPR,COH,Coach,Traded as COH until 2017-10-30.,https://www.sec.gov/Archives/edgar/data/1116132/000115752317002906/a51707847.htm
 UAA,UA,Under Armour (Class A),Class A traded as UA until 2016-12-06.,https://www.sec.gov/Archives/edgar/data/0001336917/000133691717000017/ua-20161231x10k.htm
+VIAV,JDSU,JDS Uniphase,Left the S&P 500 as JDSU on 2013-12-23; VIAV is the ticker it took later as Viavi Solutions.,https://www.spice-indices.com/idpfiles/spice-assets/resources/public/documents/67155_fbshuf252426100.pdf
 WBA,WAG,Walgreen Co.,Traded as WAG until 2014-12-30; Walgreens Boots Alliance (WBA) from 2014-12-31.,https://www.sec.gov/Archives/edgar/data/0001618921/000119312514457671/d843789d8k12b.htm
 WELL,HCN,Welltower,Traded as HCN until 2018-02-27.,https://prnewswire.com/news-releases/welltower-announces-stock-ticker-change-to-well-300605713.html
 WYND,WYN,Wyndham Worldwide,Left the S&P 500 as WYN on 2018-05-31; WYND is the ticker it took afterwards as Wyndham Destinations.,https://www.spice-indices.com/idpfiles/spice-assets/resources/public/documents/714752_spinwyndxccmicro54.pdf
