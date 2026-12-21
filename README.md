@@ -2,21 +2,21 @@
 
 ##### Current List of S&P 500 companies retrieved from the Wikipedia: `S&P 500 Current Components.csv` 
 ##### Historical Lists of S&P 500 components since 1996: `S&P 500 Historical Components.csv`
-##### Example code to retrieve a snapshot of the S&P 500 components on a certain date: `examples/snapshot_by_date.ipynb`
+##### Example code to retrieve a snapshot of the S&P 500 components on a certain date: `notebooks/snapshot_by_date.ipynb`
 
 ### Description of Files
 
-- `S&P 500 Historical Components.csv`: contains historical S&P 500 index membership from 1996 til MM-DD-YYYY.  Output from 'build_history.ipynb' 
-- `S&P 500 Historical Components & Changes.csv`: original historical S&P 500 index membership csv file.  Input to 'build_history.ipynb'
-- `sp500_changes_since_2019.csv`: S&P 500 composition changes since 2019, one row per ticker added or removed, with the reason and a source.  Input to 'build_history.ipynb'
-- `sp500_original_corrections.csv`: corrections to the original 1996-2019 list (currently the missing LIN), each with a note and a source.  Input to 'build_history.ipynb'
-- `sp500_original_keep_suffix.csv`: delisted companies in the original list whose `-YYYYMM` suffix is kept so they aren't merged with a later company that took over their ticker.  Input to 'build_history.ipynb'
-- `S&P 500 Current Components.csv`: composition of S&P 500.  Output from 'wikipedia/fetch_constituents.ipynb'.  Input to 'build_history.ipynb'
+- `S&P 500 Historical Components.csv`: contains historical S&P 500 index membership from 1996 til MM-DD-YYYY.  Output from 'notebooks/build_history.ipynb' 
+- `S&P 500 Historical Components & Changes.csv`: original historical S&P 500 index membership csv file.  Input to 'notebooks/build_history.ipynb'
+- `sp500_changes_since_2019.csv`: S&P 500 composition changes since 2019, one row per ticker added or removed, with the reason and a source.  Input to 'notebooks/build_history.ipynb'
+- `sp500_original_corrections.csv`: corrections to the original 1996-2019 list (currently the missing LIN), each with a note and a source.  Input to 'notebooks/build_history.ipynb'
+- `sp500_original_keep_suffix.csv`: delisted companies in the original list whose `-YYYYMM` suffix is kept so they aren't merged with a later company that took over their ticker.  Input to 'notebooks/build_history.ipynb'
+- `S&P 500 Current Components.csv`: composition of S&P 500.  Output from 'notebooks/fetch_constituents.ipynb'.  Input to 'notebooks/build_history.ipynb'
 
-- `wikipedia/fetch_constituents.ipynb`: retrieves current S&P 500 composition from Wikipedia and outputs 'S&P 500 Current Components.csv'
-- `build_history.ipynb`: updates the original `S&P 500 Historical Components & Changes.csv` and outputs `S&P 500 Historical Components.csv`
-- `examples/snapshot_by_date.ipynb`: example demonstrates how to retrieve a snap shot of the S&P 500 components on a certain date.  Also lists the symbols that have been added and removed from that date to the present.
-- `build_ticker_intervals.ipynb`: Convert Point in Time list of Tickers in the S&P 500 to Tickers first and last date in the S&P 500 over the history. Have some instances where tickers come and go multiple times. Data integrity is based on the base ticker list.  Outputs `sp500_ticker_start_end.csv`.
+- `notebooks/fetch_constituents.ipynb`: retrieves current S&P 500 composition from Wikipedia and outputs 'S&P 500 Current Components.csv'
+- `notebooks/build_history.ipynb`: updates the original `S&P 500 Historical Components & Changes.csv` and outputs `S&P 500 Historical Components.csv`
+- `notebooks/snapshot_by_date.ipynb`: example demonstrates how to retrieve a snap shot of the S&P 500 components on a certain date.  Also lists the symbols that have been added and removed from that date to the present.
+- `notebooks/build_ticker_intervals.ipynb`: Convert Point in Time list of Tickers in the S&P 500 to Tickers first and last date in the S&P 500 over the history. Have some instances where tickers come and go multiple times. Data integrity is based on the base ticker list.  Outputs `sp500_ticker_start_end.csv`.
 
 ### Notes
 

@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What this repo is
 
-A data repository of S&P 500 index membership history (1996–present), maintained by Jupyter notebooks. There is no package, build, linter or test suite: the "code" is four notebooks plus an example notebook, and the deliverables are the committed CSV files. See README.md for background (the original 1996–2019 data comes from Andreas Clenow's *Trading Evolved*).
+A data repository of S&P 500 index membership history (1996–present), maintained by Jupyter notebooks. There is no package, build, linter or test suite: the "code" is four notebooks in `notebooks/`, and the deliverables are the committed CSV files. See README.md for background (the original 1996–2019 data comes from Andreas Clenow's *Trading Evolved*).
 
 Python dependencies used by the notebooks: `pandas`, `wikipedia` (plus `lxml`/`html5lib` for `pd.read_html`), `tqdm`.
 
@@ -13,16 +13,16 @@ Python dependencies used by the notebooks: `pandas`, `wikipedia` (plus `lxml`/`h
 The routine update (commits titled like "update for YYYY-MM-DD") re-runs every notebook in this order, and each commit touches all of the outputs:
 
 1. **Hand-edit `sp500_changes.csv`** with new index changes. This is the only data file that changes in routine updates (the other curated input, `sp500_start.csv`, is fixed). Format: one row per ticker change, with columns `date,action,ticker,company,reason,related,note,source`. `action` is `add` or `remove`. `reason` is one of `rename`, `spin-off`, `acquired`, `market cap`, `replacement`, `bankruptcy` or `domicile` (removed because the company moved its place of incorporation abroad, as several did in 2009). `related` is the other ticker involved: the counterpart of a rename or replacement, or the parent of a spin-off. `source` is a link confirming the effective date, ideally an S&P DJI announcement. Only `date`, `action` and `ticker` affect the output; the notebook groups rows by date. Keep the rows in chronological order. The date is the effective date of the change. As of late 2026, Wikipedia keeps its change log on the separate page "Historical components of the S&P 500", no longer on the constituents page. That log is incomplete: it leaves out ticker renames, which go in as a remove plus an add on the rename date (e.g. `EQR`→`VMRK`, `PSKY`→`SKYD`). It also sometimes gives the announcement date instead of the effective date, so dates are checked against S&P Dow Jones Indices press releases. Every confirmed case where Wikipedia is wrong (dates, tickers, missing entries) is recorded in `wikipedia/wikipedia_discrepancies.md`; add to it when a new one is found.
-2. **`wikipedia/fetch_constituents.ipynb`**: fetches the current constituents table from the Wikipedia page "List of S&P 500 companies" and writes `S&P 500 Current Components.csv` (in the repo root). It needs network access.
-3. **`build_history.ipynb`**: starts from `sp500_start.csv` (the constituents on 1996-01-02), applies each date of the changes file in turn to the previous row's ticker set, and writes `S&P 500 Historical Components.csv`. Its `diff` cell compares the last row with `S&P 500 Current Components.csv`. **An empty `diff` is the correctness check.** A non-empty one means the changes file is missing or has wrong entries.
-4. **`examples/snapshot_by_date.ipynb`**: an example that shows the snapshot on a date (`snap_shot`), plus additions and removals since then.
-5. **`build_ticker_intervals.ipynb`**: converts the point-in-time rows into per-ticker `start_date`/`end_date` intervals and writes `sp500_ticker_start_end.csv`. A ticker can have more than one interval, and an empty `end_date` means it is still in the index.
+2. **`notebooks/fetch_constituents.ipynb`**: fetches the current constituents table from the Wikipedia page "List of S&P 500 companies" and writes `S&P 500 Current Components.csv` (in the repo root). It needs network access.
+3. **`notebooks/build_history.ipynb`**: starts from `sp500_start.csv` (the constituents on 1996-01-02), applies each date of the changes file in turn to the previous row's ticker set, and writes `S&P 500 Historical Components.csv`. Its `diff` cell compares the last row with `S&P 500 Current Components.csv`. **An empty `diff` is the correctness check.** A non-empty one means the changes file is missing or has wrong entries.
+4. **`notebooks/snapshot_by_date.ipynb`**: an example that shows the snapshot on a date (`snap_shot`), plus additions and removals since then.
+5. **`notebooks/build_ticker_intervals.ipynb`**: converts the point-in-time rows into per-ticker `start_date`/`end_date` intervals and writes `sp500_ticker_start_end.csv`. A ticker can have more than one interval, and an empty `end_date` means it is still in the index.
 
 Execute a notebook headlessly with:
 ```
-jupyter nbconvert --to notebook --execute --inplace build_history.ipynb
+jupyter nbconvert --to notebook --execute --inplace notebooks/build_history.ipynb
 ```
-Notebook outputs are committed, so re-running produces large `.ipynb` diffs, especially in `wikipedia/fetch_constituents.ipynb`. That is expected.
+Notebook outputs are committed, so re-running produces large `.ipynb` diffs, especially in `notebooks/fetch_constituents.ipynb`. That is expected.
 
 ## Data model details
 
