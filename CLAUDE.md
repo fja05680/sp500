@@ -16,7 +16,7 @@ The routine update (commits titled like "update for YYYY-MM-DD") re-runs every n
 2. **`notebooks/fetch_constituents.ipynb`**: fetches the current constituents table from the Wikipedia page "List of S&P 500 companies" and writes `S&P 500 Current Components.csv` (in the repo root). It needs network access.
 3. **`notebooks/build_history.ipynb`**: starts from `sp500_start.csv` (the constituents on 1996-01-02), applies each date of the changes file in turn to the previous row's ticker set, and writes `S&P 500 Historical Components.csv`. Its `diff` cell compares the last row with `S&P 500 Current Components.csv`. **An empty `diff` is the correctness check.** A non-empty one means the changes file is missing or has wrong entries.
 4. **`notebooks/snapshot_by_date.ipynb`**: an example that shows the snapshot on a date (`snap_shot`), plus additions and removals since then.
-5. **`notebooks/build_ticker_intervals.ipynb`**: converts the point-in-time rows into per-ticker `start_date`/`end_date` intervals and writes `sp500_ticker_start_end.csv`. A ticker can have more than one interval, and an empty `end_date` means it is still in the index.
+5. **`notebooks/build_ticker_intervals.ipynb`**: converts the point-in-time rows into per-ticker `start_date`/`end_date` intervals and writes `S&P 500 Ticker Intervals.csv`. A ticker can have more than one interval, and an empty `end_date` means it is still in the index.
 
 Execute a notebook headlessly with:
 ```
