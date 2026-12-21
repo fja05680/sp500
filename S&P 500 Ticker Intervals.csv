@@ -284,7 +284,8 @@ CLF,Cliffs Natural Resources,2009-12-21,2014-04-02
 CLX,Clorox,1996-01-02,
 CMA,Comerica,1996-01-02,2024-06-24
 CMB,Chase Manhattan,1996-01-02,2001-01-02
-CMCSA,Comcast,1996-01-02,
+CMCSA,Comcast,2002-11-19,
+CMCSK,Comcast (Class A Special),1996-01-02,2002-11-19
 CMCSK,Comcast (Class A Special),2015-09-21,2015-12-14
 CME,Chicago Mercantile Exchange Holdings,2006-08-11,
 CMG,Chipotle Mexican Grill,2011-04-28,
@@ -398,6 +399,7 @@ DISCA,Discovery Communications,2010-03-01,2022-04-11
 DISCK,Discovery Communications (Class C),2014-08-07,2022-04-11
 DISH,DISH Network,2017-03-13,2023-06-20
 DJ,Dow Jones & Company,1996-01-02,2007-12-14
+DL,Dial Corp,1996-01-02,1996-08-16
 DLPH,Delphi Automotive,2012-12-24,2017-12-05
 DLR,Digital Realty Trust,2016-05-18,
 DLTR,Dollar Tree,2011-12-19,
@@ -796,7 +798,7 @@ M,Macy's,2007-06-01,2020-04-06
 MA,Mastercard,2008-07-18,
 MAA,Mid-America Apartment Communities,2016-12-02,
 MAC,Macerich,2013-05-09,2019-12-23
-MAR,Marriott International,1998-05-21,
+MAR,Marriott International,1996-01-02,
 MAS,Masco,1996-01-02,
 MAT,Mattel,1996-01-02,2019-06-07
 MAY,The May Department Stores Company,1996-01-02,2005-08-30

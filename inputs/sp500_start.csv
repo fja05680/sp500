@@ -105,7 +105,7 @@ date,ticker,company
 1996-01-02,CLX,Clorox
 1996-01-02,CMA,Comerica
 1996-01-02,CMB,Chase Manhattan
-1996-01-02,CMCSA,Comcast
+1996-01-02,CMCSK,Comcast (Class A Special)
 1996-01-02,CMY,Community Psychiatric Centers
 1996-01-02,CNF,Consolidated Freightways
 1996-01-02,CNG,Consolidated Natural Gas
@@ -141,6 +141,7 @@ date,ticker,company
 1996-01-02,DIGI,DSC Communications
 1996-01-02,DIS,Walt Disney
 1996-01-02,DJ,Dow Jones & Company
+1996-01-02,DL,Dial Corp
 1996-01-02,DLX,Deluxe
 1996-01-02,DNB,Dun & Bradstreet
 1996-01-02,DOV,Dover Corporation
@@ -277,6 +278,7 @@ date,ticker,company
 1996-01-02,LTR,Loews Corporation
 1996-01-02,LUB,Luby's Cafeterias
 1996-01-02,LUV,Southwest Airlines
+1996-01-02,MAR,Marriott International
 1996-01-02,MAS,Masco
 1996-01-02,MAT,Mattel
 1996-01-02,MAY,May Department Stores
