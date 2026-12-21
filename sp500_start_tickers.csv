@@ -54,6 +54,7 @@ CNP,HOU,Houston Industries,"Traded as HOU until 1999-02-05, as REI (Reliant Ener
 CNW,CNF,Consolidated Freightways,Traded as CNF; CNW is the ticker it took later as Con-way.,https://www.sec.gov/Archives/edgar/data/23675/0000023675-98-000005.txt
 COC.B,COC.B,Conoco,"Conoco's Class B shares (COC.B) were the S&P 500 member; Conoco combined its two classes into one, trading as COC, on 2001-10-08, and left the S&P 500 on 2002-09-03.",https://www.sec.gov/Archives/edgar/data/0001066806/000095012901503146/h90874ex99-1.txt
 COP,P,Phillips Petroleum,"The original files Phillips Petroleum under ConocoPhillips (COP); Phillips traded as P until the merger with Conoco, and ConocoPhillips as COP from 2002-09-03.",https://www.sec.gov/Archives/edgar/data/0001163165/000089882202001082/pressrelease.txt
+COST,PCCW,Price/Costco,Traded as PCCW until it began trading as COST on 1997-01-29.,https://www.sec.gov/Archives/edgar/data/909832/0000912057-99-007381.txt
 COV,OG,Ogden Corporation,Traded as OG (Ogden); COV is the ticker it took later as Covanta Energy.,https://www.sec.gov/Archives/edgar/data/73902/0000903423-00-000421.txt
 CPNLQ,CPN,Calpine,Left the S&P 500 as CPN on 2005-12-02; CPNLQ is the name it took after its bankruptcy filing.,
 CPRI,KORS,Michael Kors Holdings,"Traded as KORS until 2019-01-01. The original list also carries this company as KORS until 2018-09-18, so it was counted twice; mapping CPRI to KORS leaves one entry.",https://sec.gov/Archives/edgar/data/1530721/000119312518362322/d653406d8k.htm
@@ -76,6 +77,7 @@ EXC,PE,PECO Energy,Traded as PE until 2000-10-20; Exelon (EXC) from 2000-10-23.,
 FBF,FLT,Fleet Financial Group,Traded as FLT until 1999-11-19 and as FBF (FleetBoston Financial) from 1999-11-22.,https://www.sec.gov/Archives/edgar/data/50341/000094937700000079/0000949377-00-000079.txt
 FE,OEC,Ohio Edison,Traded as OEC (Ohio Edison) until FirstEnergy (FE) began trading on 1997-11-10.,https://www.sec.gov/Archives/edgar/data/73960/0000073960-97-000013.txt
 FHN,FTN,First Tennessee National,Traded as FTN until 2004-04-20; First Horizon National (FHN) from 2004-04-21.,https://www.sec.gov/Archives/edgar/data/0000036966/000115752304003533/a4620416ex991.txt
+FJ,JR,James River,Traded as JR until it began trading as FJ on 1997-08-14.,https://www.sec.gov/Archives/edgar/data/53117/0000053117-97-000023.txt
 FL,Z,Venator Group,"Left the S&P 500 as Z (Venator Group, formerly Woolworth) on 1999-01-04; FL is the ticker it took later as Foot Locker.",
 FLMIQ,FLM,Fleming Companies,Left the S&P 500 as FLM on 1997-12-24; FLMIQ is the name it took after its bankruptcy filing.,https://www.sec.gov/Archives/edgar/data/352949/0001047469-98-009466.txt
 FLTWQ,FLE,Fleetwood Enterprises,Left the S&P 500 as FLE on 2000-01-31; FLTWQ is the name it took after its bankruptcy filing.,
@@ -97,6 +99,7 @@ HON-199912,HON,Honeywell (old),The Honeywell Inc. that AlliedSignal acquired on 
 HPQ,HWP,Hewlett-Packard,Traded as HWP until 2002-05-03 and as HPQ from 2002-05-06.,https://www.sec.gov/Archives/edgar/data/47217/000091205702018930/a2078894z8-k.txt
 HSH,SLE,Sara Lee,"Left the S&P 500 as SLE on 2012-06-29, the day the post-spin company began trading as HSH (Hillshire Brands).",https://www.sec.gov/Archives/edgar/data/0000023666/000119312512295170/d377100dex991.htm
 IAC,IACI,IAC/InterActiveCorp,Left the S&P 500 as IACI on 2008-08-21; it later changed its ticker to IAC.,
+IKN,ASN,Alco Standard,Traded as ASN until it began trading as IKN on 1997-01-27.,https://www.sec.gov/Archives/edgar/data/3370/0000950109-97-001236.txt
 INCLF,N,Inco,Left the S&P 500 as N on 2002-07-22; INCLF is the name it traded under later.,https://mondovisione.com/news/standard-and-poors-announces-changes-to-the-sandp-indices-seven-nonus-companies--2011124
 ITT,IIN,ITT Industries,Traded as IIN until it changed its NYSE ticker to ITT on 2000-09-05.,https://www.sec.gov/Archives/edgar/data/216228/0000950123-01-002627.txt
 ITT-199802,ITT,ITT Corporation,The ITT Corporation (formerly ITT Destinations) that Starwood acquired in February 1998.,
@@ -151,6 +154,7 @@ SCHW,SCH,The Charles Schwab Corporation,Traded as SCH on the NYSE until 2005-12-
 SCI,SRV,Service Corporation International,Left the S&P 500 as SRV on 2000-03-16; SCI is the ticker it took later.,https://www.sec.gov/Archives/edgar/data/89089/000095012900001534/0000950129-00-001534.txt
 SFS,SFR,Santa Fe Energy Resources,Left the S&P 500 as SFR on 1997-07-28; SFS is the ticker it took later as Santa Fe Snyder.,https://www.sec.gov/Archives/edgar/data/86772/0000890566-97-000402.txt
 SGID,SGI,Silicon Graphics,Left the S&P 500 as SGI on 2000-06-21; SGID is the ticker it took later.,
+SMS,SMED,Shared Medical Systems,Traded as SMED until it began trading as SMS on 1997-09-18.,https://www.sec.gov/Archives/edgar/data/89415/0001036050-98-000512.txt
 SPGI,MHP,McGraw-Hill,"Traded as MHP until 2013-05-13, as MHFI (McGraw Hill Financial) until 2016-04-27, then as SPGI.",https://press.spglobal.com/2013-05-14-McGraw-Hill-Financial-to-Begin-NYSE-Trading-Under-New-MHFI-Stock-Symbol-on-Tuesday-May-14-at-the-Opening-Bell
 SUNEQ,WFR,MEMC Electronic Materials,"Left the S&P 500 as WFR on 2011-12-19; SUNEQ is the name it took later as SunEdison, after its bankruptcy filing.",https://www.aol.com/2011-12-13-these-companies-will-make-big-moves-this-friday.html
 SXCL,ADPT,Adaptec,Left the S&P 500 as ADPT on 2001-05-14; SXCL is the ticker it took later as Steel Excel.,
@@ -183,6 +187,7 @@ WELL,HCN,Welltower,Traded as HCN until 2018-02-27.,https://prnewswire.com/news-r
 WFC,NOB,Norwest,Traded as NOB until it took the Wells Fargo name and the WFC ticker on completing the merger on 1998-11-02.,https://www.sec.gov/Archives/edgar/data/72971/0000072971-98-000077.txt
 WFC-199811,WFC,Wells Fargo (old),The Wells Fargo that Norwest acquired on 1998-11-02.,https://www.sec.gov/Archives/edgar/data/72971/0000072971-98-000077.txt
 WFM,WFMI,Whole Foods Market,Traded as WFMI until 2011-05-05; WFM from 2011-05-06.,https://www.sec.gov/Archives/edgar/data/0000865436/000117184311001291/newsrelease.htm
+WLL,WMTT,Willamette Industries,Traded as WMTT until it began trading as WLL on 1996-12-31.,https://www.sec.gov/Archives/edgar/data/107189/0000892917-97-000065.txt
 WM,WMI,Waste Management,Traded as WMI until 2009-08-04; WM from 2009-08-05.,https://investors.wm.com/news-releases/news-release-details/waste-management-announces-ticker-change-wm
 WNDXQ,WIN,Winn-Dixie Stores,Left the S&P 500 as WIN on 2004-12-03; WNDXQ is the name it took after its 2005 bankruptcy filing.,
 WOR,WTHG,Worthington Industries,Traded on Nasdaq as WTHG until 2000-04-18 and on the NYSE as WOR from 2000-04-19.,https://ir.worthingtonenterprises.com/news/news-details/2000/Worthington-Industries-Moves-from-Nasdaq-to-the-New-York-Stock-Exchange/default.aspx

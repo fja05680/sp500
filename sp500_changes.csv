@@ -42,6 +42,8 @@ date,action,ticker,company,reason,related,note,source
 1996-12-03,remove,CNF,Consolidated Freightways,market cap,MBI,Market capitalization changes. No S&P notice has been found; the date is the original list's.,https://www.sec.gov/Archives/edgar/data/23675/0000023675-98-000005.txt
 1996-12-19,add,GDT,Guidant,replacement,BLY,Hilton Hotels acquired Bally Entertainment. No S&P notice has been found; the date is the original list's.,
 1996-12-19,remove,BLY,Bally Entertainment,acquired,GDT,Hilton Hotels acquired Bally Entertainment. No S&P notice has been found; the date is the original list's.,
+1996-12-31,add,WLL,Willamette Industries,rename,WMTT,Willamette moved from Nasdaq (WMTT) to the NYSE (WLL); its 10-K says its shares traded on Nasdaq as WMTT prior to 1996-12-31.,https://www.sec.gov/Archives/edgar/data/107189/0000892917-97-000065.txt
+1996-12-31,remove,WMTT,Willamette Industries,rename,WLL,Willamette moved from Nasdaq (WMTT) to the NYSE (WLL); its 10-K says its shares traded on Nasdaq as WMTT prior to 1996-12-31.,https://www.sec.gov/Archives/edgar/data/107189/0000892917-97-000065.txt
 1997-01-02,add,AZO,AutoZone,replacement,,Joined the S&P 500. Which addition replaced which removal has not been confirmed. No S&P notice has been found; the date is the original list's.,
 1997-01-02,add,FRO,Frontier Corporation,replacement,,Joined the S&P 500. Which addition replaced which removal has not been confirmed. No S&P notice has been found; the date is the original list's.,
 1997-01-02,add,TMO,Thermo Electron,replacement,,Joined the S&P 500. Which addition replaced which removal has not been confirmed. No S&P notice has been found; the date is the original list's.,
@@ -52,6 +54,10 @@ date,action,ticker,company,reason,related,note,source
 1997-01-08,add,HRC,HealthSouth,replacement,BOAT,HealthSouth replaced Boatmen's Bancshares. Boatmen's's removal (1997-01-07) and HealthSouth's addition (1997-01-08) are the original list's dates; no S&P notice has been found.,
 1997-01-15,add,CNC,Conseco,replacement,AAL,Aon acquired Alexander & Alexander Services. No S&P notice has been found; the date is the original list's.,
 1997-01-15,remove,AAL,Alexander & Alexander Services,acquired,CNC,Aon acquired Alexander & Alexander Services. No S&P notice has been found; the date is the original list's.,
+1997-01-27,add,IKN,IKON Office Solutions,rename,ASN,"Alco Standard renamed itself IKON Office Solutions, and its NYSE ticker changed from ASN to IKN effective 1997-01-27.",https://www.sec.gov/Archives/edgar/data/3370/0000950109-97-001236.txt
+1997-01-27,remove,ASN,Alco Standard,rename,IKN,"Alco Standard renamed itself IKON Office Solutions, and its NYSE ticker changed from ASN to IKN effective 1997-01-27.",https://www.sec.gov/Archives/edgar/data/3370/0000950109-97-001236.txt
+1997-01-29,add,COST,Costco Companies,rename,PCCW,Price/Costco renamed itself Costco Companies; its Nasdaq symbol has been COST (formerly PCCW) since 1997-01-29.,https://www.sec.gov/Archives/edgar/data/909832/0000912057-99-007381.txt
+1997-01-29,remove,PCCW,Price/Costco,rename,COST,Price/Costco renamed itself Costco Companies; its Nasdaq symbol has been COST (formerly PCCW) since 1997-01-29.,https://www.sec.gov/Archives/edgar/data/909832/0000912057-99-007381.txt
 1997-04-01,remove,PAC,Pacific Telesis,acquired,PMTC,SBC Communications acquired Pacific Telesis. Pacific Telesis's removal (1997-04-01) and Parametric Technology's addition (1997-04-03) are the original list's dates; no S&P notice has been found.,
 1997-04-03,add,PMTC,Parametric Technology,replacement,PAC,Parametric Technology replaced Pacific Telesis. Pacific Telesis's removal (1997-04-01) and Parametric Technology's addition (1997-04-03) are the original list's dates; no S&P notice has been found.,
 1997-04-18,add,ANV,Aeroquip-Vickers,rename,TNV,"Trinova renamed itself Aeroquip-Vickers, and its NYSE ticker changed from TNV to ANV effective 1997-04-18.",https://www.sec.gov/Archives/edgar/data/59198/0000950152-97-003195.txt
@@ -90,12 +96,16 @@ date,action,ticker,company,reason,related,note,source
 1997-08-06,remove,ENS,Enserch,acquired,HBAN,Texas Utilities acquired Enserch. No S&P notice has been found; the date is the original list's.,
 1997-08-07,add,MIR,Mirage Resorts,replacement,NAE,Houston Industries acquired NorAm Energy. No S&P notice has been found; the date is the original list's.,
 1997-08-07,remove,NAE,NorAm Energy,acquired,MIR,Houston Industries acquired NorAm Energy. No S&P notice has been found; the date is the original list's.,
+1997-08-14,add,FJ,Fort James,rename,JR,"James River (NYSE: JR) completed its merger with Fort Howard on 1997-08-13 as Fort James, which began trading on the NYSE as FJ the next day.",https://www.sec.gov/Archives/edgar/data/53117/0000053117-97-000023.txt
+1997-08-14,remove,JR,James River,rename,FJ,"James River (NYSE: JR) completed its merger with Fort Howard on 1997-08-13 as Fort James, which began trading on the NYSE as FJ the next day.",https://www.sec.gov/Archives/edgar/data/53117/0000053117-97-000023.txt
 1997-08-15,remove,NYN,NYNEX,acquired,STT,Bell Atlantic acquired NYNEX. NYNEX's removal (1997-08-15) and State Street's addition (1997-08-18) are the original list's dates; no S&P notice has been found.,
 1997-08-18,add,STT,State Street,replacement,NYN,State Street replaced NYNEX. NYNEX's removal (1997-08-15) and State Street's addition (1997-08-18) are the original list's dates; no S&P notice has been found.,
 1997-09-02,add,CCU,Clear Channel Communications,replacement,TDM,Compaq acquired Tandem Computers. No S&P notice has been found; the date is the original list's.,
 1997-09-02,remove,TDM,Tandem Computers,acquired,CCU,Compaq acquired Tandem Computers. No S&P notice has been found; the date is the original list's.,
 1997-09-15,add,KLAC,KLA-Tencor,replacement,AMH,Fujitsu acquired Amdahl. No S&P notice has been found; the date is the original list's.,
 1997-09-15,remove,AMH,Amdahl,acquired,KLAC,Fujitsu acquired Amdahl. No S&P notice has been found; the date is the original list's.,
+1997-09-18,add,SMS,Shared Medical Systems,rename,SMED,"Shared Medical Systems moved from Nasdaq (SMED) to the NYSE, where it began trading as SMS on 1997-09-18.",https://www.sec.gov/Archives/edgar/data/89415/0001036050-98-000512.txt
+1997-09-18,remove,SMED,Shared Medical Systems,rename,SMS,"Shared Medical Systems moved from Nasdaq (SMED) to the NYSE, where it began trading as SMS on 1997-09-18.",https://www.sec.gov/Archives/edgar/data/89415/0001036050-98-000512.txt
 1997-10-07,add,YUM,Tricon Global Restaurants,spin-off,PEP,"PepsiCo spun off Tricon Global Restaurants, which replaced Stride Rite. No S&P notice has been found; the date is the original list's.",
 1997-10-07,remove,SRR,Stride Rite,market cap,YUM,"PepsiCo spun off Tricon Global Restaurants, which replaced Stride Rite. No S&P notice has been found; the date is the original list's.",
 1997-10-23,add,HBOC,HBO & Company,replacement,LLX,Burlington Resources acquired Louisiana Land & Exploration. No S&P notice has been found; the date is the original list's.,

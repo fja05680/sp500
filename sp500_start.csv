@@ -1,0 +1,499 @@
+date,ticker,company
+1996-01-02,AA,Aluminum Company of America
+1996-01-02,AAL,Alexander & Alexander Services
+1996-01-02,AAPL,Apple Computer
+1996-01-02,ABS,Albertsons
+1996-01-02,ABT,Abbott Laboratories
+1996-01-02,ABX,Barrick Gold
+1996-01-02,ACCOB,Adolph Coors Company
+1996-01-02,ACK,Armstrong World Industries
+1996-01-02,ACV,Alberto-Culver
+1996-01-02,ADM,Archer Daniels Midland
+1996-01-02,ADP,Automatic Data Processing
+1996-01-02,ADSK,Autodesk
+1996-01-02,AEP,American Electric Power
+1996-01-02,AET,Aetna Life & Casualty
+1996-01-02,AGC,American General
+1996-01-02,AGN,Allergan
+1996-01-02,AGREA,American Greetings
+1996-01-02,AHC,Amerada Hess
+1996-01-02,AHM,H. F. Ahmanson
+1996-01-02,AHP,American Home Products
+1996-01-02,AIG,American International Group
+1996-01-02,AIT,Ameritech
+1996-01-02,AL,Alcan
+1996-01-02,ALD,AlliedSignal
+1996-01-02,ALL,Allstate
+1996-01-02,AMAT,Applied Materials
+1996-01-02,AMB,American Brands
+1996-01-02,AMD,Advanced Micro Devices
+1996-01-02,AMGN,Amgen
+1996-01-02,AMH,Amdahl
+1996-01-02,AMP,AMP Incorporated
+1996-01-02,AMR,AMR Corporation
+1996-01-02,AN,Amoco
+1996-01-02,ANDW,Andrew Corporation
+1996-01-02,APD,Air Products
+1996-01-02,AR,Asarco
+1996-01-02,ARC,Atlantic Richfield
+1996-01-02,AS,Armco
+1996-01-02,ASC,American Stores
+1996-01-02,ASH,Ashland
+1996-01-02,ASN,Alco Standard
+1996-01-02,AT,Alltel
+1996-01-02,ATI,AirTouch Communications
+1996-01-02,AVP,Avon Products
+1996-01-02,AVY,Avery Dennison
+1996-01-02,AXP,American Express
+1996-01-02,AZA,Alza
+1996-01-02,BA,Boeing
+1996-01-02,BAC,BankAmerica
+1996-01-02,BAX,Baxter International
+1996-01-02,BBI,Barnett Banks
+1996-01-02,BC,Brunswick Corporation
+1996-01-02,BCC,Boise Cascade
+1996-01-02,BCR,C. R. Bard
+1996-01-02,BDK,Black & Decker
+1996-01-02,BDX,Becton Dickinson
+1996-01-02,BEL,Bell Atlantic
+1996-01-02,BEV,Beverly Enterprises
+1996-01-02,BF.B,Brown-Forman
+1996-01-02,BFI,Browning-Ferris Industries
+1996-01-02,BG,Brown Group
+1996-01-02,BGE,Baltimore Gas & Electric
+1996-01-02,BGG,Briggs & Stratton
+1996-01-02,BHI,Baker Hughes
+1996-01-02,BK,Bank of New York
+1996-01-02,BKB,Bank of Boston
+1996-01-02,BLL,Ball Corporation
+1996-01-02,BLS,BellSouth
+1996-01-02,BLY,Bally Entertainment
+1996-01-02,BMET,Biomet
+1996-01-02,BMS,Bemis Company
+1996-01-02,BMY,Bristol-Myers Squibb
+1996-01-02,BNI,Burlington Northern Santa Fe
+1996-01-02,BNL,Beneficial Corporation
+1996-01-02,BOAT,Boatmen's Bancshares
+1996-01-02,BOL,Bausch & Lomb
+1996-01-02,BR,Burlington Resources
+1996-01-02,BS,Bethlehem Steel
+1996-01-02,BSX,Boston Scientific
+1996-01-02,BT,Bankers Trust
+1996-01-02,BUD,Anheuser-Busch
+1996-01-02,C,Chrysler
+1996-01-02,CA,Computer Associates International
+1996-01-02,CAG,ConAgra
+1996-01-02,CAT,Caterpillar
+1996-01-02,CB,Chubb
+1996-01-02,CBB,Caliber System
+1996-01-02,CBE,Cooper Industries
+1996-01-02,CC,Circuit City
+1996-01-02,CCB,Capital Cities/ABC
+1996-01-02,CCI,Citicorp
+1996-01-02,CCK,Crown Cork & Seal
+1996-01-02,CEN,Ceridian
+1996-01-02,CFL,CoreStates Financial
+1996-01-02,CG,Columbia Gas System
+1996-01-02,CGP,Coastal Corporation
+1996-01-02,CHA,Champion International
+1996-01-02,CHL,Chemical Banking
+1996-01-02,CHRS,Charming Shoppes
+1996-01-02,CHV,Chevron
+1996-01-02,CI,CIGNA
+1996-01-02,CIN,Cinergy
+1996-01-02,CL,Colgate-Palmolive
+1996-01-02,CLX,Clorox
+1996-01-02,CMA,Comerica
+1996-01-02,CMB,Chase Manhattan
+1996-01-02,CMCSA,Comcast
+1996-01-02,CMY,Community Psychiatric Centers
+1996-01-02,CNF,Consolidated Freightways
+1996-01-02,CNG,Consolidated Natural Gas
+1996-01-02,COL,Columbia/HCA Healthcare
+1996-01-02,COMS,3Com
+1996-01-02,CPB,Campbell Soup
+1996-01-02,CPC,CPC International
+1996-01-02,CPL,Carolina Power & Light
+1996-01-02,CPQ,Compaq Computer
+1996-01-02,CR,Crane
+1996-01-02,CRR,Conrail
+1996-01-02,CS,Cabletron Systems
+1996-01-02,CSC,Computer Sciences
+1996-01-02,CSCO,Cisco
+1996-01-02,CSR,Central and South West
+1996-01-02,CSX,CSX Corporation
+1996-01-02,CTB,Cooper Tire & Rubber
+1996-01-02,CTX,Centex
+1996-01-02,CU,CUC International
+1996-01-02,CUM,Cummins
+1996-01-02,CYM,Cyprus Amax Minerals
+1996-01-02,CYR,Cray Research
+1996-01-02,D,Dominion Resources
+1996-01-02,DAL,Delta Air Lines
+1996-01-02,DCN,Dana Corporation
+1996-01-02,DD,DuPont
+1996-01-02,DDS,Dillard's
+1996-01-02,DE,Deere & Company
+1996-01-02,DEC,Digital Equipment
+1996-01-02,DGN,Data General
+1996-01-02,DH,Dayton Hudson
+1996-01-02,DI,Dresser Industries
+1996-01-02,DIGI,DSC Communications
+1996-01-02,DIS,Walt Disney
+1996-01-02,DJ,Dow Jones & Company
+1996-01-02,DLX,Deluxe
+1996-01-02,DNB,Dun & Bradstreet
+1996-01-02,DOV,Dover Corporation
+1996-01-02,DOW,Dow Chemical
+1996-01-02,DRI,Darden Restaurants
+1996-01-02,DTE,DTE Energy
+1996-01-02,DUK,Duke Power
+1996-01-02,DWD,"Dean Witter, Discover & Co."
+1996-01-02,EC,Engelhard
+1996-01-02,ECH,Echlin
+1996-01-02,ECL,Ecolab
+1996-01-02,ECO,Echo Bay Mines
+1996-01-02,ED,Consolidated Edison
+1996-01-02,EFU,Eastern Enterprises
+1996-01-02,EGG,EG&G
+1996-01-02,EK,Eastman Kodak
+1996-01-02,EMN,Eastman Chemical
+1996-01-02,EMR,Emerson Electric
+1996-01-02,ENE,Enron
+1996-01-02,ENS,Enserch
+1996-01-02,ETN,Eaton
+1996-01-02,ETR,Entergy
+1996-01-02,F,Ford Motor Company
+1996-01-02,FBO,Federal Paper Board
+1996-01-02,FBS,First Bank System
+1996-01-02,FCN,First Chicago NBD
+1996-01-02,FCX,Freeport-McMoRan Copper & Gold
+1996-01-02,FD,Federated Department Stores
+1996-01-02,FDC,First Data
+1996-01-02,FDX,Federal Express
+1996-01-02,FG,USF&G
+1996-01-02,FLE,Fleetwood Enterprises
+1996-01-02,FLM,Fleming Companies
+1996-01-02,FLR,Fluor
+1996-01-02,FLT,Fleet Financial Group
+1996-01-02,FMC,FMC Corporation
+1996-01-02,FNM,Fannie Mae
+1996-01-02,FON,Sprint
+1996-01-02,FPL,FPL Group
+1996-01-02,FRE,Freddie Mac
+1996-01-02,FTL,Fruit of the Loom
+1996-01-02,FTU,First Union
+1996-01-02,FWC,Foster Wheeler
+1996-01-02,G,Gillette
+1996-01-02,GAP,Great Atlantic & Pacific Tea
+1996-01-02,GAS,Nicor
+1996-01-02,GCI,Gannett
+1996-01-02,GD,General Dynamics
+1996-01-02,GDW,Golden West Financial
+1996-01-02,GE,General Electric
+1996-01-02,GFS.A,Giant Food
+1996-01-02,GIDL,Giddings & Lewis
+1996-01-02,GIS,General Mills
+1996-01-02,GLD,Santa Fe Pacific Gold
+1996-01-02,GLK,Great Lakes Chemical
+1996-01-02,GLW,Corning
+1996-01-02,GM,General Motors
+1996-01-02,GP,Georgia-Pacific
+1996-01-02,GPC,Genuine Parts Company
+1996-01-02,GPS,Gap
+1996-01-02,GPU,General Public Utilities
+1996-01-02,GR,Goodrich
+1996-01-02,GRA,W. R. Grace
+1996-01-02,GRN,General Re
+1996-01-02,GSX,General Signal
+1996-01-02,GT,Goodyear Tire & Rubber
+1996-01-02,GTE,GTE
+1996-01-02,GWF,Great Western Financial
+1996-01-02,GWW,W. W. Grainger
+1996-01-02,H,Harcourt General
+1996-01-02,HAL,Halliburton
+1996-01-02,HAS,Hasbro
+1996-01-02,HD,Home Depot
+1996-01-02,HDL,Handleman
+1996-01-02,HET,Harrah's Entertainment
+1996-01-02,HI,Household International
+1996-01-02,HIG,ITT Hartford Group
+1996-01-02,HLT,Hilton Hotels
+1996-01-02,HM,Homestake Mining
+1996-01-02,HNZ,H. J. Heinz
+1996-01-02,HON,Honeywell
+1996-01-02,HOU,Houston Industries
+1996-01-02,HP,Helmerich & Payne
+1996-01-02,HPC,Hercules
+1996-01-02,HPH,Harnischfeger Industries
+1996-01-02,HRB,H&R Block
+1996-01-02,HRS,Harris Corporation
+1996-01-02,HSY,Hershey Foods
+1996-01-02,HUM,Humana
+1996-01-02,HWP,Hewlett-Packard
+1996-01-02,I,First Interstate Bancorp
+1996-01-02,IAD,Inland Steel Industries
+1996-01-02,IBM,International Business Machines
+1996-01-02,IFF,International Flavors & Fragrances
+1996-01-02,IIN,ITT Industries
+1996-01-02,INGR,Intergraph
+1996-01-02,INTC,Intel
+1996-01-02,IP,International Paper
+1996-01-02,IPG,Interpublic Group
+1996-01-02,IR,Ingersoll-Rand
+1996-01-02,ITT,ITT Corporation
+1996-01-02,ITW,Illinois Tool Works
+1996-01-02,JCI,Johnson Controls
+1996-01-02,JCP,J. C. Penney
+1996-01-02,JH,John H. Harland
+1996-01-02,JNJ,Johnson & Johnson
+1996-01-02,JOS,Jostens
+1996-01-02,JP,Jefferson-Pilot
+1996-01-02,JPM,J.P. Morgan & Co.
+1996-01-02,JR,James River
+1996-01-02,K,Kellogg
+1996-01-02,KBH,KB Home
+1996-01-02,KEY,KeyCorp
+1996-01-02,KM,Kmart
+1996-01-02,KMB,Kimberly-Clark
+1996-01-02,KMG,Kerr-McGee
+1996-01-02,KO,Coca-Cola
+1996-01-02,KR,Kroger
+1996-01-02,KRB,MBNA
+1996-01-02,KRI,Knight Ridder
+1996-01-02,KWP,King World Productions
+1996-01-02,LDG,Longs Drug Stores
+1996-01-02,LDW,Laidlaw
+1996-01-02,LIZ,Liz Claiborne
+1996-01-02,LLX,Louisiana Land & Exploration
+1996-01-02,LLY,Eli Lilly
+1996-01-02,LMT,Lockheed Martin
+1996-01-02,LNC,Lincoln National
+1996-01-02,LOR,Loral
+1996-01-02,LOW,Lowe's
+1996-01-02,LPX,Louisiana-Pacific
+1996-01-02,LSI,LSI Logic
+1996-01-02,LTD,The Limited
+1996-01-02,LTR,Loews Corporation
+1996-01-02,LUB,Luby's Cafeterias
+1996-01-02,LUV,Southwest Airlines
+1996-01-02,MAS,Masco
+1996-01-02,MAT,Mattel
+1996-01-02,MAY,May Department Stores
+1996-01-02,MCD,McDonald's
+1996-01-02,MCIC,MCI Communications
+1996-01-02,MCL,Moore Corporation
+1996-01-02,MD,McDonnell Douglas
+1996-01-02,MDP,Meredith Corporation
+1996-01-02,MDR,McDermott International
+1996-01-02,MDT,Medtronic
+1996-01-02,MEA,Mead Corporation
+1996-01-02,MEL,Mellon Bank
+1996-01-02,MER,Merrill Lynch
+1996-01-02,MES,Melville
+1996-01-02,MHP,McGraw-Hill
+1996-01-02,MII,Morton International
+1996-01-02,MIL,Millipore
+1996-01-02,MKG,Mallinckrodt
+1996-01-02,MMC,Marsh & McLennan
+1996-01-02,MMM,Minnesota Mining & Manufacturing
+1996-01-02,MNR,Manor Care
+1996-01-02,MO,Philip Morris
+1996-01-02,MOB,Mobil
+1996-01-02,MOT,Motorola
+1996-01-02,MRK,Merck & Co.
+1996-01-02,MRO,USX-Marathon Group
+1996-01-02,MS,Morgan Stanley Group
+1996-01-02,MSFT,Microsoft
+1996-01-02,MST,Mercantile Stores
+1996-01-02,MTC,Monsanto
+1996-01-02,MU,Micron Technology
+1996-01-02,MYG,Maytag
+1996-01-02,MZ,Cincinnati Milacron
+1996-01-02,N,Inco
+1996-01-02,NAE,NorAm Energy
+1996-01-02,NAV,Navistar International
+1996-01-02,NB,NationsBank
+1996-01-02,NC,NACCO Industries
+1996-01-02,NCC,National City
+1996-01-02,NEM,Newmont Mining
+1996-01-02,NKE,Nike
+1996-01-02,NLC,Nalco Chemical
+1996-01-02,NMK,Niagara Mohawk Power
+1996-01-02,NOB,Norwest
+1996-01-02,NOBE,Nordstrom
+1996-01-02,NOC,Northrop Grumman
+1996-01-02,NOVL,Novell
+1996-01-02,NSC,Norfolk Southern
+1996-01-02,NSI,National Service Industries
+1996-01-02,NSM,National Semiconductor
+1996-01-02,NSP,Northern States Power
+1996-01-02,NT,Northern Telecom
+1996-01-02,NUE,Nucor
+1996-01-02,NWL,Newell
+1996-01-02,NYN,NYNEX
+1996-01-02,NYT,New York Times
+1996-01-02,OAT,Quaker Oats
+1996-01-02,OEC,Ohio Edison
+1996-01-02,OG,Ogden Corporation
+1996-01-02,OKE,ONEOK
+1996-01-02,OM,Outboard Marine
+1996-01-02,ONE,Bank One
+1996-01-02,ORCL,Oracle
+1996-01-02,ORX,Oryx Energy
+1996-01-02,OWC,Owens Corning
+1996-01-02,OXY,Occidental Petroleum
+1996-01-02,P,Phillips Petroleum
+1996-01-02,PAC,Pacific Telesis
+1996-01-02,PBI,Pitney Bowes
+1996-01-02,PBY,Pep Boys
+1996-01-02,PCAR,Paccar
+1996-01-02,PCCW,Price/Costco
+1996-01-02,PCG,PG&E
+1996-01-02,PCH,Potlatch
+1996-01-02,PD,Phelps Dodge
+1996-01-02,PDG,Placer Dome
+1996-01-02,PE,PECO Energy
+1996-01-02,PEG,Public Service Enterprise Group
+1996-01-02,PEL,PanEnergy
+1996-01-02,PEP,PepsiCo
+1996-01-02,PET,Pacific Enterprises
+1996-01-02,PFE,Pfizer
+1996-01-02,PG,Procter & Gamble
+1996-01-02,PGL,Peoples Energy
+1996-01-02,PH,Parker Hannifin
+1996-01-02,PHB,Pioneer Hi-Bred International
+1996-01-02,PHM,Pulte
+1996-01-02,PKN,Perkin-Elmer
+1996-01-02,PLL,Pall Corporation
+1996-01-02,PMI,Premark International
+1996-01-02,PNC,PNC Bank
+1996-01-02,PNU,Pharmacia & Upjohn
+1996-01-02,PPG,PPG Industries
+1996-01-02,PPL,PP&L Resources
+1996-01-02,PPW,PacifiCorp
+1996-01-02,PRD,Polaroid
+1996-01-02,PVN,Providian
+1996-01-02,PX,Praxair
+1996-01-02,PZL,Pennzoil
+1996-01-02,PZS,Pittston (Services Group)
+1996-01-02,R,Ryder System
+1996-01-02,RAD,Rite Aid
+1996-01-02,RAL,Ralston Purina
+1996-01-02,RBD,Rubbermaid
+1996-01-02,RBK,Reebok International
+1996-01-02,RD,Royal Dutch Petroleum
+1996-01-02,RDC,Rowan Companies
+1996-01-02,RLM,Reynolds Metals
+1996-01-02,RML,Russell Corporation
+1996-01-02,RNB,Republic New York
+1996-01-02,ROH,Rohm and Haas
+1996-01-02,ROK,Rockwell International
+1996-01-02,RRD,R. R. Donnelley
+1996-01-02,RTN,Raytheon
+1996-01-02,RYAN,Ryan's Family Steak Houses
+1996-01-02,RYC,Raychem
+1996-01-02,S,"Sears, Roebuck and Co."
+1996-01-02,SAFC,Safeco
+1996-01-02,SB,Salomon
+1996-01-02,SBC,SBC Communications
+1996-01-02,SCE,SCEcorp
+1996-01-02,SFA,Scientific-Atlanta
+1996-01-02,SFR,Santa Fe Energy Resources
+1996-01-02,SGI,Silicon Graphics
+1996-01-02,SGP,Schering-Plough
+1996-01-02,SHN,Shoney's
+1996-01-02,SHW,Sherwin-Williams
+1996-01-02,SIAL,Sigma-Aldrich
+1996-01-02,SK,Safety-Kleen
+1996-01-02,SLB,Schlumberger
+1996-01-02,SLE,Sara Lee
+1996-01-02,SMED,Shared Medical Systems
+1996-01-02,SMI,Springs Industries
+1996-01-02,SNA,Snap-on
+1996-01-02,SNT,Sonat
+1996-01-02,SO,Southern Company
+1996-01-02,SPC,St. Paul Companies
+1996-01-02,SRR,Stride Rite
+1996-01-02,SRV,Service Corporation International
+1996-01-02,STI,SunTrust Banks
+1996-01-02,STJ,St. Jude Medical
+1996-01-02,STO,Stone Container
+1996-01-02,SUN,Sun Company
+1996-01-02,SUNW,Sun Microsystems
+1996-01-02,SVU,Supervalu
+1996-01-02,SWK,Stanley Works
+1996-01-02,SYY,Sysco
+1996-01-02,T,AT&T Corp.
+1996-01-02,TA,Transamerica
+1996-01-02,TAN,Tandy
+1996-01-02,TCOMA,Tele-Communications Inc.
+1996-01-02,TDM,Tandem Computers
+1996-01-02,TDY,Teledyne
+1996-01-02,TEK,Tektronix
+1996-01-02,TEN,Tenneco
+1996-01-02,THC,Tenet Healthcare
+1996-01-02,TIN,Temple-Inland
+1996-01-02,TJX,TJX Companies
+1996-01-02,TKR,Timken
+1996-01-02,TLAB,Tellabs
+1996-01-02,TMC,Times Mirror
+1996-01-02,TMK,Torchmark
+1996-01-02,TNB,Thomas & Betts
+1996-01-02,TNV,Trinova
+1996-01-02,TOY,"Toys ""R"" Us"
+1996-01-02,TRB,Tribune Company
+1996-01-02,TRV,Travelers Group
+1996-01-02,TRW,TRW Inc.
+1996-01-02,TWX,Time Warner
+1996-01-02,TX,Texaco
+1996-01-02,TXN,Texas Instruments
+1996-01-02,TXT,Textron
+1996-01-02,TXU,Texas Utilities
+1996-01-02,TYC,Tyco International
+1996-01-02,U,USAir Group
+1996-01-02,UCC,Union Camp
+1996-01-02,UCL,Unocal
+1996-01-02,UCM,Unicom
+1996-01-02,UEP,Union Electric
+1996-01-02,UIS,Unisys
+1996-01-02,UK,Union Carbide
+1996-01-02,UMG,U S West Media Group
+1996-01-02,UN,Unilever N.V.
+1996-01-02,UNH,United HealthCare
+1996-01-02,UNM,UNUM
+1996-01-02,UNP,Union Pacific Corporation
+1996-01-02,USBC,U.S. Bancorp (old)
+1996-01-02,USH,USLIFE
+1996-01-02,USHC,U.S. Healthcare
+1996-01-02,USS,United States Surgical
+1996-01-02,UST,UST Inc.
+1996-01-02,USW,U S West Communications Group
+1996-01-02,UTX,United Technologies
+1996-01-02,VAT,Varity
+1996-01-02,VFC,VF Corporation
+1996-01-02,VIA.B,Viacom
+1996-01-02,VO,Seagram
+1996-01-02,W,Westvaco
+1996-01-02,WAG,Walgreen Co.
+1996-01-02,WAI,Western Atlas
+1996-01-02,WB,Wachovia
+1996-01-02,WEN,Wendy's International
+1996-01-02,WFC,Wells Fargo
+1996-01-02,WH,Whitman Corporation
+1996-01-02,WHR,Whirlpool Corporation
+1996-01-02,WIN,Winn-Dixie Stores
+1996-01-02,WLA,Warner-Lambert
+1996-01-02,WMB,Williams Companies
+1996-01-02,WMT,Wal-Mart Stores
+1996-01-02,WMTT,Willamette Industries
+1996-01-02,WMX,WMX Technologies
+1996-01-02,WTHG,Worthington Industries
+1996-01-02,WWY,Wm. Wrigley Jr. Company
+1996-01-02,WX,Westinghouse Electric
+1996-01-02,WY,Weyerhaeuser
+1996-01-02,X,USX-U.S. Steel Group
+1996-01-02,XON,Exxon
+1996-01-02,XRX,Xerox
+1996-01-02,YELL,Yellow Corporation
+1996-01-02,Z,Woolworth
