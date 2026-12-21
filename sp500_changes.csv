@@ -37,6 +37,8 @@ date,action,ticker,company,reason,related,note,source
 1999-06-04,remove,BT,Bankers Trust,acquired,PWJ,Deutsche Bank acquired Bankers Trust. No S&P notice has been found; the date is the original list's.,
 1999-06-09,add,WLP,WellPoint Health Networks,replacement,HPH,Harnischfeger Industries filed for Chapter 11 bankruptcy on 1999-06-07. No S&P notice has been found; the date is the original list's.,
 1999-06-09,remove,HPH,Harnischfeger Industries,bankruptcy,WLP,Harnischfeger Industries filed for Chapter 11 bankruptcy on 1999-06-07. No S&P notice has been found; the date is the original list's.,
+1999-06-15,add,NGH,Nabisco Group Holdings,rename,RN,"RJR Nabisco Holdings spun off R.J. Reynolds Tobacco Holdings on 1999-06-14, renamed itself Nabisco Group Holdings, and began trading on the NYSE as NGH (formerly RN) on 1999-06-15.",https://www.sec.gov/Archives/edgar/data/0000847903/000104746999023078/0001047469-99-023078.txt
+1999-06-15,remove,RN,RJR Nabisco Holdings,rename,NGH,"RJR Nabisco Holdings spun off R.J. Reynolds Tobacco Holdings on 1999-06-14, renamed itself Nabisco Group Holdings, and began trading on the NYSE as NGH (formerly RN) on 1999-06-15.",https://www.sec.gov/Archives/edgar/data/0000847903/000104746999023078/0001047469-99-023078.txt
 1999-06-22,add,FPC,Florida Progress,replacement,MII,Rohm and Haas acquired Morton International. No S&P notice has been found; the date is the original list's.,
 1999-06-22,remove,MII,Morton International,acquired,FPC,Rohm and Haas acquired Morton International. No S&P notice has been found; the date is the original list's.,
 1999-06-24,add,ODP,Office Depot,replacement,ASC,Albertson's acquired American Stores. No S&P notice has been found; the date is the original list's.,
@@ -59,8 +61,8 @@ date,action,ticker,company,reason,related,note,source
 1999-08-13,remove,RYC,Raychem,acquired,LXK,Tyco International acquired Raychem. No S&P notice has been found; the date is the original list's.,
 1999-09-20,add,TOS,Tosco,replacement,MTL,Firstar acquired Mercantile Bancorporation. No S&P notice has been found; the date is the original list's.,
 1999-09-20,remove,MTL,Mercantile Bancorporation,acquired,TOS,Firstar acquired Mercantile Bancorporation. No S&P notice has been found; the date is the original list's.,
-1999-09-29,add,GX,Global Crossing,replacement,FRO,Global Crossing acquired Frontier. No S&P notice has been found; the date is the original list's.,
-1999-09-29,remove,FRO,Frontier Corporation,acquired,GX,Global Crossing acquired Frontier. No S&P notice has been found; the date is the original list's.,
+1999-09-29,add,GBLX,Global Crossing,replacement,FRO,Global Crossing acquired Frontier. No S&P notice has been found; the date is the original list's.,
+1999-09-29,remove,FRO,Frontier Corporation,acquired,GBLX,Global Crossing acquired Frontier. No S&P notice has been found; the date is the original list's.,
 1999-10-01,add,BBBY,Bed Bath & Beyond,replacement,,Joined the S&P 500. Which addition replaced which removal has not been confirmed. No S&P notice has been found; the date is the original list's.,
 1999-10-01,add,ADPT,Adaptec,replacement,,Joined the S&P 500. Which addition replaced which removal has not been confirmed. No S&P notice has been found; the date is the original list's.,
 1999-10-01,remove,BKB,BankBoston,acquired,,Fleet Financial Group acquired BankBoston. Which addition replaced which removal has not been confirmed. No S&P notice has been found; the date is the original list's.,
@@ -179,6 +181,8 @@ date,action,ticker,company,reason,related,note,source
 2000-08-21,remove,NSP,Northern States Power,rename,XEL,"Northern States Power and New Century Energies merged on 2000-08-18; the combined company, Xcel Energy (the old Northern States Power, renamed), began trading as XEL on 2000-08-21.",https://www.sec.gov/Archives/edgar/data/72903/000091205700038454/ex-99_01.htm
 2000-08-30,add,DVN,Devon Energy,replacement,GAP,Market capitalization changes. No S&P notice has been found; the date is the original list's.,
 2000-08-30,remove,GAP,Great Atlantic & Pacific Tea,market cap,DVN,Market capitalization changes. No S&P notice has been found; the date is the original list's.,
+2000-09-05,add,ITT,ITT Industries,rename,IIN,ITT Industries changed its NYSE ticker from IIN to ITT effective 2000-09-05.,https://www.sec.gov/Archives/edgar/data/216228/0000950123-01-002627.txt
+2000-09-05,remove,IIN,ITT Industries,rename,ITT,ITT Industries changed its NYSE ticker from IIN to ITT effective 2000-09-05.,https://www.sec.gov/Archives/edgar/data/216228/0000950123-01-002627.txt
 2000-10-02,add,AV,Avaya,spin-off,LU,"Lucent spun off Avaya, which replaced Owens Corning (which filed for Chapter 11 bankruptcy on 2000-10-05). No S&P notice has been found; the date is the original list's.",
 2000-10-02,remove,OWC,Owens Corning,market cap,AV,"Lucent spun off Avaya, which replaced Owens Corning (which filed for Chapter 11 bankruptcy on 2000-10-05). No S&P notice has been found; the date is the original list's.",
 2000-10-03,add,DYN,Dynegy,replacement,,Joined the S&P 500. Which addition replaced which removal has not been confirmed. No S&P notice has been found; the date is the original list's.,
@@ -199,6 +203,8 @@ date,action,ticker,company,reason,related,note,source
 2000-11-02,remove,EFU,Eastern Enterprises,acquired,,KeySpan acquired Eastern Enterprises. Which addition replaced which removal has not been confirmed. No S&P notice has been found; the date is the original list's.,
 2000-11-06,add,BVSN,BroadVision,replacement,PWJ,UBS acquired PaineWebber. No S&P notice has been found; the date is the original list's.,
 2000-11-06,remove,PWJ,PaineWebber Group,acquired,BVSN,UBS acquired PaineWebber. No S&P notice has been found; the date is the original list's.,
+2000-11-06,add,GX,Global Crossing,rename,GBLX,"Global Crossing moved from Nasdaq (GBLX, through 2000-11-05) to the NYSE, where it began trading as GX on 2000-11-06.",https://www.sec.gov/files/litigation/admin/34-51517.pdf
+2000-11-06,remove,GBLX,Global Crossing,rename,GX,"Global Crossing moved from Nasdaq (GBLX, through 2000-11-05) to the NYSE, where it began trading as GX on 2000-11-06.",https://www.sec.gov/files/litigation/admin/34-51517.pdf
 2000-11-17,add,HOT,Starwood Hotels & Resorts,replacement,ACK,Market capitalization changes. No S&P notice has been found; the date is the original list's.,
 2000-11-17,remove,ACK,Armstrong Holdings,market cap,HOT,Market capitalization changes. No S&P notice has been found; the date is the original list's.,
 2000-11-22,add,FRX,Forest Laboratories,replacement,SEG,Seagate Technology was taken private. No S&P notice has been found; the date is the original list's.,
@@ -249,6 +255,8 @@ date,action,ticker,company,reason,related,note,source
 2001-02-27,remove,FSR,Firstar,rename,USB,"Firstar took the U.S. Bancorp name and the USB ticker. Firstar and U.S. Bancorp merged on 2001-02-27; the combined company took the U.S. Bancorp name and its NYSE ticker USB, and Firstar's FSR stopped trading. The old U.S. Bancorp's removal (2001-02-26) and Citizens Communications' addition (2001-02-27) are the original list's dates; no S&P notice has been found.",https://www.sec.gov/Archives/edgar/data/36104/000095012401001237/c60610e8-k.txt
 2001-03-01,add,CTAS,Cintas,replacement,SUB,FleetBoston acquired Summit Bancorp. No S&P notice has been found; the date is the original list's.,
 2001-03-01,remove,SUB,Summit Bancorp,acquired,CTAS,FleetBoston acquired Summit Bancorp. No S&P notice has been found; the date is the original list's.,
+2001-03-13,add,BMC,BMC Software,rename,BMCS,"BMC Software moved from Nasdaq (BMCS, through 2001-03-12) to the NYSE, where it began trading as BMC on 2001-03-13.",https://www.sec.gov/Archives/edgar/data/0000835729/000095012901501355/h88181e10-k.txt
+2001-03-13,remove,BMCS,BMC Software,rename,BMC,"BMC Software moved from Nasdaq (BMCS, through 2001-03-12) to the NYSE, where it began trading as BMC on 2001-03-13.",https://www.sec.gov/Archives/edgar/data/0000835729/000095012901501355/h88181e10-k.txt
 2001-04-02,add,CEFT,Concord EFS,replacement,,Market capitalization changes. Which addition replaced which removal has not been confirmed. No S&P notice has been found; the date is the original list's.,
 2001-04-02,add,FISV,Fiserv,replacement,,Market capitalization changes. Which addition replaced which removal has not been confirmed. No S&P notice has been found; the date is the original list's.,
 2001-04-02,remove,CEN,Ceridian,spin-off,,Ceridian split in two on 2001-03-30: it spun off a new Ceridian and renamed itself Arbitron. Which addition replaced which removal has not been confirmed. No S&P notice has been found; the date is the original list's.,
@@ -319,6 +327,8 @@ date,action,ticker,company,reason,related,note,source
 2002-02-11,remove,WLL,Willamette Industries,acquired,MI,Weyerhaeuser acquired Willamette Industries. No S&P notice has been found; the date is the original list's.,
 2002-03-11,add,WYE,Wyeth,rename,AHP,"American Home Products renamed itself Wyeth, and its NYSE ticker changed from AHP to WYE on 2002-03-11.",https://www.sec.gov/Archives/edgar/data/0000005187/000000518702000002/name8-k.txt
 2002-03-11,remove,AHP,American Home Products,rename,WYE,"American Home Products renamed itself Wyeth, and its NYSE ticker changed from AHP to WYE on 2002-03-11.",https://www.sec.gov/Archives/edgar/data/0000005187/000000518702000002/name8-k.txt
+2002-05-03,add,RF,Regions Financial,rename,RGBK,"Regions Financial moved from Nasdaq (RGBK) to the NYSE, where its listing as RF was expected to begin on 2002-05-03.",https://www.sec.gov/Archives/edgar/data/36032/0000950144-02-004059.txt
+2002-05-03,remove,RGBK,Regions Financial,rename,RF,"Regions Financial moved from Nasdaq (RGBK) to the NYSE, where its listing as RF was expected to begin on 2002-05-03.",https://www.sec.gov/Archives/edgar/data/36032/0000950144-02-004059.txt
 2002-05-06,add,FTN,First Tennessee National,replacement,CPQ,Hewlett-Packard completed its acquisition of Compaq on 2002-05-03. No S&P notice has been found; the date is the original list's.,https://www.sec.gov/Archives/edgar/data/47217/000091205702018930/a2078894z8-k.txt
 2002-05-06,remove,CPQ,Compaq Computer,acquired,FTN,Hewlett-Packard completed its acquisition of Compaq on 2002-05-03. No S&P notice has been found; the date is the original list's.,https://www.sec.gov/Archives/edgar/data/47217/000091205702018930/a2078894z8-k.txt
 2002-05-06,add,HPQ,Hewlett-Packard,rename,HWP,"After completing its acquisition of Compaq on 2002-05-03, Hewlett-Packard changed its NYSE ticker from HWP to HPQ on 2002-05-06.",https://www.sec.gov/Archives/edgar/data/47217/000091205702018930/a2078894z8-k.txt

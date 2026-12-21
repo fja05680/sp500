@@ -22,6 +22,7 @@ BHGE,BHI,Baker Hughes,Traded as BHI until 2017-07-03.,https://www.ge.com/news/pr
 BHMSQ,BS,Bethlehem Steel,Left the S&P 500 as BS on 2000-12-11; BHMSQ is the name it took after its bankruptcy filing.,https://www.nytimes.com/2000/12/05/business/s-p-eliminates-4-old-line-stocks-from-its-500-index.html
 BIG,CNS,Consolidated Stores,"Traded as CNS until 2001-05-15, as BLI (Big Lots) from 2001-05-16 until 2006-08-17, and as BIG from 2006-08-18.",https://www.sec.gov/Archives/edgar/data/0000768835/000095015206007140/l21974aexv99w1.htm
 BKNG,PCLN,The Priceline Group,Renamed Booking Holdings; traded as PCLN until 2018-02-26.,https://www.sec.gov/Archives/edgar/data/0001075531/000107553118000008/a8-knamechange2018.htm
+BMC,BMCS,BMC Software,Traded on Nasdaq as BMCS until 2001-03-12 and on the NYSE as BMC from 2001-03-13.,https://www.sec.gov/Archives/edgar/data/0000835729/000095012901501355/h88181e10-k.txt
 BMGCA,BMG,Battle Mountain Gold,Left the S&P 500 as BMG on 1999-08-09.,
 BTUUQ,BTU,Peabody Energy,Traded as BTU while in the S&P 500 (left 2014-09-22); BTUUQ is the name it took after its 2016 bankruptcy filing.,https://www.spice-indices.com/idpfiles/spice-assets/resources/public/documents/110952_fall4cgnx6wabc5uhs4btu5uri4ghc.pdf
 CAR,CD,Cendant,Left the S&P 500 as CD on 2006-08-01; CAR is the ticker it took in September 2006 as Avis Budget Group.,
@@ -78,6 +79,7 @@ HPQ,HWP,Hewlett-Packard,Traded as HWP until 2002-05-03 and as HPQ from 2002-05-0
 HSH,SLE,Sara Lee,"Left the S&P 500 as SLE on 2012-06-29, the day the post-spin company began trading as HSH (Hillshire Brands).",https://www.sec.gov/Archives/edgar/data/0000023666/000119312512295170/d377100dex991.htm
 IAC,IACI,IAC/InterActiveCorp,Left the S&P 500 as IACI on 2008-08-21; it later changed its ticker to IAC.,
 INCLF,N,Inco,Left the S&P 500 as N on 2002-07-22; INCLF is the name it traded under later.,https://mondovisione.com/news/standard-and-poors-announces-changes-to-the-sandp-indices-seven-nonus-companies--2011124
+ITT,IIN,ITT Industries,Traded as IIN until it changed its NYSE ticker to ITT on 2000-09-05.,https://www.sec.gov/Archives/edgar/data/216228/0000950123-01-002627.txt
 JAVA,SUNW,Sun Microsystems,Traded as SUNW until 2007-08-24; JAVA from 2007-08-27.,https://www.nasdaqtrader.com/content/phlxmemos/2007/aug/2169-07.pdf
 JCI,TYC,Tyco International,Traded as TYC until 2016-09-02; renamed Johnson Controls International.,https://www.sec.gov/Archives/edgar/data/0000833444/000110465916143068/a16-17941_18k.htm
 JCI-201609,JCI,Johnson Controls Inc.,"The old Johnson Controls, traded as JCI until it was acquired by Tyco on 2016-09-02.",https://www.spice-indices.com/idpfiles/spice-assets/resources/public/documents/393354_mtdmpwrwcicnls5466.pdf
@@ -103,6 +105,7 @@ MWI,MCL,Moore Corporation,Left the S&P 500 as MCL on 1999-05-28; MWI is the tick
 MWW,TMPW,TMP Worldwide,"Traded as TMPW on Nasdaq until 2003-04-30, as MNST (Monster Worldwide) from 2003-05-01 until 2008-11-07, and as MWW on the NYSE from 2008-11-10.",https://www.sec.gov/Archives/edgar/data/0001020416/000104746903015907/a2109934zex-99_1.htm
 MZIAQ,MZ,Milacron,Left the S&P 500 as MZ on 2000-06-29; MZIAQ is the name it took after its bankruptcy filing.,
 NEE,FPL,FPL Group,Traded as FPL until 2010-06-22; NextEra Energy (NEE) from 2010-06-23.,https://newsroom.nexteraenergy.com/NextEra-Energy-Inc-to-change-NYSE-ticker-symbol-from-FPL-to-NEE
+NGH,RN,RJR Nabisco Holdings,Traded as RN until 1999-06-14 and as NGH (Nabisco Group Holdings) from 1999-06-15.,https://www.sec.gov/Archives/edgar/data/0000847903/000104746999023078/0001047469-99-023078.txt
 NLV,GIC,General Instrument,"Left the S&P 500 as GIC on 2000-01-06 (General Instrument, formerly NextLevel Systems).",
 NRTLQ,NT,Nortel Networks,Left the S&P 500 as NT on 2002-07-22; NRTLQ is the name it took after its bankruptcy filing.,https://mondovisione.com/news/standard-and-poors-announces-changes-to-the-sandp-indices-seven-nonus-companies--2011124
 OMX,BCC,Boise Cascade,Traded as BCC until 2004-10-29; OfficeMax (OMX) from 2004-11-01.,https://www.sec.gov/Archives/edgar/data/12978/000104746906003312/a2167404z10-k.htm
@@ -113,6 +116,7 @@ PKI,EGG,EG&G,Traded as EGG until 1999-10-25 and as PKI (PerkinElmer) from 1999-1
 PTC,PMTC,Parametric Technology,Left the S&P 500 as PMTC on 2007-01-03; PTC is the ticker it took later as PTC Inc.,
 RAI,RJR,R.J. Reynolds Tobacco Holdings,Traded as RJR until 2004-07-30; Reynolds American (RAI) from 2004-08-02.,https://www.sec.gov/Archives/edgar/data/1275283/000095014404007507/g90221exv99w1.htm
 RDS.A,RD,Royal Dutch Petroleum,"Left the S&P 500 as RD on 2002-07-22; RDS.A is the ticker of its later successor, Royal Dutch Shell.",https://mondovisione.com/news/standard-and-poors-announces-changes-to-the-sandp-indices-seven-nonus-companies--2011124
+RF,RGBK,Regions Financial,Traded on Nasdaq as RGBK until it moved to the NYSE as RF on 2002-05-03.,https://www.sec.gov/Archives/edgar/data/36032/0000950144-02-004059.txt
 RSHCQ,TAN,Tandy,Traded as TAN until 2000-05-30 and as RSH (RadioShack) from 2000-05-31; left the S&P 500 as RSH on 2011-06-30; RSHCQ is the name it took after its 2015 bankruptcy filing.,https://www.sec.gov/Archives/edgar/data/0000096289/000009628900000019/0001.txt
 RTN,RTN.B,Raytheon Company (Class B),The S&P 500 held Raytheon's Class B shares (RTN.B) until the two classes were combined; trading as RTN began on 2001-05-15.,https://www.sec.gov/Archives/edgar/data/0001047122/000089882201500203/pressrelease-may15.txt
 S,FON,Sprint Corporation,Traded as FON until 2005-08-12; Sprint Nextel (S) from 2005-08-15.,https://sec.gov/Archives/edgar/data/101830/000119312505167078/dex991.htm
