@@ -1,6 +1,6 @@
 # sp500
 
-> **December 2026: major update.** The 1996–2019 history now uses the tickers that traded on each day, instead of the original list's Norgate-style tickers, and it has been checked year by year against S&P announcements, SEC filings and trading volume. This is now the most thoroughly checked free S&P 500 membership history I know of. Missing members have been restored, wrongly merged companies separated, wrong dates corrected, and more than 1,100 changes linked to a source. Files have been renamed and reorganized, so links to the old names no longer work. See [Renamed and moved files](#renamed-and-moved-files).
+> **December 2026: major update.** The history before 2019 now uses the tickers that traded on each day, as the history since 2019 already did, instead of the original list's Norgate-style tickers. It has been checked year by year against S&P announcements, SEC filings and trading volume. This is now the most thoroughly checked free S&P 500 membership history I know of. Missing members have been restored, wrongly merged companies separated, wrong dates corrected, and more than 1,100 changes linked to a source. Files have been renamed and reorganized, so links to the old names no longer work. See [Renamed and moved files](#renamed-and-moved-files).
 
 S&P 500 index membership from 1996-01-02, the first trading day of 1996, to the present, using the tickers that traded on each day.
 
