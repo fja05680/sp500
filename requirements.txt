@@ -1,0 +1,7 @@
+# Packages the notebooks need. Versions are not pinned.
+jupyter
+pandas
+lxml
+matplotlib
+tqdm
+wikipedia
