@@ -2,7 +2,7 @@
 
 ##### Current List of S&P 500 companies retrieved from the Wikipedia: `S&P 500 Current Components.csv` 
 ##### Historical Lists of S&P 500 components since 1996: `S&P 500 Historical Components.csv`
-##### Example code to retrieve a snapshot of the S&P 500 components on a certain date: `notebooks/snapshot_by_date.ipynb`
+##### Example code to retrieve a snapshot of the S&P 500 components on a certain date: `notebooks/snapshot_from_historical.ipynb`
 
 ### Description of Files
 
@@ -15,7 +15,7 @@
 
 - `notebooks/fetch_constituents.ipynb`: retrieves current S&P 500 composition from Wikipedia and outputs 'S&P 500 Current Components.csv'
 - `notebooks/build_history.ipynb`: updates the original `S&P 500 Historical Components & Changes.csv` and outputs `S&P 500 Historical Components.csv`
-- `notebooks/snapshot_by_date.ipynb`: example demonstrates how to retrieve a snap shot of the S&P 500 components on a certain date.  Also lists the symbols that have been added and removed from that date to the present.
+- `notebooks/snapshot_from_historical.ipynb`: example demonstrates how to retrieve a snap shot of the S&P 500 components on a certain date.  Also lists the symbols that have been added and removed from that date to the present.
 - `notebooks/build_ticker_intervals.ipynb`: Convert Point in Time list of Tickers in the S&P 500 to Tickers first and last date in the S&P 500 over the history. Have some instances where tickers come and go multiple times. Data integrity is based on the base ticker list.  Outputs `S&P 500 Ticker Intervals.csv`.
 
 ### Notes
