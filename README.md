@@ -29,6 +29,8 @@ The same history arranged by ticker: the dates on which each ticker entered and 
 
 - Columns: `ticker,company,start_date,end_date`.
 - `start_date` is the first date the ticker was a member. `end_date` is the first date it no longer was. An empty `end_date` means the ticker is still in the index.
+
+  For example, suppose an acquired company's stock last trades on Friday, 2026-03-06, and S&P replaces it with another company before the open on Monday, 2026-03-09. The acquired company's `end_date` is 2026-03-09, and its last day as a member is 2026-03-06. The new company's `start_date` is also 2026-03-09, its first day as a member.
 - A ticker can have more than one row if it left the index and came back, or if the symbol was later reused by a different company.
 
 The components on a date `D` are the rows where:
