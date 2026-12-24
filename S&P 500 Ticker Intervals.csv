@@ -106,7 +106,7 @@ APP,AppLovin,2025-09-22,
 APTV,Aptiv,2017-12-05,
 AR,Asarco,1996-01-02,1999-10-27
 ARC,Atlantic Richfield,1996-01-02,2000-04-18
-ARE,Alexandria Real Estate Equities,2017-03-20,
+ARE,Alexandria Real Estate Equities,2017-03-20,2026-12-21
 ARES,Ares Management,2025-12-11,
 ARG,Airgas,2009-09-09,2016-05-23
 ARNC,Arconic,2016-11-01,2020-04-01
@@ -773,6 +773,7 @@ LLY,Lilly (Eli),1996-01-02,
 LM,Legg Mason,2006-04-24,2016-12-02
 LMT,Lockheed Martin,1996-01-02,
 LNC,Lincoln National Corporation,1996-01-02,2023-09-18
+LNG,Cheniere Energy,2026-12-21,
 LNT,Alliant Energy,2016-07-01,
 LO,Lorillard,2008-06-11,2015-06-12
 LOR,Loral,1996-01-02,1996-04-23
@@ -853,7 +854,7 @@ MOB,Mobil,1996-01-02,1999-12-01
 MOH,Molina Healthcare,2022-03-02,2026-03-23
 MOLX,Molex,1999-12-01,2013-12-10
 MON,Monsanto,2002-08-14,2018-06-07
-MOS,The Mosaic Company,2011-09-26,
+MOS,The Mosaic Company,2011-09-26,2026-12-21
 MOT,Motorola,1996-01-02,2011-01-04
 MPC,Marathon Petroleum,2011-07-01,
 MPWR,Monolithic Power Systems,2021-02-12,
@@ -1092,6 +1093,7 @@ RML,Russell Corporation,1996-01-02,2000-12-12
 RN,RJR Nabisco Holdings,1998-09-16,1999-06-15
 RNB,Republic New York,1996-01-02,2000-01-03
 ROH,Rohm and Haas,1996-01-02,2009-04-02
+ROIV,Roivant Sciences,2026-12-21,
 ROK,Rockwell Automation,1996-01-02,
 ROL,Rollins,2018-10-01,
 ROP,Roper Industries,2009-12-23,
